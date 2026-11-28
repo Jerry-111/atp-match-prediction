@@ -1,0 +1,1324 @@
+{
+  "schema_version": 1,
+  "audit_kind": "source_feasibility_precheck_only",
+  "created_at_utc": "2026-11-28T16:54:34.655090+00:00",
+  "placement_note": "Stored beside Round13 for handoff convenience. Not input to Round13 fitting, not an additional experimental round.",
+  "models_fitted": 0,
+  "new_predictions_scored": 0,
+  "individual_2023_errors_inspected": false,
+  "final_2024_2025_raw_opened": false,
+  "current_HEAD_point_data_downloaded": false,
+  "complete_point_or_aggregate_files_downloaded": false,
+  "admitted_for_model_input": false,
+  "conclusion": "Pinned pre-cutoff Git snapshots exist for all current outer-validation starts 2020/2021/2022 plus the extra 2019 probe; historical availability remains conditional on an explicit Git-publication assumption and unresolved row/identity/schema checks.",
+  "repository": "https://github.com/JeffSackmann/tennis_MatchChartingProject",
+  "license_as_reported_by_historical_README": "CC BY-NC-SA 4.0; retain attribution and noncommercial/share-alike terms",
+  "owner_identity_as_reported": "Jeff Sackmann / Tennis Abstract Match Charting Project; metadata is crowdsourced charting, not an ATP identity registry",
+  "target_metadata_input": {
+    "path": "results/round3/development_targets.csv",
+    "sha256": "9bcb3ad4b0fbe745b23b776a750256f92ab9acc9fd1cb57aed0a16cef86435d2",
+    "columns_read": [
+      "season",
+      "tourney_date"
+    ],
+    "outcome_columns_read": false
+  },
+  "snapshots": [
+    {
+      "validation_year": 2019,
+      "validation_target_count": 2502,
+      "earliest_target_nominal_day": "2018-12-31",
+      "earliest_T_minus_21_day": "2018-12-10",
+      "commit_sha": "4ae95cee9897b767d6e0b598b0e3345224db3fe0",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/4ae95cee9897b767d6e0b598b0e3345224db3fe0",
+      "author_date": "2018-11-26T14:59:59Z",
+      "committer_date": "2018-11-26T14:59:59Z",
+      "commit_message": "thru 26 nov 2018",
+      "commit_signature_verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "selection_scope": "latest returned change of charting-m-matches.csv at or before conservative cutoff-day 00:00 UTC; not proven latest change of every aggregate file",
+      "commit_api_cache": {
+        "url": "https://api.github.com/repos/JeffSackmann/tennis_MatchChartingProject/commits?path=charting-m-matches.csv&until=2018-12-10T00:00:00Z&per_page=1",
+        "cache_path": "/tmp/atp-round13-mcp-probe/commits_2019.json",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 3504,
+        "sha256": "5c55808ae50f660eeca26c44d02e2a103e67cc3d3c06e3568bd64b9a1a0b1d08",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:23.731847+00:00",
+        "content_scope": "full_file"
+      },
+      "metadata": {
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4ae95cee9897b767d6e0b598b0e3345224db3fe0/charting-m-matches.csv",
+        "cache_path": "/tmp/atp-round13-mcp-probe/2019_matches.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 220928,
+        "sha256": "7ef96963c4848b753ae639bb32229b5bcb1e300076c32cb1cb3461a491fca5da",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:57.267138+00:00",
+        "content_scope": "full_file",
+        "physical_data_lines": 1467,
+        "unique_match_ids": 1466,
+        "duplicate_match_ids": {
+          "20091129-M-Tour_Finals-F-Nikolay_Davydenko-Juan_Martin_Del_Potro": 2
+        },
+        "duplicate_excess_rows": 1,
+        "header": [
+          "match_id",
+          "Player 1",
+          "Player 2",
+          "Pl 1 hand",
+          "Pl 2 hand",
+          "Gender",
+          "Date",
+          "Tournament",
+          "Round",
+          "Time",
+          "Court",
+          "Surface",
+          "Umpire",
+          "Best of",
+          "Final TB?",
+          "Charted by"
+        ],
+        "source_date_range_from_composite_id": [
+          "19740714",
+          "20181104"
+        ],
+        "odd_quote_lines": [
+          {
+            "one_based_line": 258,
+            "match_id": "20160304-M-Davis_Cup_World_Group_R1-RR-Frank_Dancevic-Gael_Monfils",
+            "reason": "unclosed opening quote in Court field; later columns not accepted by this probe"
+          }
+        ],
+        "encoding": {
+          "strict_utf8_valid": false,
+          "first_error_byte_offset": 66512,
+          "first_error_bytes_hex": "e964726963204d6f75726965",
+          "canonical_encoding_verified": false,
+          "diagnostic_decode": "latin1 lossless byte mapping only, not a repair or verified character interpretation"
+        },
+        "parsing_scope": "physical lines, comma-separated ID/first two names, and date in composite ID only; full CSV row semantics not certified",
+        "git_blob_sha1": "63616e550aa615b66fc3b6bba5bba78460b5de08"
+      },
+      "readme": {
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4ae95cee9897b767d6e0b598b0e3345224db3fe0/README.md",
+        "cache_path": "/tmp/atp-round13-mcp-probe/2019_readme.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 4299,
+        "sha256": "83d21a18a75eeba609c8e81fefa9dde83891566911e785d2e2a610159434530a",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:57.164908+00:00",
+        "content_scope": "full_file"
+      },
+      "tree": {
+        "url": "https://api.github.com/repos/JeffSackmann/tennis_MatchChartingProject/git/trees/4ae95cee9897b767d6e0b598b0e3345224db3fe0?recursive=1",
+        "cache_path": "/tmp/atp-round13-mcp-probe/2019_tree.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 11258,
+        "sha256": "e62d98dbd0013bfc52a7cf06401c23496d2d23e0ff26400961c5c7e09377463e",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:57.376301+00:00",
+        "content_scope": "full_file"
+      },
+      "male_aggregate_files_present": [
+        "charting-m-stats-KeyPointsReturn.csv",
+        "charting-m-stats-KeyPointsServe.csv",
+        "charting-m-stats-NetPoints.csv",
+        "charting-m-stats-Overview.csv",
+        "charting-m-stats-Rally.csv",
+        "charting-m-stats-ReturnDepth.csv",
+        "charting-m-stats-ReturnOutcomes.csv",
+        "charting-m-stats-ServeBasics.csv",
+        "charting-m-stats-ServeDirection.csv",
+        "charting-m-stats-ServeInfluence.csv",
+        "charting-m-stats-ShotDir.csv",
+        "charting-m-stats-ShotDirOutcomes.csv",
+        "charting-m-stats-ShotDirection.csv",
+        "charting-m-stats-ShotTypes.csv",
+        "charting-m-stats-SnV.csv",
+        "charting-m-stats-SvBreakSplit.csv",
+        "charting-m-stats-SvBreakTotal.csv"
+      ],
+      "checked_headers": {
+        "charting-m-points.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4ae95cee9897b767d6e0b598b0e3345224db3fe0/charting-m-points.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2019_charting-m-points.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 365,
+          "sha256": "53a8065d3f8086743c8481810a63a07d2e688c47429eb9c372cc9ed3c35f6bca",
+          "retrieved_at_utc": null,
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:47:07.622309+00:00",
+          "content_scope": "first line only; response stream closed, complete data file not downloaded",
+          "header": "match_id,Pt,Set1,Set2,Gm1,Gm2,Pts,Gm#,TbSet,TB?,TBpt,Svr,Ret,Serving,1st,2nd,Notes,1stNoLet,2ndNoLet,1stSV,2ndSV,1stNoSV,2ndNoSV,1stIn,2ndIn,isRally1st,isRally2nd,Sv1,Sv2,Rally,isAce,isUnret,isRallyWinner,isForced,isUnforced,isDouble,rallyNoSpec,rallyNoError,rallyNoDirection,rallyLen,PtWinner,isSvrWinner,PtsAfter,GmW,Gm1,Gm2,SetW,Set1,Set2,RevTB,TBrev,rallyCount",
+          "git_blob_sha1_from_tree": "a86440cfb69a40331b8c920cffbfff406948797b",
+          "whole_file_size_from_git_tree": 60073041,
+          "full_file_sha256": null
+        },
+        "charting-m-stats-ReturnDepth.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4ae95cee9897b767d6e0b598b0e3345224db3fe0/charting-m-stats-ReturnDepth.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2019_charting-m-stats-ReturnDepth.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 103,
+          "sha256": "750fd77b6d497771a5f8d3037815f71a85d8c5e7134af3fc7b5e1c16c65c3348",
+          "retrieved_at_utc": null,
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:47:05.209646+00:00",
+          "content_scope": "first line only; response stream closed, complete data file not downloaded",
+          "header": "match_id,player,row,returnable,shallow,deep,very_deep,unforced,err_net,err_deep,err_wide,err_wide_deep",
+          "git_blob_sha1_from_tree": "7ad8872981e870e35dcec5e5f59ce85f8381dab7",
+          "whole_file_size_from_git_tree": 4364145,
+          "full_file_sha256": null
+        },
+        "charting-m-stats-ServeDirection.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4ae95cee9897b767d6e0b598b0e3345224db3fe0/charting-m-stats-ServeDirection.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2019_charting-m-stats-ServeDirection.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 129,
+          "sha256": "4d6b55cf4d61f32d2e8ac7c63180974f9b6050801fd307cb58b4d1ede5975de3",
+          "retrieved_at_utc": null,
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:47:04.920356+00:00",
+          "content_scope": "first line only; response stream closed, complete data file not downloaded",
+          "header": "match_id,row,deuce_wide,deuce_middle,deuce_t,ad_wide,ad_middle,ad_t,err_net,err_wide,err_deep,err_wide_deep,err_foot,err_unknown",
+          "git_blob_sha1_from_tree": "63a29360b89aa739b8bd4a86acc21db990307875",
+          "whole_file_size_from_git_tree": 787852,
+          "full_file_sha256": null
+        },
+        "charting-m-stats-ShotTypes.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4ae95cee9897b767d6e0b598b0e3345224db3fe0/charting-m-stats-ShotTypes.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2019_charting-m-stats-ShotTypes.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 116,
+          "sha256": "9329013190441a9c6da12c5b652b93fdf389abff84d7e4681b57c7f6cf5131c8",
+          "retrieved_at_utc": null,
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:47:05.453237+00:00",
+          "content_scope": "first line only; response stream closed, complete data file not downloaded",
+          "header": "match_id,player,row,shots,pt_ending,winners,induced_forced,unforced,serve_return,shots_in_pts_won,shots_in_pts_lost",
+          "git_blob_sha1_from_tree": "084ca7211a0229792653bb16016887b226a5fa42",
+          "whole_file_size_from_git_tree": 2473097,
+          "full_file_sha256": null
+        }
+      }
+    },
+    {
+      "validation_year": 2020,
+      "validation_target_count": 1214,
+      "earliest_target_nominal_day": "2020-01-06",
+      "earliest_T_minus_21_day": "2019-12-16",
+      "commit_sha": "3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1",
+      "author_date": "2019-12-02T15:10:18Z",
+      "committer_date": "2019-12-02T15:10:18Z",
+      "commit_message": "thru 2 dec 2019\n\na few dupes removed; lots of new matches added.",
+      "commit_signature_verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "selection_scope": "latest returned change of charting-m-matches.csv at or before conservative cutoff-day 00:00 UTC; not proven latest change of every aggregate file",
+      "commit_api_cache": {
+        "url": "https://api.github.com/repos/JeffSackmann/tennis_MatchChartingProject/commits?path=charting-m-matches.csv&until=2019-12-16T00:00:00Z&per_page=1",
+        "cache_path": "/tmp/atp-round13-mcp-probe/commits_2020.json",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 3554,
+        "sha256": "e0fb4c7a25400c7a0652698a2863b789b28ed8aca89b456c92032ed85a4addff",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:23.658638+00:00",
+        "content_scope": "full_file"
+      },
+      "metadata": {
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1/charting-m-matches.csv",
+        "cache_path": "/tmp/atp-round13-mcp-probe/2020_matches.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 354219,
+        "sha256": "2ab565b753724e335e3320bc3b71e51f869b763a52c93b216dc1eb1202e25d4c",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:57.333240+00:00",
+        "content_scope": "full_file",
+        "physical_data_lines": 2322,
+        "unique_match_ids": 2318,
+        "duplicate_match_ids": {
+          "19920606-M-Roland_Garros-SF-Jim_Courier-Andre_Agassi": 2,
+          "19910907-M-US_Open-SF-Jim_Courier-Jimmy_Connors": 2,
+          "19890609-M-Roland_Garros-SF-Michael_Chang-Andrei_Chesnokov": 2,
+          "19850907-M-US_Open-SF-Ivan_Lendl-Jimmy_Connors": 2
+        },
+        "duplicate_excess_rows": 4,
+        "header": [
+          "match_id",
+          "Player 1",
+          "Player 2",
+          "Pl 1 hand",
+          "Pl 2 hand",
+          "Gender",
+          "Date",
+          "Tournament",
+          "Round",
+          "Time",
+          "Court",
+          "Surface",
+          "Umpire",
+          "Best of",
+          "Final TB?",
+          "Charted by"
+        ],
+        "source_date_range_from_composite_id": [
+          "19740714",
+          "20191120"
+        ],
+        "odd_quote_lines": [
+          {
+            "one_based_line": 841,
+            "match_id": "20160304-M-Davis_Cup_World_Group_R1-RR-Frank_Dancevic-Gael_Monfils",
+            "reason": "unclosed opening quote in Court field; later columns not accepted by this probe"
+          }
+        ],
+        "encoding": {
+          "strict_utf8_valid": false,
+          "first_error_byte_offset": 159406,
+          "first_error_bytes_hex": "e964726963204d6f75726965",
+          "canonical_encoding_verified": false,
+          "diagnostic_decode": "latin1 lossless byte mapping only, not a repair or verified character interpretation"
+        },
+        "parsing_scope": "physical lines, comma-separated ID/first two names, and date in composite ID only; full CSV row semantics not certified",
+        "git_blob_sha1": "366e4267df8a73af8c01973c8268086d15c7f8c5"
+      },
+      "readme": {
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1/README.md",
+        "cache_path": "/tmp/atp-round13-mcp-probe/2020_readme.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 4663,
+        "sha256": "fca0888125a26afdaf9b31055af9c08ed968c14ba8351cabe8c44055c86d56db",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:57.485476+00:00",
+        "content_scope": "full_file"
+      },
+      "tree": {
+        "url": "https://api.github.com/repos/JeffSackmann/tennis_MatchChartingProject/git/trees/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1?recursive=1",
+        "cache_path": "/tmp/atp-round13-mcp-probe/2020_tree.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 11267,
+        "sha256": "58245f6792965dbf44ca8bab0a5f98b4bc6a2812cc10e7758a7e9356588b111d",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:57.703667+00:00",
+        "content_scope": "full_file"
+      },
+      "male_aggregate_files_present": [
+        "charting-m-stats-KeyPointsReturn.csv",
+        "charting-m-stats-KeyPointsServe.csv",
+        "charting-m-stats-NetPoints.csv",
+        "charting-m-stats-Overview.csv",
+        "charting-m-stats-Rally.csv",
+        "charting-m-stats-ReturnDepth.csv",
+        "charting-m-stats-ReturnOutcomes.csv",
+        "charting-m-stats-ServeBasics.csv",
+        "charting-m-stats-ServeDirection.csv",
+        "charting-m-stats-ServeInfluence.csv",
+        "charting-m-stats-ShotDir.csv",
+        "charting-m-stats-ShotDirOutcomes.csv",
+        "charting-m-stats-ShotDirection.csv",
+        "charting-m-stats-ShotTypes.csv",
+        "charting-m-stats-SnV.csv",
+        "charting-m-stats-SvBreakSplit.csv",
+        "charting-m-stats-SvBreakTotal.csv"
+      ],
+      "checked_headers": {
+        "charting-m-points.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1/charting-m-points.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2020_charting-m-points.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 365,
+          "sha256": "53a8065d3f8086743c8481810a63a07d2e688c47429eb9c372cc9ed3c35f6bca",
+          "retrieved_at_utc": null,
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:47:07.140232+00:00",
+          "content_scope": "first line only; response stream closed, complete data file not downloaded",
+          "header": "match_id,Pt,Set1,Set2,Gm1,Gm2,Pts,Gm#,TbSet,TB?,TBpt,Svr,Ret,Serving,1st,2nd,Notes,1stNoLet,2ndNoLet,1stSV,2ndSV,1stNoSV,2ndNoSV,1stIn,2ndIn,isRally1st,isRally2nd,Sv1,Sv2,Rally,isAce,isUnret,isRallyWinner,isForced,isUnforced,isDouble,rallyNoSpec,rallyNoError,rallyNoDirection,rallyLen,PtWinner,isSvrWinner,PtsAfter,GmW,Gm1,Gm2,SetW,Set1,Set2,RevTB,TBrev,rallyCount",
+          "git_blob_sha1_from_tree": "d52992273343e279783e5057c94b40d01dbc2896",
+          "whole_file_size_from_git_tree": 97466104,
+          "full_file_sha256": null
+        },
+        "charting-m-stats-ReturnDepth.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1/charting-m-stats-ReturnDepth.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2020_charting-m-stats-ReturnDepth.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 103,
+          "sha256": "750fd77b6d497771a5f8d3037815f71a85d8c5e7134af3fc7b5e1c16c65c3348",
+          "retrieved_at_utc": null,
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:47:06.888090+00:00",
+          "content_scope": "first line only; response stream closed, complete data file not downloaded",
+          "header": "match_id,player,row,returnable,shallow,deep,very_deep,unforced,err_net,err_deep,err_wide,err_wide_deep",
+          "git_blob_sha1_from_tree": "5789a3de85eb2f2035ea2ae8dd89a21ea345b29d",
+          "whole_file_size_from_git_tree": 6836270,
+          "full_file_sha256": null
+        },
+        "charting-m-stats-ServeDirection.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1/charting-m-stats-ServeDirection.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2020_charting-m-stats-ServeDirection.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 129,
+          "sha256": "4d6b55cf4d61f32d2e8ac7c63180974f9b6050801fd307cb58b4d1ede5975de3",
+          "retrieved_at_utc": null,
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:47:05.753680+00:00",
+          "content_scope": "first line only; response stream closed, complete data file not downloaded",
+          "header": "match_id,row,deuce_wide,deuce_middle,deuce_t,ad_wide,ad_middle,ad_t,err_net,err_wide,err_deep,err_wide_deep,err_foot,err_unknown",
+          "git_blob_sha1_from_tree": "f1041b638a42cfe5dbb20e60f95e26a9d15f9804",
+          "whole_file_size_from_git_tree": 1242909,
+          "full_file_sha256": null
+        },
+        "charting-m-stats-ShotTypes.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1/charting-m-stats-ShotTypes.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2020_charting-m-stats-ShotTypes.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 116,
+          "sha256": "9329013190441a9c6da12c5b652b93fdf389abff84d7e4681b57c7f6cf5131c8",
+          "retrieved_at_utc": null,
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:47:07.505867+00:00",
+          "content_scope": "first line only; response stream closed, complete data file not downloaded",
+          "header": "match_id,player,row,shots,pt_ending,winners,induced_forced,unforced,serve_return,shots_in_pts_won,shots_in_pts_lost",
+          "git_blob_sha1_from_tree": "5e8be53d91f448a008c7c0b7f20009027613fc92",
+          "whole_file_size_from_git_tree": 8811124,
+          "full_file_sha256": null
+        }
+      }
+    },
+    {
+      "validation_year": 2021,
+      "validation_target_count": 2388,
+      "earliest_target_nominal_day": "2021-01-04",
+      "earliest_T_minus_21_day": "2020-12-14",
+      "commit_sha": "34bad79b7011e2502a2fa275c441ccc92f04f32b",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/34bad79b7011e2502a2fa275c441ccc92f04f32b",
+      "author_date": "2020-03-18T18:48:25Z",
+      "committer_date": "2020-03-18T18:48:25Z",
+      "commit_message": "thru 18 mar 2020",
+      "commit_signature_verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "selection_scope": "latest returned change of charting-m-matches.csv at or before conservative cutoff-day 00:00 UTC; not proven latest change of every aggregate file",
+      "commit_api_cache": {
+        "url": "https://api.github.com/repos/JeffSackmann/tennis_MatchChartingProject/commits?path=charting-m-matches.csv&until=2020-12-14T00:00:00Z&per_page=1",
+        "cache_path": "/tmp/atp-round13-mcp-probe/commits_2021.json",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 3504,
+        "sha256": "bddb9838d1f8a2cc57fee0cda867fcaa53d199b73f1bcd553ae558cd96f420f9",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:23.693307+00:00",
+        "content_scope": "full_file"
+      },
+      "metadata": {
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/34bad79b7011e2502a2fa275c441ccc92f04f32b/charting-m-matches.csv",
+        "cache_path": "/tmp/atp-round13-mcp-probe/2021_matches.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 394491,
+        "sha256": "a6465f6c9ec1ecc70b8b5d5d056ffcb6364db37024d8e86b477f8e6857711c6d",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:57.701362+00:00",
+        "content_scope": "full_file",
+        "physical_data_lines": 2577,
+        "unique_match_ids": 2573,
+        "duplicate_match_ids": {
+          "19920606-M-Roland_Garros-SF-Jim_Courier-Andre_Agassi": 2,
+          "19910907-M-US_Open-SF-Jim_Courier-Jimmy_Connors": 2,
+          "19890609-M-Roland_Garros-SF-Michael_Chang-Andrei_Chesnokov": 2,
+          "19850907-M-US_Open-SF-Ivan_Lendl-Jimmy_Connors": 2
+        },
+        "duplicate_excess_rows": 4,
+        "header": [
+          "match_id",
+          "Player 1",
+          "Player 2",
+          "Pl 1 hand",
+          "Pl 2 hand",
+          "Gender",
+          "Date",
+          "Tournament",
+          "Round",
+          "Time",
+          "Court",
+          "Surface",
+          "Umpire",
+          "Best of",
+          "Final TB?",
+          "Charted by"
+        ],
+        "source_date_range_from_composite_id": [
+          "19700704",
+          "20200307"
+        ],
+        "odd_quote_lines": [
+          {
+            "one_based_line": 955,
+            "match_id": "20160304-M-Davis_Cup_World_Group_R1-RR-Frank_Dancevic-Gael_Monfils",
+            "reason": "unclosed opening quote in Court field; later columns not accepted by this probe"
+          }
+        ],
+        "encoding": {
+          "strict_utf8_valid": false,
+          "first_error_byte_offset": 1254,
+          "first_error_bytes_hex": "8e6c696520546f757274652c",
+          "canonical_encoding_verified": false,
+          "diagnostic_decode": "latin1 lossless byte mapping only, not a repair or verified character interpretation"
+        },
+        "parsing_scope": "physical lines, comma-separated ID/first two names, and date in composite ID only; full CSV row semantics not certified",
+        "git_blob_sha1": "eacdb7ae9f2d8457b74b92f9b77e780cb3e91921"
+      },
+      "readme": {
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/34bad79b7011e2502a2fa275c441ccc92f04f32b/README.md",
+        "cache_path": "/tmp/atp-round13-mcp-probe/2021_readme.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 4663,
+        "sha256": "fca0888125a26afdaf9b31055af9c08ed968c14ba8351cabe8c44055c86d56db",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:57.601093+00:00",
+        "content_scope": "full_file"
+      },
+      "tree": {
+        "url": "https://api.github.com/repos/JeffSackmann/tennis_MatchChartingProject/git/trees/34bad79b7011e2502a2fa275c441ccc92f04f32b?recursive=1",
+        "cache_path": "/tmp/atp-round13-mcp-probe/2021_tree.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 11017,
+        "sha256": "bdd74a186c6ad9e05c710abaf5cf947fb039b441ae1ab1a169a497346b6347b6",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:57.805737+00:00",
+        "content_scope": "full_file"
+      },
+      "male_aggregate_files_present": [
+        "charting-m-stats-KeyPointsReturn.csv",
+        "charting-m-stats-KeyPointsServe.csv",
+        "charting-m-stats-NetPoints.csv",
+        "charting-m-stats-Overview.csv",
+        "charting-m-stats-Rally.csv",
+        "charting-m-stats-ReturnDepth.csv",
+        "charting-m-stats-ReturnOutcomes.csv",
+        "charting-m-stats-ServeBasics.csv",
+        "charting-m-stats-ServeDirection.csv",
+        "charting-m-stats-ServeInfluence.csv",
+        "charting-m-stats-ShotDir.csv",
+        "charting-m-stats-ShotDirOutcomes.csv",
+        "charting-m-stats-ShotDirection.csv",
+        "charting-m-stats-ShotTypes.csv",
+        "charting-m-stats-SnV.csv",
+        "charting-m-stats-SvBreakSplit.csv",
+        "charting-m-stats-SvBreakTotal.csv"
+      ],
+      "checked_headers": {
+        "charting-m-points.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/34bad79b7011e2502a2fa275c441ccc92f04f32b/charting-m-points.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2021_charting-m-points.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 277,
+          "sha256": "73848730752c7db42735031ccd455f2eccfed4c02c4d701fa118eb980cec0757",
+          "retrieved_at_utc": null,
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:47:08.959388+00:00",
+          "content_scope": "first line only; response stream closed, complete data file not downloaded",
+          "header": "match_id,Pt,Set1,Set2,Gm1,Gm2,Pts,Gm#,TbSet,TB?,TBpt,Svr,Ret,Serving,1st,2nd,Notes,1stSV,2ndSV,1stIn,2ndIn,isRally1st,isRally2nd,Sv1,Sv2,Rally,isAce,isUnret,isRallyWinner,isForced,isUnforced,isDouble,rallyLen,PtWinner,isSvrWinner,PtsAfter,GmW,Gm1,Gm2,SetW,Set1,Set2,rallyCount",
+          "git_blob_sha1_from_tree": "515dd4170d983b14f87470fad01744fca5f66a47",
+          "whole_file_size_from_git_tree": 85127329,
+          "full_file_sha256": null
+        },
+        "charting-m-stats-ReturnDepth.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/34bad79b7011e2502a2fa275c441ccc92f04f32b/charting-m-stats-ReturnDepth.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2021_charting-m-stats-ReturnDepth.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 103,
+          "sha256": "750fd77b6d497771a5f8d3037815f71a85d8c5e7134af3fc7b5e1c16c65c3348",
+          "retrieved_at_utc": null,
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:47:08.665542+00:00",
+          "content_scope": "first line only; response stream closed, complete data file not downloaded",
+          "header": "match_id,player,row,returnable,shallow,deep,very_deep,unforced,err_net,err_deep,err_wide,err_wide_deep",
+          "git_blob_sha1_from_tree": "34b9a7cfa00a3f3c8f8589e6889fd7f9e3b142a5",
+          "whole_file_size_from_git_tree": 7586386,
+          "full_file_sha256": null
+        },
+        "charting-m-stats-ServeDirection.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/34bad79b7011e2502a2fa275c441ccc92f04f32b/charting-m-stats-ServeDirection.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2021_charting-m-stats-ServeDirection.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 129,
+          "sha256": "4d6b55cf4d61f32d2e8ac7c63180974f9b6050801fd307cb58b4d1ede5975de3",
+          "retrieved_at_utc": null,
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:47:07.696766+00:00",
+          "content_scope": "first line only; response stream closed, complete data file not downloaded",
+          "header": "match_id,row,deuce_wide,deuce_middle,deuce_t,ad_wide,ad_middle,ad_t,err_net,err_wide,err_deep,err_wide_deep,err_foot,err_unknown",
+          "git_blob_sha1_from_tree": "8956a44fd8f025701ba219be7065ea994c9fa4db",
+          "whole_file_size_from_git_tree": 1381321,
+          "full_file_sha256": null
+        },
+        "charting-m-stats-ShotTypes.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/34bad79b7011e2502a2fa275c441ccc92f04f32b/charting-m-stats-ShotTypes.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2021_charting-m-stats-ShotTypes.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 116,
+          "sha256": "9329013190441a9c6da12c5b652b93fdf389abff84d7e4681b57c7f6cf5131c8",
+          "retrieved_at_utc": null,
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:47:09.704320+00:00",
+          "content_scope": "first line only; response stream closed, complete data file not downloaded",
+          "header": "match_id,player,row,shots,pt_ending,winners,induced_forced,unforced,serve_return,shots_in_pts_won,shots_in_pts_lost",
+          "git_blob_sha1_from_tree": "0bae3a8e81f1e05f5221505752f937363113575b",
+          "whole_file_size_from_git_tree": 9793552,
+          "full_file_sha256": null
+        }
+      }
+    },
+    {
+      "validation_year": 2022,
+      "validation_target_count": 2528,
+      "earliest_target_nominal_day": "2022-01-03",
+      "earliest_T_minus_21_day": "2021-12-13",
+      "commit_sha": "79fc7a739c77e7d2897ad161626b00baedf3139b",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/79fc7a739c77e7d2897ad161626b00baedf3139b",
+      "author_date": "2021-11-14T23:15:55Z",
+      "committer_date": "2021-11-14T23:15:55Z",
+      "commit_message": "thru 15 nov 2021",
+      "commit_signature_verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      },
+      "selection_scope": "Latest committer date <= 2021-12-13T00:00:00Z among the previously cached 49 metadata-path commits. Not a fresh API selection request and not proof of latest change of all aggregates.",
+      "commit_selection_cache": {
+        "url": "https://api.github.com/repos/JeffSackmann/tennis_MatchChartingProject/commits?path=charting-m-matches.csv&until=2022-12-31&per_page=100",
+        "cache_path": "/tmp/atp-round13-mcp-probe/commits_2022.json",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 4137,
+        "sha256": "5c185bbeee4139a6a5466ea943a6156fa509a7d82f37b08c66087f06211dcebc",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:58:24.561273+00:00",
+        "content_scope": "derived single-entry JSON extracted from cached commits_history.json, not an original new API response",
+        "parent_response_sha256": "af6f10eaf41c02c8e5721f959a0df361dbaaeb1163ef07912ea828d5d15afd4b"
+      },
+      "metadata": {
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/79fc7a739c77e7d2897ad161626b00baedf3139b/charting-m-matches.csv",
+        "cache_path": "/tmp/atp-round13-mcp-probe/2022_matches.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 507491,
+        "sha256": "d9e40e4ae7900913a1d3faf435fcc6c3bac3648b6b543758f4a0fe0c0920725d",
+        "retrieved_at_utc": "2026-11-28T16:58:42.206125+00:00",
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:58:42.205130+00:00",
+        "content_scope": "full_file",
+        "physical_data_lines": 3307,
+        "unique_match_ids": 3299,
+        "duplicate_match_ids": {
+          "20190212-M-Buenos_Aires-R16-Aljaz_Bedene-Diego_Schwartzman": 2,
+          "19990704-M-Wimbledon-F-Pete_Sampras-Andre_Agassi": 2,
+          "19930704-M-Wimbledon-F-Jim_Courier-Pete_Sampras": 2,
+          "19920705-M-Wimbledon-F-Andre_Agassi-Goran_Ivanisevic": 2,
+          "19920606-M-Roland_Garros-SF-Jim_Courier-Andre_Agassi": 2,
+          "19910907-M-US_Open-SF-Jim_Courier-Jimmy_Connors": 2,
+          "19890609-M-Roland_Garros-SF-Michael_Chang-Andrei_Chesnokov": 2,
+          "19850907-M-US_Open-SF-Ivan_Lendl-Jimmy_Connors": 2
+        },
+        "duplicate_excess_rows": 8,
+        "header": [
+          "match_id",
+          "Player 1",
+          "Player 2",
+          "Pl 1 hand",
+          "Pl 2 hand",
+          "Gender",
+          "Date",
+          "Tournament",
+          "Round",
+          "Time",
+          "Court",
+          "Surface",
+          "Umpire",
+          "Best of",
+          "Final TB?",
+          "Charted by"
+        ],
+        "source_date_range_from_composite_id": [
+          "19600529",
+          "20211109"
+        ],
+        "odd_quote_lines": [
+          {
+            "one_based_line": 94,
+            "match_id": "20210729-M-Olympics-QF-Jeremy_Chardy-Alexander_Zverev",
+            "reason": "unclosed opening quote in Court field; later columns not accepted by this probe"
+          }
+        ],
+        "encoding": {
+          "strict_utf8_valid": false,
+          "first_error_byte_offset": 244489,
+          "first_error_bytes_hex": "e1676963612c436c61792c4d",
+          "canonical_encoding_verified": false,
+          "diagnostic_decode": "latin1 lossless byte mapping only, not a repair or verified character interpretation"
+        },
+        "parsing_scope": "physical lines, comma-separated ID/first two names, and date in composite ID only; full CSV row semantics not certified",
+        "git_blob_sha1": "3d98e49b6d05aebeff4d8f6806dc47ce182a6a5e",
+        "earlier_quote_anomaly_revision": {
+          "match_id": "20160304-M-Davis_Cup_World_Group_R1-RR-Frank_Dancevic-Gael_Monfils",
+          "one_based_line_in_this_snapshot": 1328,
+          "odd_quote_in_this_snapshot": false,
+          "contrast": "Same ID had an unmatched quote in the three earlier investigated snapshots. This is evidence of versioned correction, not authorization to backfill that correction."
+        }
+      },
+      "readme": {
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/79fc7a739c77e7d2897ad161626b00baedf3139b/README.md",
+        "cache_path": "/tmp/atp-round13-mcp-probe/2022_readme.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 4663,
+        "sha256": "fca0888125a26afdaf9b31055af9c08ed968c14ba8351cabe8c44055c86d56db",
+        "retrieved_at_utc": "2026-11-28T16:58:42.089379+00:00",
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:58:42.089100+00:00",
+        "content_scope": "full_file"
+      },
+      "tree": {
+        "url": "https://api.github.com/repos/JeffSackmann/tennis_MatchChartingProject/git/trees/79fc7a739c77e7d2897ad161626b00baedf3139b?recursive=1",
+        "cache_path": "/tmp/atp-round13-mcp-probe/2022_tree.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 10760,
+        "sha256": "24ee0a87e98b00d672c3b949ce3487e40843f4a41be16acade1c639984b16ae5",
+        "retrieved_at_utc": "2026-11-28T16:58:42.201385+00:00",
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:58:42.201110+00:00",
+        "content_scope": "full_file"
+      },
+      "male_aggregate_files_present": [
+        "charting-m-stats-KeyPointsReturn.csv",
+        "charting-m-stats-KeyPointsServe.csv",
+        "charting-m-stats-NetPoints.csv",
+        "charting-m-stats-Overview.csv",
+        "charting-m-stats-Rally.csv",
+        "charting-m-stats-ReturnDepth.csv",
+        "charting-m-stats-ReturnOutcomes.csv",
+        "charting-m-stats-ServeBasics.csv",
+        "charting-m-stats-ServeDirection.csv",
+        "charting-m-stats-ServeInfluence.csv",
+        "charting-m-stats-ShotDirOutcomes.csv",
+        "charting-m-stats-ShotDirection.csv",
+        "charting-m-stats-ShotTypes.csv",
+        "charting-m-stats-SnV.csv",
+        "charting-m-stats-SvBreakSplit.csv",
+        "charting-m-stats-SvBreakTotal.csv"
+      ],
+      "checked_headers": {
+        "charting-m-points.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/79fc7a739c77e7d2897ad161626b00baedf3139b/charting-m-points.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2022_charting-m-points.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 196,
+          "sha256": "6858b4c8030a8a6ed185d9b678231cf49ce10852bff55210934a8ea292af946d",
+          "retrieved_at_utc": "2026-11-28T16:59:01.119116+00:00",
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:59:01.118822+00:00",
+          "content_scope": "first line only; response stream closed without downloading complete body",
+          "header": "match_id,Pt,Set1,Set2,Gm1,Gm2,Pts,Gm#,TbSet,TB?,TBpt,Svr,Ret,Serving,1st,2nd,Notes,1stSV,2ndSV,1stIn,2ndIn,isAce,isUnret,isRallyWinner,isForced,isUnforced,isDouble,PtWinner,isSvrWinner,rallyCount",
+          "git_blob_sha1_from_tree": "db78c2cb6eaafc49511b6fab75b15926c5845666",
+          "whole_file_size_from_git_tree": 88654293,
+          "full_file_sha256": null
+        },
+        "charting-m-stats-ServeDirection.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/79fc7a739c77e7d2897ad161626b00baedf3139b/charting-m-stats-ServeDirection.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2022_charting-m-stats-ServeDirection.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 129,
+          "sha256": "4d6b55cf4d61f32d2e8ac7c63180974f9b6050801fd307cb58b4d1ede5975de3",
+          "retrieved_at_utc": "2026-11-28T16:58:59.770191+00:00",
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:58:59.769927+00:00",
+          "content_scope": "first line only; response stream closed without downloading complete body",
+          "header": "match_id,row,deuce_wide,deuce_middle,deuce_t,ad_wide,ad_middle,ad_t,err_net,err_wide,err_deep,err_wide_deep,err_foot,err_unknown",
+          "git_blob_sha1_from_tree": "cfa359e0c35a0b6b7e666cf3a01b494580a8c31f",
+          "whole_file_size_from_git_tree": 1250604,
+          "full_file_sha256": null
+        },
+        "charting-m-stats-ReturnDepth.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/79fc7a739c77e7d2897ad161626b00baedf3139b/charting-m-stats-ReturnDepth.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2022_charting-m-stats-ReturnDepth.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 103,
+          "sha256": "750fd77b6d497771a5f8d3037815f71a85d8c5e7134af3fc7b5e1c16c65c3348",
+          "retrieved_at_utc": "2026-11-28T16:59:00.574549+00:00",
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:59:00.574350+00:00",
+          "content_scope": "first line only; response stream closed without downloading complete body",
+          "header": "match_id,player,row,returnable,shallow,deep,very_deep,unforced,err_net,err_deep,err_wide,err_wide_deep",
+          "git_blob_sha1_from_tree": "1f41bbc59f15df58536eec577f10a659cbd49e8e",
+          "whole_file_size_from_git_tree": 6870064,
+          "full_file_sha256": null
+        },
+        "charting-m-stats-ShotTypes.csv": {
+          "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/79fc7a739c77e7d2897ad161626b00baedf3139b/charting-m-stats-ShotTypes.csv",
+          "cache_path": "/tmp/atp-round13-mcp-probe/2022_charting-m-stats-ShotTypes.csv.header.txt",
+          "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+          "bytes": 116,
+          "sha256": "9329013190441a9c6da12c5b652b93fdf389abff84d7e4681b57c7f6cf5131c8",
+          "retrieved_at_utc": "2026-11-28T16:59:00.482976+00:00",
+          "retrieval_day_context": "2026-11-28",
+          "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:59:00.482919+00:00",
+          "content_scope": "first line only; response stream closed without downloading complete body",
+          "header": "match_id,player,row,shots,pt_ending,winners,induced_forced,unforced,serve_return,shots_in_pts_won,shots_in_pts_lost",
+          "git_blob_sha1_from_tree": "ac83c5164bbaf16bc9898b0ea6aaf1b40c75bcb1",
+          "whole_file_size_from_git_tree": 8850859,
+          "full_file_sha256": null
+        }
+      }
+    }
+  ],
+  "metadata_path_history": {
+    "api_cache": {
+      "url": "https://api.github.com/repos/JeffSackmann/tennis_MatchChartingProject/commits?path=charting-m-matches.csv&until=2022-12-31&per_page=100",
+      "cache_path": "/tmp/atp-round13-mcp-probe/commits_history.json",
+      "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+      "bytes": 172599,
+      "sha256": "af6f10eaf41c02c8e5721f959a0df361dbaaeb1163ef07912ea828d5d15afd4b",
+      "retrieved_at_utc": null,
+      "retrieval_day_context": "2026-11-28",
+      "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:23.927940+00:00",
+      "content_scope": "full_file"
+    },
+    "returned_commits": 49,
+    "returned_by_committer_year": {
+      "2015": 9,
+      "2016": 5,
+      "2017": 2,
+      "2018": 5,
+      "2019": 3,
+      "2020": 4,
+      "2021": 13,
+      "2022": 8
+    },
+    "scope": "Current reachable commit history for this one path through 2022; not an independent public archive and not proof about deleted or renamed repositories/paths.",
+    "commits": [
+      {
+        "sha": "433143ec2aabfffa30baf4d81f2ae20759b8f63a",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/433143ec2aabfffa30baf4d81f2ae20759b8f63a",
+        "author_date": "2022-12-04T13:48:33Z",
+        "committer_date": "2022-12-04T13:48:33Z",
+        "message": "thru 4 dec 2022\n\n-points- files separated into multiple files per gender, since the single files were getting too big for GitHub to handle comfortably."
+      },
+      {
+        "sha": "e058f9955cac2b8fc67b53329ee887b12469b159",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/e058f9955cac2b8fc67b53329ee887b12469b159",
+        "author_date": "2022-07-16T18:14:47Z",
+        "committer_date": "2022-07-16T18:14:47Z",
+        "message": "thru 16 jul 2022"
+      },
+      {
+        "sha": "ebe36916a5ef9acba51d495f224d5b4d2aa825e1",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/ebe36916a5ef9acba51d495f224d5b4d2aa825e1",
+        "author_date": "2022-06-15T09:42:03Z",
+        "committer_date": "2022-06-15T09:42:03Z",
+        "message": "thru 15 jun 2022"
+      },
+      {
+        "sha": "18c2022073800d71d31f99ace48819ad5067f1f6",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/18c2022073800d71d31f99ace48819ad5067f1f6",
+        "author_date": "2022-05-15T08:36:19Z",
+        "committer_date": "2022-05-15T08:36:19Z",
+        "message": "thru 15 may 2022"
+      },
+      {
+        "sha": "8557dffe3ff97d7a289c0dd8b3c8b667787fc0d1",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/8557dffe3ff97d7a289c0dd8b3c8b667787fc0d1",
+        "author_date": "2022-04-15T17:46:51Z",
+        "committer_date": "2022-04-15T17:46:51Z",
+        "message": "thru 15 apr 2022"
+      },
+      {
+        "sha": "a216edcdb3f984678c1defbb88f83a07f394fe19",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/a216edcdb3f984678c1defbb88f83a07f394fe19",
+        "author_date": "2022-03-15T11:43:28Z",
+        "committer_date": "2022-03-15T11:43:28Z",
+        "message": "thru 15 mar 2022\n\nplus name changes for Osorio, Fernandez, and Cristian."
+      },
+      {
+        "sha": "f82e786a931a1ed5b4fcb52a1abb172d90493efd",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/f82e786a931a1ed5b4fcb52a1abb172d90493efd",
+        "author_date": "2022-02-15T10:33:00Z",
+        "committer_date": "2022-02-15T10:33:00Z",
+        "message": "thru 15 feb 2022\n\nregular update, plus some name corrections to sync with the tennis_atp and tennis_wta repos"
+      },
+      {
+        "sha": "2a53179d70c82b23484b6bb3a134f2c80300468d",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/2a53179d70c82b23484b6bb3a134f2c80300468d",
+        "author_date": "2022-01-15T11:32:18Z",
+        "committer_date": "2022-01-15T11:32:18Z",
+        "message": "thru 15 jan 2022"
+      },
+      {
+        "sha": "5ecb4f51f4a3b2b84c8848254d194fb5429a7b00",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/5ecb4f51f4a3b2b84c8848254d194fb5429a7b00",
+        "author_date": "2021-12-16T08:36:25Z",
+        "committer_date": "2021-12-16T08:36:25Z",
+        "message": "thru 16 dec 2021"
+      },
+      {
+        "sha": "79fc7a739c77e7d2897ad161626b00baedf3139b",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/79fc7a739c77e7d2897ad161626b00baedf3139b",
+        "author_date": "2021-11-14T23:15:55Z",
+        "committer_date": "2021-11-14T23:15:55Z",
+        "message": "thru 15 nov 2021"
+      },
+      {
+        "sha": "e5940d797864ded7586c29c7dd7329d603b566cf",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/e5940d797864ded7586c29c7dd7329d603b566cf",
+        "author_date": "2021-10-15T10:01:05Z",
+        "committer_date": "2021-10-15T10:01:05Z",
+        "message": "thru 15 oct 2021"
+      },
+      {
+        "sha": "a88ca33d5a2fd87d8a9dd31cfbaea235a2fdbad7",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/a88ca33d5a2fd87d8a9dd31cfbaea235a2fdbad7",
+        "author_date": "2021-09-16T07:41:08Z",
+        "committer_date": "2021-09-16T07:41:08Z",
+        "message": "thru 16 sep 2021"
+      },
+      {
+        "sha": "7917f688f66890f41894906fbe86bd4e4eeff0b1",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/7917f688f66890f41894906fbe86bd4e4eeff0b1",
+        "author_date": "2021-08-15T10:40:46Z",
+        "committer_date": "2021-08-15T10:40:46Z",
+        "message": "thru 15 aug 2021"
+      },
+      {
+        "sha": "cd2087a38a2b33f5c547a052e9f8503ef33da30d",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/cd2087a38a2b33f5c547a052e9f8503ef33da30d",
+        "author_date": "2021-07-15T08:17:30Z",
+        "committer_date": "2021-07-15T08:17:30Z",
+        "message": "thru 15 jul 2021"
+      },
+      {
+        "sha": "244d3d51e5c2a388d171d64a864e2c036aa48ada",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/244d3d51e5c2a388d171d64a864e2c036aa48ada",
+        "author_date": "2021-07-01T10:54:58Z",
+        "committer_date": "2021-07-01T10:54:58Z",
+        "message": "thru 1 jul 2021"
+      },
+      {
+        "sha": "e00ed7e45b3c5e73a6083b19b4ff307b10d9152b",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/e00ed7e45b3c5e73a6083b19b4ff307b10d9152b",
+        "author_date": "2021-06-15T09:29:53Z",
+        "committer_date": "2021-06-15T09:29:53Z",
+        "message": "thru 15 jun 2021"
+      },
+      {
+        "sha": "a0fdc7932d26538c65478312d21d6b9a7ccc1e53",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/a0fdc7932d26538c65478312d21d6b9a7ccc1e53",
+        "author_date": "2021-05-15T11:59:13Z",
+        "committer_date": "2021-05-15T11:59:13Z",
+        "message": "thru 15 may 2021"
+      },
+      {
+        "sha": "dec6ab16d30831e659a25f9ed754bdaf34b6598b",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/dec6ab16d30831e659a25f9ed754bdaf34b6598b",
+        "author_date": "2021-04-17T11:50:24Z",
+        "committer_date": "2021-04-17T11:50:24Z",
+        "message": "thru 17 apr 2021"
+      },
+      {
+        "sha": "4b5c343cd761675041ca2fad7ec8cbc27a22838b",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/4b5c343cd761675041ca2fad7ec8cbc27a22838b",
+        "author_date": "2021-03-23T12:13:13Z",
+        "committer_date": "2021-03-23T12:13:13Z",
+        "message": "fix/add metadata\n\nthanks to Carrie, hundreds of metadata additions and corrections including new match times, corrected/standardized umpire names, and more.\n\nAlso a few new matches since last week's update."
+      },
+      {
+        "sha": "3f7e024f0dd14308944257df02bf9d03228613fa",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/3f7e024f0dd14308944257df02bf9d03228613fa",
+        "author_date": "2021-03-16T10:42:58Z",
+        "committer_date": "2021-03-16T10:42:58Z",
+        "message": "thru 16 mar 2021"
+      },
+      {
+        "sha": "9dcc0810ef4d914fdbc5fa3588cc23ed28e9848e",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/9dcc0810ef4d914fdbc5fa3588cc23ed28e9848e",
+        "author_date": "2021-02-15T12:08:51Z",
+        "committer_date": "2021-02-15T12:08:51Z",
+        "message": "thru 15 feb 2021\n\nmany new matches, including a few from week 1 of the AO"
+      },
+      {
+        "sha": "0ec18a2d098966f9dbdaf340f754244994e97815",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/0ec18a2d098966f9dbdaf340f754244994e97815",
+        "author_date": "2020-12-24T11:44:56Z",
+        "committer_date": "2020-12-24T11:44:56Z",
+        "message": "thru 24 dec 2020\n\nmerry christmas!"
+      },
+      {
+        "sha": "34bad79b7011e2502a2fa275c441ccc92f04f32b",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/34bad79b7011e2502a2fa275c441ccc92f04f32b",
+        "author_date": "2020-03-18T18:48:25Z",
+        "committer_date": "2020-03-18T18:48:25Z",
+        "message": "thru 18 mar 2020"
+      },
+      {
+        "sha": "86a7d596aa33b87ad0e4277c27ae25722e616467",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/86a7d596aa33b87ad0e4277c27ae25722e616467",
+        "author_date": "2020-02-18T19:09:52Z",
+        "committer_date": "2020-02-18T19:09:52Z",
+        "message": "thru 18 feb 2020"
+      },
+      {
+        "sha": "9abf9be01e60a53a0147dbb1bbba61853157777e",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/9abf9be01e60a53a0147dbb1bbba61853157777e",
+        "author_date": "2020-01-20T12:44:00Z",
+        "committer_date": "2020-01-20T12:44:00Z",
+        "message": "thru 20 jan 2020\n\nnote: deleted four (largely redundant and presumably unnecessary) columns from charting-m-points and charting-w-points to keep charting-m-points under 100mb."
+      },
+      {
+        "sha": "3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1",
+        "author_date": "2019-12-02T15:10:18Z",
+        "committer_date": "2019-12-02T15:10:18Z",
+        "message": "thru 2 dec 2019\n\na few dupes removed; lots of new matches added."
+      },
+      {
+        "sha": "8628979a876cd52083c1b110a3ad5f0d94dfea5e",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/8628979a876cd52083c1b110a3ad5f0d94dfea5e",
+        "author_date": "2019-03-31T13:35:32Z",
+        "committer_date": "2019-03-31T13:35:32Z",
+        "message": "thru 31 mar 2019"
+      },
+      {
+        "sha": "707428aaf84656cc160b4651eb35fa16a662499c",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/707428aaf84656cc160b4651eb35fa16a662499c",
+        "author_date": "2019-02-06T14:46:41Z",
+        "committer_date": "2019-02-06T14:46:41Z",
+        "message": "thru 6 feb 2019\n\nbugfix to include more recent matches in some tables; new XLS template"
+      },
+      {
+        "sha": "4ae95cee9897b767d6e0b598b0e3345224db3fe0",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/4ae95cee9897b767d6e0b598b0e3345224db3fe0",
+        "author_date": "2018-11-26T14:59:59Z",
+        "committer_date": "2018-11-26T14:59:59Z",
+        "message": "thru 26 nov 2018"
+      },
+      {
+        "sha": "9f44dc6190f2ff83e26c186cb18d7045c9ffd9cd",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/9f44dc6190f2ff83e26c186cb18d7045c9ffd9cd",
+        "author_date": "2018-09-26T08:48:47Z",
+        "committer_date": "2018-09-26T08:48:47Z",
+        "message": "4,400 matches"
+      },
+      {
+        "sha": "67fec1d3a4feb2bf2f401a7e05f08dab30675bff",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/67fec1d3a4feb2bf2f401a7e05f08dab30675bff",
+        "author_date": "2018-05-28T12:57:12Z",
+        "committer_date": "2018-05-28T12:57:12Z",
+        "message": "4,029 matches"
+      },
+      {
+        "sha": "d63cbb4c5e670db691baf4a99d71650e82aa5775",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/d63cbb4c5e670db691baf4a99d71650e82aa5775",
+        "author_date": "2018-05-16T15:08:50Z",
+        "committer_date": "2018-05-16T15:08:50Z",
+        "message": "New excel template"
+      },
+      {
+        "sha": "086fc6ccbf6858f7b93aaca290d4a6aba9216434",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/086fc6ccbf6858f7b93aaca290d4a6aba9216434",
+        "author_date": "2018-02-22T12:51:04Z",
+        "committer_date": "2018-02-22T12:51:04Z",
+        "message": "3,720 matches"
+      },
+      {
+        "sha": "ba9f200f4949216348176a52ce90b0a6a015bf44",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/ba9f200f4949216348176a52ce90b0a6a015bf44",
+        "author_date": "2017-09-14T13:23:14Z",
+        "committer_date": "2017-09-14T13:23:14Z",
+        "message": "3,350 matches"
+      },
+      {
+        "sha": "11b82ad2e06e74d6e8ffe18bfce1322a49561a63",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/11b82ad2e06e74d6e8ffe18bfce1322a49561a63",
+        "author_date": "2017-02-08T13:35:22Z",
+        "committer_date": "2017-02-08T13:35:22Z",
+        "message": "2,840 matches\n\npost-2017 AO"
+      },
+      {
+        "sha": "94ebd46c1c98b12f1ecd0062d8c11d31210bec97",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/94ebd46c1c98b12f1ecd0062d8c11d31210bec97",
+        "author_date": "2016-06-20T23:30:34Z",
+        "committer_date": "2016-06-20T23:30:34Z",
+        "message": "2,300 matches"
+      },
+      {
+        "sha": "698c988ec942096168dc14b30fe1da1c90f47fee",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/698c988ec942096168dc14b30fe1da1c90f47fee",
+        "author_date": "2016-04-06T16:08:39Z",
+        "committer_date": "2016-04-06T16:08:39Z",
+        "message": "2,050+ matches"
+      },
+      {
+        "sha": "2dfaeb1a8d876daffe5f6783619061634907f480",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/2dfaeb1a8d876daffe5f6783619061634907f480",
+        "author_date": "2016-02-08T20:49:26Z",
+        "committer_date": "2016-02-08T20:49:26Z",
+        "message": "1800+ matches"
+      },
+      {
+        "sha": "87eba55eeada3673e0e287cb80d706750c449389",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/87eba55eeada3673e0e287cb80d706750c449389",
+        "author_date": "2016-01-17T17:13:07Z",
+        "committer_date": "2016-01-17T17:29:14Z",
+        "message": "1700 + bugfixes"
+      },
+      {
+        "sha": "7b73d73bc34fcdd9fa61f1ea65176be8155e11b6",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/7b73d73bc34fcdd9fa61f1ea65176be8155e11b6",
+        "author_date": "2016-01-02T23:36:21Z",
+        "committer_date": "2016-01-02T23:38:34Z",
+        "message": "1,600+ matches\n\n2016 new year update"
+      },
+      {
+        "sha": "c1b51df69e8708d8d9d7a572e4ffec17a258172d",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/c1b51df69e8708d8d9d7a572e4ffec17a258172d",
+        "author_date": "2015-11-20T12:14:49Z",
+        "committer_date": "2015-11-20T12:14:49Z",
+        "message": "1,400 matches"
+      },
+      {
+        "sha": "12f59e7d47cf8dfb3317cdca86a6ef51d7b5ded8",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/12f59e7d47cf8dfb3317cdca86a6ef51d7b5ded8",
+        "author_date": "2015-10-29T14:41:39Z",
+        "committer_date": "2015-10-29T14:41:39Z",
+        "message": "1,300 matches"
+      },
+      {
+        "sha": "0e039c3c8dab12a0baa90f43ed73d68dedfce589",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/0e039c3c8dab12a0baa90f43ed73d68dedfce589",
+        "author_date": "2015-10-09T14:11:12Z",
+        "committer_date": "2015-10-09T14:11:12Z",
+        "message": "1,200 matches"
+      },
+      {
+        "sha": "493f893d923e183208e1d3b9ae6b0a11cf85b95d",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/493f893d923e183208e1d3b9ae6b0a11cf85b95d",
+        "author_date": "2015-09-15T18:44:10Z",
+        "committer_date": "2015-09-15T18:44:10Z",
+        "message": "1,100 matches"
+      },
+      {
+        "sha": "34a0d00e3144ec6b712d9c721b32ec8f5c4ecda0",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/34a0d00e3144ec6b712d9c721b32ec8f5c4ecda0",
+        "author_date": "2015-07-24T11:11:32Z",
+        "committer_date": "2015-07-24T11:11:32Z",
+        "message": "1,000 matches"
+      },
+      {
+        "sha": "dc55cebd77fffc5f418540c47f9febda500fc342",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/dc55cebd77fffc5f418540c47f9febda500fc342",
+        "author_date": "2015-06-11T16:38:31Z",
+        "committer_date": "2015-06-11T16:38:31Z",
+        "message": "900"
+      },
+      {
+        "sha": "8de3ad2bf5b8fa15796775f07973c5fb2e2eebc2",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/8de3ad2bf5b8fa15796775f07973c5fb2e2eebc2",
+        "author_date": "2015-04-17T16:12:42Z",
+        "committer_date": "2015-04-17T16:12:42Z",
+        "message": "800"
+      },
+      {
+        "sha": "969d10a172d6a02ad46d384fa6bd85917d5401ec",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/969d10a172d6a02ad46d384fa6bd85917d5401ec",
+        "author_date": "2015-04-07T10:41:24Z",
+        "committer_date": "2015-04-07T10:42:32Z",
+        "message": "new matches + aggs + 0.1.4\n\nUpdate with ~60 new matches, aggregate stat files for all matches, and a\nnew version of the MatchChart spreadsheet."
+      },
+      {
+        "sha": "3da2cd4f39cc4cc7d4c964c3edcf69b5d05254ac",
+        "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/3da2cd4f39cc4cc7d4c964c3edcf69b5d05254ac",
+        "author_date": "2015-03-11T17:28:47Z",
+        "committer_date": "2015-03-11T17:28:47Z",
+        "message": "Match Charting Project data\n\nRaw, user-submitted point-by-point data from professional tennis\nmatches, via the Match Charting Project."
+      }
+    ],
+    "earliest_returned_commit": {
+      "sha": "3da2cd4f39cc4cc7d4c964c3edcf69b5d05254ac",
+      "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/3da2cd4f39cc4cc7d4c964c3edcf69b5d05254ac",
+      "author_date": "2015-03-11T17:28:47Z",
+      "committer_date": "2015-03-11T17:28:47Z",
+      "metadata": {
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/3da2cd4f39cc4cc7d4c964c3edcf69b5d05254ac/charting-m-matches.csv",
+        "cache_path": "/tmp/atp-round13-mcp-probe/first_matches.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 53687,
+        "sha256": "a5402afc8c84756e56a57a999c9b33575bf822d8740a47552831d7676e483657",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:57.881136+00:00",
+        "content_scope": "full_file",
+        "physical_data_lines": 356,
+        "unique_match_ids": 356,
+        "duplicate_match_ids": {},
+        "duplicate_excess_rows": 0,
+        "header": [
+          "match_id",
+          "Player 1",
+          "Player 2",
+          "Pl 1 hand",
+          "Pl 2 hand",
+          "Gender",
+          "Date",
+          "Tournament",
+          "Round",
+          "Time",
+          "Court",
+          "Surface",
+          "Umpire",
+          "Best of",
+          "Final TB?",
+          "Charted by"
+        ],
+        "source_date_range_from_composite_id": [
+          "19800705",
+          "20150228"
+        ],
+        "odd_quote_lines": [],
+        "encoding": {
+          "strict_utf8_valid": false,
+          "first_error_byte_offset": 8769,
+          "first_error_bytes_hex": "a0456c204a656e6e6174692c",
+          "canonical_encoding_verified": false,
+          "diagnostic_decode": "latin1 lossless byte mapping only, not a repair or verified character interpretation"
+        },
+        "parsing_scope": "physical lines, comma-separated ID/first two names, and date in composite ID only; full CSV row semantics not certified"
+      },
+      "tree": {
+        "url": "https://api.github.com/repos/JeffSackmann/tennis_MatchChartingProject/git/trees/3da2cd4f39cc4cc7d4c964c3edcf69b5d05254ac?recursive=1",
+        "cache_path": "/tmp/atp-round13-mcp-probe/first_tree.txt",
+        "cache_persistence": "temporary_local_cache_not_committed; refetch only this pinned URL if unavailable",
+        "bytes": 1971,
+        "sha256": "5187e12cac2cc58339ed0a2903fc0487df53f7bedd5950e2cddfd6319275e5ff",
+        "retrieved_at_utc": null,
+        "retrieval_day_context": "2026-11-28",
+        "cache_mtime_utc_not_network_timestamp": "2026-11-28T16:45:58.052272+00:00",
+        "content_scope": "full_file"
+      },
+      "male_files_present": [
+        "charting-m-matches.csv",
+        "charting-m-points.csv"
+      ],
+      "README_request_status": "404; no README in inspected first tree; no retry or replacement treated as original evidence"
+    }
+  },
+  "project_2013_evidence": {
+    "url": "https://www.tennisabstract.com/blog/2013/11/26/the-match-charting-project/",
+    "displayed_publication_day": "2013-11-26",
+    "access": "full_text_via_browser",
+    "cached_original_content_sha256": null,
+    "archive_snapshot": null,
+    "retrieved_at_utc": null,
+    "retrieval_day_context": "2026-11-28",
+    "supported_claims": [
+      "Project already active in 2013; article describes roughly 50 recorded matches.",
+      "Participants may chart old recorded matches and submit spreadsheets; match date does not determine chart publication."
+    ],
+    "not_supported": [
+      "Individual rows publicly available on their match dates.",
+      "Complete Git-versioned coverage in 2013 or 2014."
+    ]
+  },
+  "prior_round12_metadata_only_snapshot": {
+    "commit_sha": "433143ec2aabfffa30baf4d81f2ae20759b8f63a",
+    "commit_day": "2022-12-04",
+    "url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/433143ec2aabfffa30baf4d81f2ae20759b8f63a",
+    "metadata_bytes": 602535,
+    "metadata_sha256": "ee4dc4015e91a6d9cd46a1f70d2ef4abfba6dbba0c6acacbacb3bb8f41963336",
+    "physical_data_lines": 3927,
+    "unique_match_ids": 3918,
+    "provenance": "Previously recorded Round12 source-only audit; not re-downloaded in this task.",
+    "prior_audit_path": "results/round12/market_transfer/source_feasibility.json",
+    "prior_audit_sha256": "31adb579747cfe4478754cd0e4b07d3ab2b5e823ad0f4b452aeff2ae9c200cc3"
+  },
+  "identity_and_schema_limits": [
+    "No ATP player IDs, no per-row chart publication timestamp; composite match ID embeds date, gender, event, round and names.",
+    "Metadata Player 1 / Player 2 must not be assumed winner / loser. Aggregate player/row direction still needs explicit source-dictionary and hand-example verification.",
+    "ServeDirection has a row column but no separate player column; ReturnDepth and ShotTypes have both player and row. TOTAL vs strata semantics are not audited by headers.",
+    "The three inspected aggregate headers are identical across all four snapshots; point headers differ in the 2020-03 and 2021-11 snapshots.",
+    "A duplicate ID is not automatically a duplicate chart; source volunteer/revision semantics remain unresolved.",
+    "Strict UTF-8 decoding fails for all five metadata files. Latin1 was used only for lossless byte diagnostics; canonical encoding was not identified.",
+    "Current reachable Git history and unsigned author/committer timestamps are source claims, not independent proof of when GitHub first made content public."
+  ],
+  "per_training_row_asof_policy_proposal": {
+    "status": "proposal_for_next_source_audit_not_an_implemented_feature_rule",
+    "steps": [
+      "For each target independently set c = its original nominal tournament date minus 21 days; keep original target rows and labels.",
+      "Choose a fully hash-bound repository snapshot with accepted publication bound <= c, using an explicit date-only/UTC boundary policy fixed before any fitting. Query history for each intended aggregate path as well as metadata; this probe searched metadata path only.",
+      "Read metadata and all selected aggregates from that same commit; also require historical match date <= c. Never pull later corrected rows or aggregate bodies into an older snapshot.",
+      "Use exactly the same per-row rule for 2009-2022 training rows as for validation. A fold-start snapshot must not be copied backward to earlier training targets.",
+      "Before the first admissible snapshot, absent players, unresolved IDs, or invalid rows remain missing and use a declared neutral/fallback path; do not remove evaluation targets.",
+      "Preserve old releases and record first appearance / edits / removed duplicate IDs. A row first observed in a 2015 snapshot is not certified available in 2013 even when its match is older."
+    ],
+    "first_verified_git_metadata_snapshot_day": "2015-03-11",
+    "first_aggregate_snapshot_day": null,
+    "first_aggregate_snapshot_note": "Earliest inspected first tree has male metadata and points only; the first release of each aggregate family has not been established."
+  },
+  "minimal_next_source_audit": [
+    "Pin one small aggregate family, e.g. ServeDirection, plus metadata at selected old commits; inspect row identities, denominators, TOTAL/strata, missingness and orientation before building any feature.",
+    "Resolve duplicate/encoding/quote cases through documented source evidence; never silently clean the published cache or use outcome-based matches.",
+    "Construct a per-path commit/publication ledger and document the accepted Git timestamp assumption or seek independent archived release evidence.",
+    "Only after those checks estimate verified coverage across training rows and retain missing/fallback targets; then separately decide whether any matched experiment is justified."
+  ],
+  "reusable_cache_root": "/tmp/atp-round13-mcp-probe",
+  "cache_warning": "Temporary cache may disappear. This JSON preserves pinned URLs, full SHA256, Git blob IDs, headers and compact commit records; it does not claim raw bytes are version-controlled.",
+  "frozen_R13_files_observed_sha256": {
+    "scripts/round_order_features_round13.py": "c62e1d9517c92d00813f91a89491176e479b05c6089f4e7f0ce7c88ae95450e2",
+    "scripts/train_round_order_round13.py": "c3138a473b1df4b8e809b42eaa7626c3a6cd006378f300318412beea3d59dc1b",
+    "docs/research/round13_ordering_protocol.md": "9e107c27c1859437ecce17595b11bcf40644f2e26d86ec5d4f674f9dc5b6b873"
+  },
+  "frozen_R13_files_modified_by_this_task": false,
+  "probe_year_scope": {
+    "requested_probe_years": [
+      2019,
+      2020,
+      2021,
+      2022
+    ],
+    "current_outer_validation_years": [
+      2020,
+      2021,
+      2022
+    ],
+    "extra_probe_years": [
+      2019
+    ],
+    "current_outer_validation_start_snapshot_prechecks_complete": true,
+    "current_outer_validation_source_audit_complete": false,
+    "note": "Start-of-year snapshot existence/schema prechecks now cover all current outer folds; per-training-row publication/identity/aggregate semantics remain unaudited."
+  },
+  "updated_at_utc": "2026-11-28T16:59:46.800744+00:00",
+  "supplement_note": "Coordinator requested the current 2022 outer-fold start after the initial 2019-2021 precheck. This supplement remains source-only, no fitting or scoring."
+}

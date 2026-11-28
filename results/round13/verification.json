@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-28T16:48:35.515560+00:00",
+  "tests": {
+    "passed": 421,
+    "skipped": 8,
+    "subtests_passed": 146,
+    "components": {
+      "existing_base": {
+        "passed": 382,
+        "skipped": 8,
+        "subtests": 121
+      },
+      "round13_focused": {
+        "passed": 39,
+        "skipped": 0,
+        "subtests": 25
+      }
+    },
+    "log_sha256": {
+      "/tmp/atp-round13-base-tests.log": "7534fc9e38c0ac82efad1d9f926d6f1be983d5b0104b777ad51922103e01b3cd",
+      "/tmp/atp-round13-focused-tests.log": "adf5fb57f3f839c06a05fce7603c1e39410cbe92237f4fe332750f1e98929250"
+    }
+  },
+  "independent_audit_sha256": "58adb0efff391fe7339b640f2d52623811a294ec374f95a0f464219666fcd0a9",
+  "pre_fit_readiness_sources_unchanged": true,
+  "saved_models_checked": 8,
+  "feature_reconstruction_errors": {
+    "old": 0.0,
+    "new": 4.926614671774132e-16
+  },
+  "maximum_errors": {
+    "probability": 0.0,
+    "old_control": 0.0,
+    "transform": 0.0,
+    "symmetry": 2.220446049250313e-16,
+    "batching": 0.0,
+    "interval": 4.336808689942018e-19
+  },
+  "final_test_evaluated": false,
+  "goal_reached": false,
+  "limits": [
+    "Rebuilt both 75-column rating blocks and audited 21-field lineage; the other old inputs were hash-bound, not rebuilt.",
+    "Recomputed predictions and training gradients from saved estimators without replaying optimization.",
+    "Partial round order is not an actual match-time source; all results retain the existing T-minus-21 convention.",
+    "Repeated development gate and 2023 comparisons remain exploratory."
+  ]
+}

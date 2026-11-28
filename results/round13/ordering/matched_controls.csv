@@ -1,0 +1,9 @@
+year,candidate,control,rows,candidate_correct,control_correct,net_correct,loss_change,classifications_changed
+2020,safe_event_round_batch,old_date_batch,1214,804,804,0,7.461460200886005e-05,2
+2021,safe_event_round_batch,old_date_batch,2388,1569,1569,0,-6.163395970704144e-05,2
+2022,safe_event_round_batch,old_date_batch,2528,1706,1708,-2,-1.3462944173148195e-05,4
+2023,safe_event_round_batch,old_date_batch,2588,1705,1706,-1,5.5366965918346445e-05,5
+2020,raw_k32_safe_event_round_batch,raw_k32_old_date_batch,1214,770,767,3,0.001228139086311697,3
+2021,raw_k32_safe_event_round_batch,raw_k32_old_date_batch,2388,1501,1498,3,0.0011482932202503404,21
+2022,raw_k32_safe_event_round_batch,raw_k32_old_date_batch,2528,1644,1635,9,0.0009764272699648302,21
+2023,raw_k32_safe_event_round_batch,raw_k32_old_date_batch,2588,1634,1640,-6,0.0014183038054214059,16

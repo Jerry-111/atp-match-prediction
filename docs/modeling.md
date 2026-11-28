@@ -737,3 +737,72 @@ provided, unchanged2009+ historical features and labels; it filters by cutoff
 before reading history outcomes. Existing snapshots reject changed eligible
 history. Query years are bounded to the bundle's frozen development year;
 this command does not authorize or run the sealed final evaluation.
+
+## Thirteenth round: eligible-history knockout ordering
+
+Two same-capacity R5 spline pipelines compare original date-batch Elo with
+updates between rounds of already T−21-eligible knockout history. This changes
+21 dependent fields (including residual form and the format interaction),
+while the remaining 305 fields are bitwise unchanged. The input population,
+fixed K16/32/64 bank, learner specification, threshold and full cohort remain.
+RR and other ambiguous structures retain the original batch; no match times
+or extra current-event outcomes are invented. All eight fits use the original
+pre-year mask, train-only transformations and three-year weights.
+
+The full 2023 learned comparison is 1,706→1,705 correct (65.88%), with loss
+0.606453→0.606509. Raw K32 changes 1,640→1,634, loss 0.639146→0.640565.
+The early-selected new ordering adds only nine correct versus R4 in 2022,
+below the required 13; pooled selection chooses old order, and R4 remains the
+formal recommendation. There is no 70% result or new post-validation choice.
+The one-match learned difference is small and does not prove a general
+ordering disadvantage. [Report](../results/round13/overview.md) ·
+[Interpretation](research/round13_ordering_findings.md).
+
+All 8,718 old-control OOF/2023 probabilities reproduce exactly. Independent
+core-feature reconstruction agrees to at most 4.93e-16; eight saved estimators,
+selection, metrics and paired intervals pass the separate audit. Existing and
+new tests total 421 passed, 146 subtests, eight optional-Torch skips. The
+other 305 historical inputs are hash-bound rather than independently rebuilt,
+and optimizers are not replayed by the artifact audit.
+
+Reproduce with the existing environment and R5 prerequisite artifacts in a new
+output directory, preserving the original run:
+
+```sh
+.venv/bin/python -m scripts.train_round_order_round13 \
+  --output /tmp/atp-round13-reproduction \
+  --approved-protocol-sha256 9e107c27c1859437ecce17595b11bcf40644f2e26d86ec5d4f674f9dc5b6b873
+.venv/bin/python -m scripts.audit_round_order_round13 --output /tmp/atp-round13-reproduction
+.venv/bin/python -m scripts.report_round13
+```
+
+The audit checks the new reproduction directory; the report still renders
+the original frozen output. Models are
+saved locally as `model_2020.joblib` through `model_2023.joblib` and
+`frozen_models.joblib`; `feature_replacements.npz` stores the 21-column
+counterfactual matrix, IDs and field names. Source and artifact hashes bind
+these reproducible local files. Complete OOF/2023 prediction CSVs are committed.
+
+Inference alone accepts two CSVs containing the same unique match IDs in the
+same order and the frozen 326 feature names:
+
+```sh
+.venv/bin/python -m scripts.train_round_order_round13 \
+  --predict-features /absolute/path/to/original_features.csv \
+  --predict-round-features /absolute/path/to/round_order_features.csv
+```
+
+It writes `inference_predictions.csv` without fitting. The original matrix
+must not be substituted for the reordered matrix; rebuild both under the
+frozen protocol. This is not authorization to open the sealed 2024–2025 test.
+
+The subsequent [MCP snapshot precheck](research/mcp_historical_snapshot_feasibility.md)
+is separate source work, not another Round13 input or fitted model. Old Git
+versions exist, but their publication-time assumption, player identity and
+aggregate orientation still require review; they are not model-input READY.
+Training rows must use their own historical cutoff, not a snapshot selected
+only at the start of an outer fold.
+The completed [independent single-family review](research/mcp_snapshot_review.md)
+finds overlapping totals, duplicate aggregate blocks and unresolved metadata
+records. It records the next dictionary/identity checks; no tactical features
+or forecasts have been admitted.

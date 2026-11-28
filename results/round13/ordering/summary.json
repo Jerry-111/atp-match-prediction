@@ -1,0 +1,89 @@
+{
+  "round": 13,
+  "rows": 2588,
+  "oof_rows": 6130,
+  "target_correct": 1812,
+  "recommendation": "previous_probability_recommendation",
+  "frozen_selection_sha256": "08d767943ffe43d9e4c0606290fc79bf9886ad09c431a6015c4ce1082f6ed35c",
+  "matched_intervals": {
+    "safe_event_round_batch_vs_old_date_batch": {
+      "accuracy": {
+        "accuracy_improvement": -0.0003863987635239567,
+        "net_correct": -1,
+        "corrected": 2,
+        "newly_wrong": 3,
+        "ci95": [
+          -0.0017251810030114274,
+          0.0007924166007124935
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; no correction for repeated search."
+      },
+      "log_loss": {
+        "mean_log_loss_reduction": -5.536696591838647e-05,
+        "ci95": [
+          -0.00011518306925751205,
+          6.060507770765352e-06
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; does not account for model search."
+      }
+    },
+    "raw_k32_safe_event_round_batch_vs_raw_k32_old_date_batch": {
+      "accuracy": {
+        "accuracy_improvement": -0.00231839258114374,
+        "net_correct": -6,
+        "corrected": 5,
+        "newly_wrong": 11,
+        "ci95": [
+          -0.004845209040051592,
+          0.0004035512510088781
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; no correction for repeated search."
+      },
+      "log_loss": {
+        "mean_log_loss_reduction": -0.0014183038054213807,
+        "ci95": [
+          -0.0022812431125042755,
+          -0.000551025231740834
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; does not account for model search."
+      }
+    }
+  },
+  "global_fits": 8,
+  "control_reproduction": {
+    "2020": {
+      "rows": 1214,
+      "max_absolute_error": 0.0,
+      "classification_changes": 0,
+      "correct": 804
+    },
+    "2021": {
+      "rows": 2388,
+      "max_absolute_error": 0.0,
+      "classification_changes": 0,
+      "correct": 1569
+    },
+    "2022": {
+      "rows": 2528,
+      "max_absolute_error": 0.0,
+      "classification_changes": 0,
+      "correct": 1708
+    },
+    "2023": {
+      "rows": 2588,
+      "max_absolute_error": 0.0,
+      "classification_changes": 0,
+      "correct": 1706
+    }
+  },
+  "final_test_evaluated": false,
+  "exploratory_after_2023": true
+}
