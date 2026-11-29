@@ -1,5 +1,8 @@
 # Strong-model validation protocol
 
+
+**Archive status (2026-11-29):** optimization stopped at the user's request after Round 15. Existing saved models, matrices and predictions can now be obtained from the [complete archive](archive/README.md); see the [all-round index](experiments-index.md) for results. The commands below document reproduction of historical experiments, not an active training job or permission to open the sealed final test.
+
 ## Tenth round: honest conditional mixtures and historical RET controls
 
 The original full 2,588 targets, threshold 0.5 and T−21 condition remain fixed.

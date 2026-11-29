@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "source_commit": "e376852cfad872c6ed6a907ba2d5e44f895ac4a0",
+  "rounds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "files_verified": 556,
+  "bytes_verified": 5487054247,
+  "asset_parts_verified": 17,
+  "manifest_sha256": "5d868a9bf3c842c78f588f16076d63f3a01b091130fc4265383115cfcf2361b4",
+  "files_csv_sha256": "b0b650e6c9b57f9f9cdf44e429b1d3fb4d1ba1a9d3c109a5dddb6e1a3218ab0e",
+  "restore_root": null,
+  "verified": 556,
+  "restored": 0,
+  "existing_identical": 0,
+  "models_loaded_or_fitted": false
+}

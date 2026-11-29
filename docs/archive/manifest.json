@@ -1,0 +1,236 @@
+{
+  "format_version": 1,
+  "archive_date": "2026-11-29",
+  "source_commit": "e376852cfad872c6ed6a907ba2d5e44f895ac4a0",
+  "release_repository": "Will7480/atp-match-prediction",
+  "release_tag": "experiments-r1-r15-2026-11-29",
+  "file_count": 556,
+  "uncompressed_bytes": 5487054247,
+  "tracked_file_count": 441,
+  "previously_ignored_file_count": 115,
+  "files_csv_sha256": "b0b650e6c9b57f9f9cdf44e429b1d3fb4d1ba1a9d3c109a5dddb6e1a3218ab0e",
+  "groups": [
+    {
+      "round": 1,
+      "files": 12,
+      "uncompressed_bytes": 51181361,
+      "assets": [
+        "round01-results.tar.gz.part001"
+      ]
+    },
+    {
+      "round": 2,
+      "files": 12,
+      "uncompressed_bytes": 69432613,
+      "assets": [
+        "round02-results.tar.gz.part001"
+      ]
+    },
+    {
+      "round": 3,
+      "files": 12,
+      "uncompressed_bytes": 129672629,
+      "assets": [
+        "round03-results.tar.gz.part001"
+      ]
+    },
+    {
+      "round": 4,
+      "files": 12,
+      "uncompressed_bytes": 158701419,
+      "assets": [
+        "round04-results.tar.gz.part001"
+      ]
+    },
+    {
+      "round": 5,
+      "files": 42,
+      "uncompressed_bytes": 211820071,
+      "assets": [
+        "round05-results.tar.gz.part001"
+      ]
+    },
+    {
+      "round": 6,
+      "files": 43,
+      "uncompressed_bytes": 549377441,
+      "assets": [
+        "round06-results.tar.gz.part001"
+      ]
+    },
+    {
+      "round": 7,
+      "files": 69,
+      "uncompressed_bytes": 3016942978,
+      "assets": [
+        "round07-results.tar.gz.part001",
+        "round07-results.tar.gz.part002",
+        "round07-results.tar.gz.part003"
+      ]
+    },
+    {
+      "round": 8,
+      "files": 83,
+      "uncompressed_bytes": 544478273,
+      "assets": [
+        "round08-results.tar.gz.part001"
+      ]
+    },
+    {
+      "round": 9,
+      "files": 61,
+      "uncompressed_bytes": 304660469,
+      "assets": [
+        "round09-results.tar.gz.part001"
+      ]
+    },
+    {
+      "round": 10,
+      "files": 52,
+      "uncompressed_bytes": 204145534,
+      "assets": [
+        "round10-results.tar.gz.part001"
+      ]
+    },
+    {
+      "round": 11,
+      "files": 31,
+      "uncompressed_bytes": 10452768,
+      "assets": [
+        "round11-results.tar.gz.part001"
+      ]
+    },
+    {
+      "round": 12,
+      "files": 27,
+      "uncompressed_bytes": 152717587,
+      "assets": [
+        "round12-results.tar.gz.part001"
+      ]
+    },
+    {
+      "round": 13,
+      "files": 29,
+      "uncompressed_bytes": 14036805,
+      "assets": [
+        "round13-results.tar.gz.part001"
+      ]
+    },
+    {
+      "round": 14,
+      "files": 37,
+      "uncompressed_bytes": 45025980,
+      "assets": [
+        "round14-results.tar.gz.part001"
+      ]
+    },
+    {
+      "round": 15,
+      "files": 34,
+      "uncompressed_bytes": 24408319,
+      "assets": [
+        "round15-results.tar.gz.part001"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "name": "round01-results.tar.gz.part001",
+      "bytes": 20836761,
+      "sha256": "d7046ae5ccd1cf8855e7da4fbba6a9860a19b5e34b6904bb7e255a29aab25c04"
+    },
+    {
+      "name": "round02-results.tar.gz.part001",
+      "bytes": 29745791,
+      "sha256": "5ce613e2c2e9dbad08130648a4b8666890789ea49bf71f41e8872688b2bf177f"
+    },
+    {
+      "name": "round03-results.tar.gz.part001",
+      "bytes": 53564528,
+      "sha256": "a25f898c998c86ea7eefc73bd4ea837fe0cad9ecf467226e6633c644a5119270"
+    },
+    {
+      "name": "round04-results.tar.gz.part001",
+      "bytes": 69515261,
+      "sha256": "1f205dfd991b0b22079b9e6d051bef9422c5c4d72ac0e8a076e29e2b18f62715"
+    },
+    {
+      "name": "round05-results.tar.gz.part001",
+      "bytes": 92836910,
+      "sha256": "0b1269b3c58256af44aec0344ec6a0935c8ee860ed978f6a90fc820839e05be8"
+    },
+    {
+      "name": "round06-results.tar.gz.part001",
+      "bytes": 235091180,
+      "sha256": "fcf292188070d25024054ba921731d335121987c85819170458d6e952fb7099f"
+    },
+    {
+      "name": "round07-results.tar.gz.part001",
+      "bytes": 1073741824,
+      "sha256": "6d1e175eef3788df62450c6315ff6bd96d5c88eeffda4c3aceda097d2d344b1e"
+    },
+    {
+      "name": "round07-results.tar.gz.part002",
+      "bytes": 1073741824,
+      "sha256": "6e9d6aea1f1f02676d03711a2401b3208585bacea4cc894453c7f05fc699e276"
+    },
+    {
+      "name": "round07-results.tar.gz.part003",
+      "bytes": 530763728,
+      "sha256": "2e833e3e61b04a5f6e949552256511047bcd4a3566eea0b5ccec18160c8d6209"
+    },
+    {
+      "name": "round08-results.tar.gz.part001",
+      "bytes": 236700669,
+      "sha256": "ec9692fa0d6536a09257dc626e2db001abcf1931a6c9b859db4a374aecc6c3c9"
+    },
+    {
+      "name": "round09-results.tar.gz.part001",
+      "bytes": 161178237,
+      "sha256": "ae3ecce3ff5c600e9cedc5190f82843f7323ed63c2933ef7e9f8dc1f294f2f6b"
+    },
+    {
+      "name": "round10-results.tar.gz.part001",
+      "bytes": 88881908,
+      "sha256": "cdc0f6872a93ecadaf7a4ced350a08da5bc2597e01979ac3a6d2dde071852fdc"
+    },
+    {
+      "name": "round11-results.tar.gz.part001",
+      "bytes": 2413825,
+      "sha256": "98cd5f031b79a23c55fe5a33d82debd80c4b723c3fd653382e99fb3ee30bc700"
+    },
+    {
+      "name": "round12-results.tar.gz.part001",
+      "bytes": 51521600,
+      "sha256": "97b59e3771f2d8e63e066096a7f9d2eaefe0fe6ae5ded7c4bb199ad51b2f2306"
+    },
+    {
+      "name": "round13-results.tar.gz.part001",
+      "bytes": 7907628,
+      "sha256": "a4264e1bc987426b0cfaee43bc57e8c0d6f9c084590ef5b42bf3fa39d5710d2e"
+    },
+    {
+      "name": "round14-results.tar.gz.part001",
+      "bytes": 11806911,
+      "sha256": "c84431ad7cb12564211d701daab95b803db9dfc0909cdfbaee25d193d5e1dd66"
+    },
+    {
+      "name": "round15-results.tar.gz.part001",
+      "bytes": 16252750,
+      "sha256": "14048690ddcd7c2818ad297c78b56cfb9cf68fe14945985bb3380509823e8589"
+    }
+  ],
+  "excluded_files": [
+    {
+      "path": "results/round11/freshness/__pycache__/original_train_freshness_round11.cpython-312.pyc",
+      "reason": "Interpreter/OS cache, not an experiment artifact"
+    }
+  ],
+  "scope": "Every existing non-cache file under results/ across rounds 1\u201315. Code, reports and notebooks also remain in Git.",
+  "not_included": [
+    "Virtual environments, raw provider download caches and OS/interpreter caches",
+    "Temporary /tmp execution logs already absent at closeout; their original recorded hashes remain in Git"
+  ],
+  "final_test_evaluated": false,
+  "goal_reached": false
+}
