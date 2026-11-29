@@ -1,0 +1,81 @@
+{
+  "recorded_at_utc": "2026-11-29T03:05:14.030701+00:00",
+  "empirical_fit_started": false,
+  "source_admission": true,
+  "source_sha256": {
+    "data-manifest.json": "0167675adc8ecc25a7af506fee752d3de56475220ffd0a6ada17f2e92617ae12",
+    "docs/research/round15_decisions.md": "de5c10f14f4922829d99aa1737d903493317fb0f7d13b874ff3207d3084e89da",
+    "docs/research/round15_set_order_evidence.md": "ba2c6da1c481daffabf174091206019aa36b41951a6dd88a3aa1195c4750862e",
+    "docs/research/round15_set_order_protocol.md": "0638cf97df98ba05c84f843f9ae399fc52a33d3f7783de4b539345a43ccb0a63",
+    "history-manifest.json": "5c490bcf87ed6441ae83a73c8dfbd929526d3bd132c083234eb654d86859212a",
+    "requirements-modeling.txt": "02609b115d3155d50b19d486bcd0e6d0853e958f29f6b7f3e1f292fa973ff4e5",
+    "results/round15/feature_artifact_audit.json": "e26b33f70e2f2a8fd4663ec69cd60c8840acae462aceaec1d6136979b60b1224",
+    "results/round15/feature_audit_execution.json": "7100fb68aaafd63fa65b8dd65f0e1c4b430c0ac66a0c0226bcab033631d8da38",
+    "results/round15/feature_smoke.json": "2fdfa06c6f69a335373056fa73a4ea0bf20df69a08017c62fa5524616f4f6b85",
+    "results/round15/source_manifest.json": "9b8e068e477d52ac83aee2118b0162be360783554ea7216ecf801be2c7c2e779",
+    "results/round15/source_qualification.json": "2c9ec8b68addf241aa394f24f549a40c37d859099e40ebdc5352333203ae79d2",
+    "scripts/advanced_features.py": "3bdf46acfb574b8bfa63b9b273e7d3c45fdfdea862539ba0ba5f6b92c1803e06",
+    "scripts/audit_residual_state_round12.py": "75faccc56d77a3f34e2dbb79c361c03d9dbf4c60716c8e3f62e811a70cf8a87b",
+    "scripts/audit_set_order_features_round15.py": "744b28430d55fc7292e66962cffc1f7c5e0a702aa0c57ba94886b7f0b8fe39f9",
+    "scripts/audit_set_order_models_round15.py": "3a7fb2970b80d872eff6233f456062eebbb798a5925d03915b8967d90953aff5",
+    "scripts/baseline.py": "dfa3f31fe1fc510e1b06ceef11c1afe6fb2ca82031105833ef66e9d10fa58ae5",
+    "scripts/metrics.py": "6744b3e5d7af2118273e792fb3c1602cd0383363db9e112089532f295d5030a0",
+    "scripts/model_event_metadata.py": "91ac205ffa09b8c82d2e9c0137f527584732123ba5a1b805fa5f470a8aa7b7c6",
+    "scripts/multilevel_features.py": "554ebdd674dc306fc33872bdd4c628f241739f9d8c17dbd742c26a9646d78bb0",
+    "scripts/paper_margin_features.py": "f7fc2d24425c16daddbd3d7701f7ad812f7d6c410709c3d7f68c4785de54d381",
+    "scripts/residual_state_round12.py": "f505fa892ba075cb174c63a87fce42f5164467a1798e4ba87c61985147f45522",
+    "scripts/round2_learning.py": "1cb73e8a9247b3132d8d9c5656ccc138580ee8414afcf13405458e432b0e93c4",
+    "scripts/serve_features.py": "0d8099a76092eecf45ab8fb7f0c7960ca07401f43ab56c391c65fd4af3f60bc8",
+    "scripts/set_order_features_round15.py": "92621a4356a8cb713117d7fd9c75abadac073571fa719373646a8781911b87bc",
+    "scripts/set_order_source_round15.py": "73a4fe5822e3fb11c4b7c52cbeba4fcbd38c9ab908e7547e9bec7f2760d09f5a",
+    "scripts/train_distillation_round7.py": "e5c239e62242cff2e1b2a92b6fa4893078e6ad84f89f26b874fd60d5bcee2fac",
+    "scripts/train_models.py": "f472f7dc94a440c8e542dca3802cee86d9ee9dc3a066745f907a0318d2f754c2",
+    "scripts/train_residual_state_round12.py": "cbd545bd9330943b08568262d558afd5916e43ff9fbe4f286da7de51c53e33ab",
+    "scripts/train_round5.py": "2328a9369b530ff533baa76378e81a3a00c0af4b69200ddb865d6c82ec4dceb6",
+    "scripts/train_set_order_round15.py": "3a066a1dc9ffc63e43568540390d738b3c645ae2a278c5bb6c461b9da7b6c7c2",
+    "tests/test_set_order_feature_audit_round15.py": "4f0b83ce766d19d77e63c8b4579e340daafd6a82fed431facc98358bf4ab797a",
+    "tests/test_set_order_features_round15.py": "1deb8e87150569f2213319cc17088582577fadc6560de56d77894f926d882338",
+    "tests/test_set_order_model_audit_round15.py": "4e6e287dffbaf05a026634f54a95b85c5acae14bd6e11e0ab528e80c3a1ede79",
+    "tests/test_set_order_source_round15.py": "e514c031a75e124f627f426de488124179b834701c245e531f7c47e664600626",
+    "tests/test_train_set_order_round15.py": "ecb0d81bafe1ee9a72726192266cb9de0f8973a187bf09edeaac23c1b5677285"
+  },
+  "input_sha256": {
+    "results/round15/source_records.csv.gz": "bd6acdf7abcf459cab8aed1e9c7d5a2726ff92a01f8fefb0e60597e3e0c85d1b",
+    "results/round15/target_coverage.csv": "e3d2872e2c0bdd4bf51661f80fe8f511bb59e0b6e270d448c05329340fad4eb8",
+    "results/round15/feature_smoke.npz": "519d71adbe4040a6ff4906be8273eea8c022c9cbfd587d39c61d2715c0201a17"
+  },
+  "readiness": {
+    "features": {
+      "ready": true,
+      "scope": "Source parser and 22-field feature engine; 12 tests/10 subtests; frozen."
+    },
+    "audit": {
+      "ready": true,
+      "scope": "Independent reconstruction of all source rows, coverage and 22 fields; 11 tests/44 subtests; frozen."
+    },
+    "research": {
+      "ready": true,
+      "scope": "Primary evidence, runner mock tests and independently prepared saved-model audit tests; 57 tests/42 subtests; frozen."
+    }
+  },
+  "tests": {
+    "base_passed": 512,
+    "base_subtests": 209,
+    "base_skipped": 8,
+    "new_passed": 80,
+    "new_subtests": 96,
+    "total_passed": 592,
+    "total_subtests": 305,
+    "log_sha256": {
+      "/tmp/atp-round15-base-tests.log": "69cad81314b0ce21b8de3eafb62800c11b1b7dd80c0c32cf263ed91a10ed6179",
+      "/tmp/atp-round15-focused-tests.log": "3e72c7d3b9502055b6c768019380b8bc902ae6dc8b7fb097409b45febd6aa4ed"
+    }
+  },
+  "authorization": "Explicit user continuation; coordinator adopts bounded protocol after pre-fit reviews. No additional user confirmation required.",
+  "limits": [
+    "Historical set paths, not causal psychological momentum.",
+    "Full 2023/development reused for exploration; final2024-2025 sealed.",
+    "No game/point-margin complete adjustment, no permanent skill claim."
+  ],
+  "final_test_evaluated": false
+}

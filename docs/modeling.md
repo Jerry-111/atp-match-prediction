@@ -918,3 +918,101 @@ fields. The new bundle returns only three experimental probability columns;
 it does not contain an R4 estimator. The retained formal recommendation
 continues through the original R4 frozen model/interface. Neither this
 command nor the report opens the sealed 2024–2025 final outcomes.
+
+## Fifteenth round: historical set-result paths
+
+Sixteen fixed fits compare the original spline, 18 unordered set-composition
+and exposure differences, and those same controls with either two true-order
+or two fixed pseudo-order residuals. Pseudo order is a report-only negative
+control, excluded from selection. The 326 original fields, populations,
+three-year training weights, C=.01 and threshold .5 remain unchanged. Design
+widths are 256/274/276/276; there is no seed, window, prior or threshold search.
+
+| Structure | Correct / 2,588 | Accuracy | Log loss |
+| --- | ---: | ---: | ---: |
+| Original spline | 1,706 | 65.9196% | .606453 |
+| Added unordered set statistics | 1,702 | 65.7651% | .606375 |
+| Added true set order | 1,695 | 65.4946% | .606768 |
+| Added pseudo set order | 1,697 | 65.5719% | .606510 |
+
+True order loses seven correct versus unordered controls and two versus
+pseudo order. Its loss is worse than unordered controls in all four forward
+years, although its 2021 accuracy improves by 12 correct. Early selection
+chooses true order; its 2022 gain over R4 is only one, below the fixed minimum
+of 13. Pooled selection chooses the original model. The failed gate retains
+R4, and the earlier frozen pure-history accuracy exploration remains
+1,715/2,588 (66.27%). The target is 1,812. Repeated development comparisons
+and 2023 are exploratory, not final-test evidence. [Report](../results/round15/overview.md) ·
+[Independent interpretation](research/round15_set_order_findings.md).
+
+Source qualification uses pinned 2006–2023 Tour files and label-free target
+cutoffs. Each query uses the preceding 1,460 days through T−21 inclusive,
+with a 728-day half-life. Of 43,998 eligible source matches, 43,996 have
+complete legal set paths; two remain explicitly unparsed. Player identities,
+round/date/surface and outcome agreement are checked before admission. The
+known 2019 Washington date correction is retained. No sealed 2024–2025
+outcomes are read. In 2023, both players have parsed history for 2,492 targets,
+exactly one for 94, and neither for two; all targets remain.
+
+The order residual subtracts the exact expectation over all prefix
+permutations with the terminal set fixed. Both player orientations are
+computed independently. Pseudo paths permute full set tuples by fixed
+source-ID/position hashes while preserving the terminal set. The common
+controls represent format/length, outcomes, set/match rates, expected
+transitions and exposure. Three-set order residuals often encode first-set
+recovery, not a stable psychological trait or causal momentum. Game/point
+margins are not completely adjusted. Missing-history differences are neutral,
+but refitted coefficients need not reproduce old probabilities for those
+rows. [Protocol](research/round15_set_order_protocol.md) ·
+[Primary evidence and contrary findings](research/round15_set_order_evidence.md).
+
+Pre-fit readiness binds 35 source/code/protocol files and three inputs; all
+hashes remain unchanged. Existing and new tests total **592 passed /305
+subtests**, with eight optional-Torch skips. Independent reconstruction checks
+87,996 player records, coverage, and all 801,262 new scalar features within
+1.78e−15. All 16 saved estimators, training transforms, 8,718 old-control
+forecasts, decisions and ten paired intervals pass the separate model audit.
+Saved/manual probabilities, reloads and transforms agree exactly; A/B error
+is at most 2.22e−16. Auditing does not replay optimization or rebuild the old
+326 inputs from raw history. The first feature-audit execution hit a batching
+harness type error, fixed before fitting and recorded in the execution ledger.
+[Verification](../results/round15/verification.json) ·
+[Model audit](../results/round15/models/artifact_audit.json).
+
+Use the existing R5 prerequisite artifacts and the recorded
+[environment](../results/round15/environment.json). Rebuild source records and
+the 22-field matrix, then preserve the original model run by using a new,
+empty output directory:
+
+```sh
+.venv/bin/python -m scripts.set_order_source_round15
+.venv/bin/python -m scripts.set_order_features_round15
+.venv/bin/python -m scripts.audit_set_order_features_round15
+.venv/bin/python -m scripts.train_set_order_round15 \
+  --output /tmp/atp-round15-reproduction \
+  --approved-protocol-sha256 0638cf97df98ba05c84f843f9ae399fc52a33d3f7783de4b539345a43ccb0a63
+.venv/bin/python -m scripts.audit_set_order_models_round15 --output /tmp/atp-round15-reproduction
+.venv/bin/python -m scripts.report_set_order_round15
+```
+
+The model audit targets the new directory; the report still renders the
+original frozen output. Source qualification and features are deterministic,
+including compressed source records. Local `model_2020.joblib` through
+`model_2023.joblib` and `frozen_models.joblib` retain all 16 estimators;
+`set_order_features.npz` stores the new matrix. Ignored weights, matrices and
+source records are hash-bound and rebuildable. Complete OOF/2023 forecasts,
+coverage and source ledgers are committed.
+
+Inference alone accepts two CSVs with the same unique, ordered match IDs:
+
+```sh
+.venv/bin/python -m scripts.train_set_order_round15 \
+  --predict-features /absolute/path/to/original_features.csv \
+  --predict-order-features /absolute/path/to/set_order_features.csv
+```
+
+The first CSV supplies 326 original fields, the second all 22 new fields.
+This writes four experimental prediction columns without fitting. The new
+bundle contains no R4 estimator; use the original R4 frozen interface for
+the retained recommendation. These commands do not authorize opening the
+sealed 2024–2025 final outcomes.

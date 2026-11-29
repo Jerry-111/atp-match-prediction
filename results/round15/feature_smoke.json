@@ -1,0 +1,53 @@
+{
+  "status": "source_only_feature_smoke",
+  "shape": [
+    36421,
+    22
+  ],
+  "finite": true,
+  "models_fitted": 0,
+  "feature_metadata": {
+    "version": "set-order-uniform-prefix-v1",
+    "history_lag_days": 21,
+    "window_days": 1460,
+    "half_life_days": 728.0,
+    "transition_prior_total": 20.0,
+    "set_prior_total": 20.0,
+    "match_prior_total": 10.0,
+    "odd_columns": [
+      "setorder_bo3_2_win_log_diff",
+      "setorder_bo3_2_loss_log_diff",
+      "setorder_bo3_3_win_log_diff",
+      "setorder_bo3_3_loss_log_diff",
+      "setorder_bo5_3_win_log_diff",
+      "setorder_bo5_3_loss_log_diff",
+      "setorder_bo5_4_win_log_diff",
+      "setorder_bo5_4_loss_log_diff",
+      "setorder_bo5_5_win_log_diff",
+      "setorder_bo5_5_loss_log_diff",
+      "setorder_unparsed_log_diff",
+      "setorder_parsed_log_diff",
+      "setorder_set_rate_diff",
+      "setorder_match_rate_diff",
+      "setorder_expected_after_win_diff",
+      "setorder_expected_after_loss_diff",
+      "setorder_prev_win_log_diff",
+      "setorder_prev_loss_log_diff",
+      "setorder_real_after_win_diff",
+      "setorder_real_after_loss_diff",
+      "setorder_pseudo_after_win_diff",
+      "setorder_pseudo_after_loss_diff"
+    ],
+    "even_columns": [],
+    "models_fitted": 0,
+    "final_test_evaluated": false,
+    "permutation_seed_salt": "158",
+    "interpretation": "Past set-result path including first-set recovery patterns; not causal momentum"
+  },
+  "feature_sha256": "519d71adbe4040a6ff4906be8273eea8c022c9cbfd587d39c61d2715c0201a17",
+  "source_records_sha256": "bd6acdf7abcf459cab8aed1e9c7d5a2726ff92a01f8fefb0e60597e3e0c85d1b",
+  "feature_code_sha256": "92621a4356a8cb713117d7fd9c75abadac073571fa719373646a8781911b87bc",
+  "source_code_sha256": "73a4fe5822e3fb11c4b7c52cbeba4fcbd38c9ab908e7547e9bec7f2760d09f5a",
+  "target_metadata_sha256": "9bcb3ad4b0fbe745b23b776a750256f92ab9acc9fd1cb57aed0a16cef86435d2",
+  "final_test_evaluated": false
+}
