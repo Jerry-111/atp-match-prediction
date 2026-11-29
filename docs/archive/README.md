@@ -6,7 +6,7 @@
 - [GitHub Release：完整模型与结果下载](https://github.com/Will7480/atp-match-prediction/releases/tag/experiments-r1-r15-2026-11-29)
 - [逐文件清单](files.csv)：仓库相对路径、字节数、SHA-256、轮次、原来是否跟踪
 - [归档清单](manifest.json)：原实验提交、每轮文件数和各下载分片的大小/校验值
-- [分片校验值](SHA256SUMS) · [本地完整性验证](local_verification.json)
+- [分片校验值](SHA256SUMS) · [本地完整性验证](local_verification.json) · [GitHub上传核验](remote_verification.json) · [实际下载恢复核验](remote_round15_verification.json)
 - [第三方模型来源及原许可](third_party/README.md)
 
 ## 包含什么
