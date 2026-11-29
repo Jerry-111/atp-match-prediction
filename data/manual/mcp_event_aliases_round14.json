@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "purpose": "Conservative event-name confirmation after a unique outcome-blind pair/round/date candidate; never an ambiguity resolver.",
+  "normalization": [
+    "require_nonempty_ascii",
+    "strip_and_casefold",
+    "underscore_and_hyphen_to_space",
+    "remove_ascii_apostrophe_and_period",
+    "collapse_whitespace",
+    "remove_one_terminal_masters_word"
+  ],
+  "blocked_tokens": ["olympics", "olympic", "challenger", "ch", "exhibition", "exho", "qualifying", "qualies"],
+  "blocked_phrases": ["davis cup", "hopman cup", "laver cup", "atp cup", "united cup", "next gen"],
+  "canonical_aliases": {
+    "french open": "roland garros"
+  },
+  "positive_examples": [
+    {"mcp_name": "Queens Club", "tour_name": "Queen's Club", "canonical": "queens club"},
+    {"mcp_name": "s Hertogenbosch", "tour_name": "'s-Hertogenbosch", "canonical": "s hertogenbosch"},
+    {"mcp_name": "Paris", "tour_name": "Paris Masters", "canonical": "paris"},
+    {"mcp_name": "Indian Wells", "tour_name": "Indian Wells Masters", "canonical": "indian wells"},
+    {"mcp_name": "Monte Carlo", "tour_name": "Monte Carlo Masters", "canonical": "monte carlo"},
+    {"mcp_name": "Rome", "tour_name": "Rome Masters", "canonical": "rome"},
+    {"mcp_name": "Madrid", "tour_name": "Madrid Masters", "canonical": "madrid"},
+    {"mcp_name": "Cincinnati", "tour_name": "Cincinnati Masters", "canonical": "cincinnati"},
+    {"mcp_name": "French Open", "tour_name": "Roland Garros", "canonical": "roland garros"}
+  ],
+  "negative_examples": [
+    {"mcp_name": "Olympics", "tour_name": "Cincinnati Masters", "reason": "The actual 2008 Olympic semifinal wrongly passes the pair/round/20-day rule against Cincinnati; Olympics is excluded."},
+    {"mcp_name": "Madrid Masters", "tour_name": "Rome Masters", "reason": "Removing Masters does not identify different cities."},
+    {"mcp_name": "Paris CH", "tour_name": "Paris Masters", "reason": "A Challenger is not admitted by city name."}
+  ],
+  "provenance": {
+    "decision_owner": "root coordinator, before model fitting",
+    "reviewer": "audit agent, independent source audit",
+    "observed_name_pair_scope": "Only outcome-blind candidate event names from pinned 2018 MCP metadata and 2006-2023 Tour metadata; examples observed in the 2018 snapshot except the explicit French Open/Roland Garros naming alias requested by the coordinator.",
+    "source_commit": "4ae95cee9897b767d6e0b598b0e3345224db3fe0",
+    "scores_or_winners_used": false,
+    "prediction_errors_used": false
+  },
+  "limits": [
+    "No fuzzy matching, sponsor-name guessing, geographic lookup or outcome-based alias selection.",
+    "This confirms name compatibility, not true event identity by itself; pair, round and date uniqueness remain mandatory.",
+    "Unknown or incompatible names are quarantined; do not add aliases to improve model scores or retrospective coverage.",
+    "Distinct chart IDs resolving to one source match are quarantined as a group even when their event names agree."
+  ]
+}

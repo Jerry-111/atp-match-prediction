@@ -49,6 +49,12 @@ results/round13/**/*.joblib
 results/round13/**/*.npz
 results/round13/**/inference_features.csv
 results/round13/**/inference_predictions.csv
+results/round14/**/*.joblib
+results/round14/**/*.npz
+results/round14/**/development_features.csv
+results/round14/**/qualified_charts.csv.gz
+results/round14/**/inference_features.csv
+results/round14/**/inference_predictions.csv
 __pycache__/
 .ipynb_checkpoints/
 data/raw/

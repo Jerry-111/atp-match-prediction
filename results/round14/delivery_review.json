@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "reviewed_at_utc": "2026-11-29T02:35:46.309539+00:00",
+  "scope": "Post-fit delivery prose, local links, notebook execution state and restoration safeguards; no model fitting, rescoring or source-producer rerun.",
+  "formal_test_totals_unchanged": {
+    "passed": 512,
+    "subtests_passed": 209,
+    "skipped": 8
+  },
+  "restoration_auxiliary_checks": {
+    "classification": "Isolated delivery-review probes, not added to formal pytest totals",
+    "real_pinned_cache_files_checked_without_network": 102,
+    "real_cache_bytes_and_manifest_unchanged": true,
+    "isolated_probes": [
+      {
+        "name": "changed_manifest",
+        "passed": true
+      },
+      {
+        "name": "path_escape",
+        "passed": true
+      },
+      {
+        "name": "symlink_escape",
+        "passed": true
+      },
+      {
+        "name": "valid_present_and_missing",
+        "passed": true
+      },
+      {
+        "name": "bundled_history_restores_missing_cache",
+        "passed": true
+      },
+      {
+        "name": "corrupt_bundled_history_rejected",
+        "passed": true
+      },
+      {
+        "name": "download_mismatch_not_written",
+        "passed": true
+      },
+      {
+        "name": "cached_mismatch_not_replaced",
+        "passed": true
+      }
+    ],
+    "bundled_history_bytes": 179770,
+    "bundled_history_sha256": "9860f20854170070ff6d28e74259c41f200abf92902e6d0c672a0bf0fedb7579",
+    "producer_deterministic_output_review": "Qualified chart gzip explicitly uses mtime=0. Producer was read, not rerun; helper verifies original manifest and confines writes to the MCP cache."
+  },
+  "local_links": {
+    "files_checked": [
+      "README.md",
+      "docs/agents/handoff.md",
+      "docs/modeling.md",
+      "docs/project-plan.zh.md",
+      "results/round14/overview.md",
+      "docs/research/round14_decisions.md",
+      "docs/research/round14_mcp_evidence.md",
+      "docs/research/round14_mcp_findings.md",
+      "docs/research/round14_mcp_protocol.md",
+      "docs/research/round14_mcp_review.md",
+      "round14.ipynb",
+      "round14.html"
+    ],
+    "path_references_checked": 311,
+    "fragment_references_checked": 15,
+    "issues": []
+  },
+  "notebook": {
+    "executed_code_cells": 3,
+    "execution_counts": [
+      1,
+      2,
+      3
+    ],
+    "error_outputs": 0
+  },
+  "figure_visual_review": {
+    "path": "results/round14/round14_comparison.png",
+    "readable_complete": true,
+    "observations": "All ten full-cohort comparisons, the 70% reference and information-condition labels are visible without clipped labels."
+  },
+  "frozen_state": {
+    "pre_fit_hashes_checked": 34,
+    "all_unchanged": true,
+    "run_artifact_hashes_checked": 17,
+    "run_artifacts_unchanged": true,
+    "test_log_hashes_match": true
+  },
+  "numerical_and_interpretive_review": {
+    "cohort_n": 2588,
+    "accuracy_threshold": 0.5,
+    "goal_correct_minimum": 1812,
+    "r14_correct": {
+      "original": 1706,
+      "chart_coverage": 1706,
+      "chart_direction": 1703
+    },
+    "r14_log_loss": {
+      "original": 0.6064532068148539,
+      "chart_coverage": 0.6073413727953092,
+      "chart_direction": 0.6073843577723965
+    },
+    "2022_coverage_gain_over_R4_correct": 12,
+    "2022_upgrade_required_correct": 13,
+    "formal_recommendation": "retain_round4",
+    "direction_loss_worse_than_original_all_four_forward_years": true,
+    "2023_chart_coverage": {
+      "both": 1289,
+      "one": 1013,
+      "neither": 286
+    },
+    "all_targets_retained": true,
+    "interpretation_limits_preserved": [
+      "Git timestamps remain conditional availability proxies; no independent archive certification.",
+      "Provider Total counters retain 27/2902 unmatched player groups in the pinned-2018 diagnostic.",
+      "The new bundle contains three experimental models; R4 uses its prior interface.",
+      "Repeated 2020–2023 exploration is not independent final testing.",
+      "No 70% or SOTA claim; no final 2024–2025 outcomes opened.",
+      "Manual continuation does not imply the usageLimited goal service resumed."
+    ]
+  },
+  "pr_body_review": {
+    "path": "/tmp/atp-round14-pr-body.md",
+    "sha256": "64b284eb10f7d0d5ea60ef8b6832a0651d916f189556a348038086ad66210622",
+    "counts_and_conditions_consistent": true
+  },
+  "reviewed_file_sha256": {
+    "README.md": "1e43cfb9d02fe18af04715a8579ecdbf5ead3f01f7229ad0170089574f93eb14",
+    "docs/agents/handoff.md": "9eef2bda962d1a61805a84df83244a9251a609519e028b24d60afe73fde78938",
+    "docs/modeling.md": "fa6a220aafb85372875b7a9a429d5556587c5e61704159a4c79838833a59f4c0",
+    "docs/project-plan.zh.md": "33b76f51d863de3ccdf3c8e6fbe40cf202cc99be19a0caba9138b3ba02a15b71",
+    "results/round14/overview.md": "fdc221ab1ba0f4a696622f09a67617306eedfbe8012cc7ee7e958ddd53e54b5f",
+    "docs/research/round14_decisions.md": "d13aeae4622d97ee5be6e541b04aca91e40298137492c927406fb314597db71b",
+    "docs/research/round14_mcp_evidence.md": "b1fc6b39a461da12fdc5149dc1273625e222b0e105ab2a849d4d24f9a2c2b278",
+    "docs/research/round14_mcp_findings.md": "6186e9d61d53584a51199ef405d422fcb2f7edd77f3f83c912de15556bd832e8",
+    "docs/research/round14_mcp_protocol.md": "d97abdcaba0b32f6eecd7863a09733b322db1f0711f6839d3254ab34bd7ec320",
+    "docs/research/round14_mcp_review.md": "e310fbe158aec86753d0cd492872d602eaab85d5292cb018a213d8cae452bd6b",
+    "round14.ipynb": "8e496b328415a77cabc87a42424115dd5670b3f7df03888883f1e25dcf6e584c",
+    "round14.html": "cfaf3af2f0b8b66b0e1af028295edae3775173e46becf2aa5d43d5f9ecd0dbae",
+    "results/round14/round14_comparison.png": "2270bb2bec72c094e8867a8498175030fe8685eb4b712aac2bb495459edaf45d",
+    "scripts/restore_mcp_sources_round14.py": "091ffe87f2ed7da19ed98982b2a74fea443cda64f5dc2ae3fe3c43856fd4c185",
+    "results/round14/source_metadata_history_api.json": "9860f20854170070ff6d28e74259c41f200abf92902e6d0c672a0bf0fedb7579",
+    "results/round14/verification.json": "90689058a1af57a7eef5a1185d013cf609cc06f3a90414db2b712eade4d46fd3"
+  }
+}

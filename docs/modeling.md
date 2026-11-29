@@ -796,13 +796,125 @@ It writes `inference_predictions.csv` without fitting. The original matrix
 must not be substituted for the reordered matrix; rebuild both under the
 frozen protocol. This is not authorization to open the sealed 2024–2025 test.
 
-The subsequent [MCP snapshot precheck](research/mcp_historical_snapshot_feasibility.md)
-is separate source work, not another Round13 input or fitted model. Old Git
-versions exist, but their publication-time assumption, player identity and
-aggregate orientation still require review; they are not model-input READY.
+At the close of Round 13, the [MCP snapshot precheck](research/mcp_historical_snapshot_feasibility.md)
+was separate source work, not another Round13 input or fitted model. Old Git
+versions existed, but their publication-time assumption, player identity and
+aggregate orientation still required review; they were not model-input READY.
 Training rows must use their own historical cutoff, not a snapshot selected
 only at the start of an outer fold.
 The completed [independent single-family review](research/mcp_snapshot_review.md)
-finds overlapping totals, duplicate aggregate blocks and unresolved metadata
-records. It records the next dictionary/identity checks; no tactical features
-or forecasts have been admitted.
+found overlapping totals, duplicate aggregate blocks and unresolved metadata
+records. It recorded the dictionary/identity checks subsequently addressed by
+the conditional Round 14 pilot below; no tactical forecasts were fitted in Round 13.
+
+## Fourteenth round: conditional historical serve directions
+
+Three fixed nested spline structures test original history, chart-exposure
+controls, then MCP published serve-direction composition. All original 326
+fields, populations, three-year weights, C=.01 and threshold .5 remain.
+Seven exposure differences and three fixed exposure interactions precede
+five direction/entropy differences. Historical chart contributions decay
+with a fixed 728-day half-life and a total-30 uniform prior per service court.
+There is no window, prior, threshold or blend search: four years × three
+structures gives 12 fits with design widths 256/266/271.
+
+The complete 2023 results are:
+
+| Structure | Correct / 2,588 | Accuracy | Log loss |
+| --- | ---: | ---: | ---: |
+| Original spline | 1,706 | 65.9196% | .606453 |
+| Added chart exposure | 1,706 | 65.9196% | .607341 |
+| Added exposure and direction composition | 1,703 | 65.8037% | .607384 |
+
+Direction composition does not improve the matched exposure control, and
+its loss is worse than the original spline in all four forward years.
+Early and pooled selection both choose exposure controls; the early choice's
+2022 gain over R4 is 12 correct, below the required 13. The frozen procedure
+therefore retains R4. Neither this round nor the earlier best frozen
+pure-history accuracy exploration (1,715) achieves 1,812 correct. Reused
+development gates and 2023 remain exploratory. [Report](../results/round14/overview.md) ·
+[Independent interpretation](research/round14_mcp_findings.md).
+
+This is a conditional source experiment. Each individual training/query row
+selects its own latest eligible metadata-path snapshot at T−21, using the
+later author/committer time as an assumed public-release proxy. There is no
+independent historical archive proof. The 51 snapshots are replacements,
+not accumulating additions; deleted records are not recovered from older
+versions. Exact names, unordered player pair, unique round/date candidate,
+surface and a conservative event dictionary determine identity without
+outcomes or future aliases. The pre-fit event gate blocks a real
+Olympics-to-Cincinnati false join. In 2023, both players have records for
+1,289 targets, exactly one for 1,013, neither for 286. All targets remain.
+
+Published Total counters describe the provider's final-recorded serve
+directions, including some double-fault directions. They are not all serve
+attempts, only successful serves, or serving efficiency. All 36 cells in
+three fixed semantic examples agree, but a full pinned-2018 stored-field
+diagnostic still has 27/2,902 unmatched player groups. The original counters
+are retained without outcome-driven repairs or retroactive exclusions.
+Both-missing features are neutral differences; one-sided missingness retains
+exposure/missing differences. Refitting shared coefficients can change
+both-missing predictions, so there is no exact old-probability fallback.
+[Source and semantics](research/round14_mcp_evidence.md) ·
+[Frozen protocol](research/round14_mcp_protocol.md).
+
+Before fitting, explicit three-agent acknowledgements bind 34 source/code/
+protocol files. Existing and new tests total **512 passed /209 subtests**,
+with eight optional-Torch skips. The independent source audit reconstructs
+99,524 player rows and all target coverage exactly; an independent feature
+oracle reconstructs all 509,894 new scalar inputs within 1.78e−15. All 12
+saved estimators, training transformations, 8,718 old-control forecasts,
+saved/manual predictions, batches and permutations agree exactly; A/B
+error is at most 2.22e−16. The audit does not replay optimization or rebuild
+all 326 original inputs from raw history. [Verification](../results/round14/verification.json) ·
+[Model audit](../results/round14/models/artifact_audit.json).
+
+Reproduction uses the original R5 prerequisite artifacts and the recorded
+[environment](../results/round14/environment.json). If the ignored MCP source
+cache is absent, restore every pinned acquisition file (including the
+metadata-history API ledger), rebuild qualification, and verify it:
+
+```sh
+.venv/bin/python -m scripts.restore_mcp_sources_round14
+.venv/bin/python -m scripts.mcp_source_round14
+.venv/bin/python -m scripts.audit_mcp_source_round14
+```
+
+The restoration helper was added after the frozen run; it verifies the
+independently audited manifest, confines writes to the MCP cache, and
+requires each downloaded file's original SHA. It does not rewrite the
+manifest or fit a model. Because the history API response is not a
+content-addressed Git blob, its original bytes are also committed as
+[source_metadata_history_api.json](../results/round14/source_metadata_history_api.json).
+The helper restores that one cache entry from the bundled, hash-checked
+copy, avoiding a dependency on future API serialization; metadata and
+aggregate files still use pinned commits and hashes. It rejects corrupted
+caches instead of silently replacing them. Then use a new empty model directory:
+
+```sh
+.venv/bin/python -m scripts.train_mcp_round14 \
+  --output /tmp/atp-round14-reproduction \
+  --approved-protocol-sha256 d97abdcaba0b32f6eecd7863a09733b322db1f0711f6839d3254ab34bd7ec320
+.venv/bin/python -m scripts.audit_mcp_round14 --output /tmp/atp-round14-reproduction
+.venv/bin/python -m scripts.report_mcp_round14
+```
+
+The model audit targets the new directory; the report command renders the
+original frozen result. Local `model_2020.joblib` through `model_2023.joblib`
+and `frozen_models.joblib` preserve all 12 estimators; `mcp_features.npz`
+stores the 14-field matrix. These ignored files are hash-bound and
+rebuildable. Complete OOF/2023 forecasts and source ledgers are committed.
+
+Inference alone accepts two CSVs with the same unique, ordered match IDs:
+
+```sh
+.venv/bin/python -m scripts.train_mcp_round14 \
+  --predict-features /absolute/path/to/original_features.csv \
+  --predict-mcp-features /absolute/path/to/mcp_features.csv
+```
+
+The first CSV supplies the original 326 fields, the second the 14 new
+fields. The new bundle returns only three experimental probability columns;
+it does not contain an R4 estimator. The retained formal recommendation
+continues through the original R4 frozen model/interface. Neither this
+command nor the report opens the sealed 2024–2025 final outcomes.
