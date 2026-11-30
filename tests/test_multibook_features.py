@@ -7,7 +7,7 @@ import pandas as pd
 import pytest
 
 from scripts.multibook_features import QUOTE_COLUMNS, correction_features, raw_comparison, snapshot_features
-from scripts.probe_multibook_source import fetch_probes, plan_probes, validate_plan
+from scripts.probe_multibook_source import fetch_probes, inspect_payload, plan_probes, validate_plan
 
 
 def fixture():
@@ -124,3 +124,20 @@ def test_missing_key_stops_before_network_or_directory_creation(tmp_path):
             fetch_probes(plan_probes(probe_fixture()), tmp_path/'missing', key='')
         network.assert_not_called()
     assert not (tmp_path/'missing').exists()
+
+
+def test_single_and_multiple_match_response_shapes_remain_unverified():
+    market = {'Full Time Result': {'Pinnacle': [{'od1': '2', 'od2': '3'}],
+                                   'Marathonbet': [{'od1': '2.1', 'od2': '2.9'}]}}
+    single = inspect_payload({'success': True, 'result': market})
+    assert single['shape'] == 'flat' and single['source_groups'] == 1
+    assert single['source_match_keys'] == [] and single['both_books']
+    multiple = inspect_payload({'success': True, 'result': {'1-2-3-4': market, '2-1-5-6': market}})
+    assert multiple['source_groups'] == 2 and multiple['quote_counts']['Marathonbet'] == 2
+    assert not multiple['identity_verified']
+    assert inspect_payload({'success': True, 'result': {}})['source_groups'] == 0
+
+
+def test_bad_response_is_not_silently_counted_as_no_coverage():
+    with pytest.raises(ValueError): inspect_payload({'success': False, 'result': {}})
+    with pytest.raises(ValueError): inspect_payload({'success': True, 'result': {'unknown': {}}})

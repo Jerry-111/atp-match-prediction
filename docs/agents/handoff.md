@@ -1,5 +1,20 @@
 # Team handoff
 
+**Multi-book access verified (2026-11-30).** User supplied a RapidAPI credential;
+it was used only in local process memory and is not stored in code, reports or
+Git. All 18 planned history requests succeeded: 16 nonempty, 15 with both
+Pinnacle and Marathonbet in at least one source group; 994/1,107 quote records.
+The collector now handles both flat and keyed responses. Its original summary
+mislabelled flat market names as match IDs; corrected analysis preserves raw
+responses and explicitly leaves identity/orientation unverified. Two metadata
+checks bring the request total to 20 (one HTTP 400, one successful 264-row day
+response); the last response reported 30 of the free 50 requests remaining.
+No fit, score improvement or final-test opening. 21 focused tests pass.
+Next: source player/event mapping, quote-side and timestamp verification, then
+a quota-bounded acquisition plan for the full cohort. Do not train on unverified
+name-pair probes or request that the user paste a key in chat.
+[Actual response hashes, coverage and limitations](../../reviews/multibook_source_20261130/actual_probe_analysis.json)
+
 **Latest bounded follow-up — historical UTR integration (2026-11-30).** The
 user approved adding UTR, then clarified that no historical export/access
 channel is currently available. Branch `codex/utr-historical-inputs` adds an

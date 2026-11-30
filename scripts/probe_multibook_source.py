@@ -63,6 +63,40 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         raise ValueError('Refusing to forward an API credential to a redirected URL')
 
 
+def inspect_payload(data):
+    """Count availability without assuming one shape or certifying match identity.
+
+    The live API returns market->book for a single result, and
+    matchKey->market->book for multiple results. Flat groups without meta retain
+    an unresolved identity; the market name must never be called a match key.
+    """
+    if not isinstance(data, dict) or data.get('success') is not True or not isinstance(data.get('result'), dict):
+        raise ValueError('Unexpected historical response; do not interpret as no coverage')
+    result = data['result']
+    if not result:
+        return dict(shape='empty', source_groups=0, source_match_keys=[],
+                    quote_counts={}, both_books=False, identity_verified=False)
+    if 'Full Time Result' in result:
+        groups, shape = [result], 'flat'
+        meta = data.get('meta', {})
+        keys = [meta['matchKey']] if isinstance(meta, dict) and meta.get('matchKey') else []
+    else:
+        groups, shape, keys = list(result.values()), 'keyed', list(result)
+        if not all(len(key.split('-')) == 4 and all(s.isdigit() for s in key.split('-')) for key in keys):
+            raise ValueError('Unrecognized historical response shape')
+    counts = {}
+    both = False
+    for group in groups:
+        books = group.get('Full Time Result', {})
+        if not isinstance(books, dict) or not all(isinstance(q, list) for q in books.values()):
+            raise ValueError('Unexpected bookmaker quote structure')
+        for book, quotes in books.items():
+            counts[book] = counts.get(book, 0)+len(quotes)
+        both |= bool(books.get('Pinnacle')) and bool(books.get('Marathonbet'))
+    return dict(shape=shape, source_groups=len(groups), source_match_keys=keys,
+                quote_counts=counts, both_books=both, identity_verified=False)
+
+
 def fetch_probes(plan, output, *, key):
     validate_plan(plan)
     if not key:
@@ -83,19 +117,21 @@ def fetch_probes(plan, output, *, key):
             (output/'stopped.json').write_text(json.dumps(dict(http_status=error.code,
                 completed=len(summary), failed_probe=number, final_test_evaluated=False))+'\n')
             raise RuntimeError(f'Historical API returned HTTP {error.code}; stopped without retries') from None
-        if not isinstance(data, dict) or data.get('success') is not True or not isinstance(data.get('result'), dict):
-            raise ValueError('Unexpected historical response; do not interpret as no coverage')
+        inspection = inspect_payload(data)
         # Store only the documented historical-odds payload, not result labels.
         safe = dict(success=True, result=data['result'])
+        if isinstance(data.get('meta'), dict):
+            safe['meta'] = {name: data['meta'][name] for name in ('matchKey', 'queryMatchKey')
+                            if name in data['meta']}
         raw = json.dumps(safe, ensure_ascii=False, indent=2).encode()
         file = output/f'probe_{number:02d}.json'
         file.write_bytes(raw)
         summary.append(dict(probe=number, match_id=item['match_id'], season=item['season'],
-                            surface=item['surface'], source_match_keys=list(data['result']),
+                            surface=item['surface'], **inspection,
                             sha256=hashlib.sha256(raw).hexdigest(), path=item['path']))
         (output/'coverage_probe.json').write_text(json.dumps(dict(probes=summary,
             status='availability_only_not_model_ready', final_test_evaluated=False), indent=2)+'\n')
-        print(f'Probe {number+1}/18: {len(data["result"])} source match keys; identity/orientation unverified', flush=True)
+        print(f'Probe {number+1}/18: {inspection["source_groups"]} source groups; identity/orientation unverified', flush=True)
         if number+1 < len(plan):
             time.sleep(.3)
 

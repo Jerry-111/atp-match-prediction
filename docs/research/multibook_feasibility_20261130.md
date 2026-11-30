@@ -1,5 +1,15 @@
 # Multiple-bookmaker input: bounded feasibility update
 
+**Authenticated follow-up:** the 18 planned historical queries have now run.
+16 return odds, 15 return both Pinnacle and Marathonbet in at least one source
+match group. Acquired 994/1,107 quote-update records respectively, not match
+counts. Actual responses require both flat and keyed-shape parsing; corrected
+availability analysis does not certify identities, orientation or timing.
+Two additional metadata requests (one HTTP 400, one successful day request)
+bring the request total to 20, with 30 remaining in the free daily quota at
+the last response. No new fit or final-test evaluation. See the updated
+[source report](../../reviews/multibook_source_20261130/README.md).
+
 Follow-up: user authorized implementation and chose free-only sources. The
 [free-source preparation report](../../reviews/multibook_source_20261130/README.md)
 adds a verified documentation finding: Tennis API provides 50 free requests/day
