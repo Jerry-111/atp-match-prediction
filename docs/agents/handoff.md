@@ -1,5 +1,15 @@
 # Team handoff
 
+**Idea to revisit — multiple bookmakers (2026-11-30).** The user asks whether
+more bookmaker quotes can be used. Existing data contain Pinnacle only. A new
+bounded provider-documentation check finds timestamped multi-book APIs, but
+full 2021–2023 ATP coverage/access is unresolved: The Odds API lists only Slams
+for those years and requires paid historical access; Tennis API documents
+Pinnacle/Marathon history without establishing the required coverage. No data
+purchase or new fit occurred. Compare synchronized single-book/multi-book
+probabilities before adding disagreement features, retain missing rows, and
+keep final tests sealed. [Evidence, design and limitations](../research/multibook_feasibility_20261130.md)
+
 **Latest bounded follow-up — explicit surface (2026-11-30).** The user then
 requested adding the current match surface explicitly to opening odds plus
 history. Branch `codex/explicit-surface-market` adds Clay/Grass interactions
