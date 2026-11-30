@@ -1,0 +1,102 @@
+{
+  "checks": [
+    {
+      "fold": "2021H2",
+      "model": "opening_history",
+      "symmetry_max_error": 2.220446049250313e-16,
+      "reloaded_exact": true,
+      "fallback_rows": 10,
+      "manual_prediction_max_error": 0.0,
+      "archived_control_max_error": 0.0
+    },
+    {
+      "fold": "2021H2",
+      "model": "opening_history_surface",
+      "symmetry_max_error": 2.220446049250313e-16,
+      "reloaded_exact": true,
+      "fallback_rows": 10,
+      "manual_prediction_max_error": 0.0,
+      "archived_control_max_error": 0.0
+    },
+    {
+      "fold": "2022",
+      "model": "opening_history",
+      "symmetry_max_error": 2.220446049250313e-16,
+      "reloaded_exact": true,
+      "fallback_rows": 48,
+      "manual_prediction_max_error": 0.0,
+      "archived_control_max_error": 0.0
+    },
+    {
+      "fold": "2022",
+      "model": "opening_history_surface",
+      "symmetry_max_error": 2.220446049250313e-16,
+      "reloaded_exact": true,
+      "fallback_rows": 48,
+      "manual_prediction_max_error": 0.0,
+      "archived_control_max_error": 0.0
+    },
+    {
+      "fold": "2023",
+      "model": "opening_history",
+      "symmetry_max_error": 2.220446049250313e-16,
+      "reloaded_exact": true,
+      "fallback_rows": 101,
+      "manual_prediction_max_error": 0.0,
+      "archived_control_max_error": 0.0
+    },
+    {
+      "fold": "2023",
+      "model": "opening_history_surface",
+      "symmetry_max_error": 2.220446049250313e-16,
+      "reloaded_exact": true,
+      "fallback_rows": 101,
+      "manual_prediction_max_error": 0.0,
+      "archived_control_max_error": 0.0
+    }
+  ],
+  "populations": [
+    {
+      "fold": "2021H2",
+      "train_rows": 1307,
+      "evaluation_rows": 911,
+      "cutoff": "2021-06-21 00:00:00",
+      "last_quote": "2021-06-20 15:00:00+00:00",
+      "training_surfaces": {
+        "Clay": 638,
+        "Hard": 575,
+        "Grass": 94
+      }
+    },
+    {
+      "fold": "2022",
+      "train_rows": 2374,
+      "evaluation_rows": 2528,
+      "cutoff": "2021-12-13 00:00:00",
+      "last_quote": "2021-11-13 18:00:00+00:00",
+      "training_surfaces": {
+        "Hard": 1321,
+        "Clay": 767,
+        "Grass": 286
+      }
+    },
+    {
+      "fold": "2023",
+      "train_rows": 4854,
+      "evaluation_rows": 2588,
+      "cutoff": "2022-12-12 00:00:00",
+      "last_quote": "2022-11-06 16:00:00+00:00",
+      "training_surfaces": {
+        "Hard": 2747,
+        "Clay": 1515,
+        "Grass": 592
+      }
+    }
+  ],
+  "source_hashes_unchanged": true,
+  "protocol_and_runner_unchanged": true,
+  "original_features_unchanged": true,
+  "augmentation_commutes_with_player_swap": true,
+  "hard_interactions_zero": true,
+  "final_test_evaluated": false
+}

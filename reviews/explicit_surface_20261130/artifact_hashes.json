@@ -1,0 +1,11 @@
+{
+  "README.md": "c4208cb614ae55a8f04ab4749ab3fc546e82cb6bf644a0117ededf14b901eea2",
+  "comparison.csv": "535f7acfe3a836be14081bde0335c1e32125e2d5c9120e26b4955394d428b61f",
+  "comparison.ipynb": "4d8d4f6f5131056fcf4c3f20d99c995480c03211d76592a285c98a8867866731",
+  "models_2021H2.joblib": "de3082273ecd7a52f091a4cde3c1d587fee63c31d2d5813f63bbd2fbe7a69ed5",
+  "models_2022.joblib": "c9397630be5d8f3359e7de87bab51ff44d982dea069bba4d848ce89115257c1a",
+  "models_2023.joblib": "02a0413fda0c759a58e24e0799f8c529545e460b1946a85374e9259ff5cdf98b",
+  "pre_fit_registry.json": "4c886d43c1baaa5e101e94ac2777b3116fbb0cbf0af99028ac2178220889bf81",
+  "predictions.csv": "d23d008e3eb527673e4dadd10c34df6e1ef39e36883a1cad4892a83ceed148ef",
+  "verification.json": "e2c6c3b0f1f979e8a918350f90bdf313e5b615777b1abe946370f77eec281d37"
+}

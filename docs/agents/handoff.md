@@ -1,5 +1,19 @@
 # Team handoff
 
+**Latest bounded follow-up — explicit surface (2026-11-30).** The user then
+requested adding the current match surface explicitly to opening odds plus
+history. Branch `codex/explicit-surface-market` adds Clay/Grass interactions
+with the existing 190 odd predictors (380 added terms, Hard reference), with
+fixed C=.03/alpha=1 and the archived masks. Six fits reproduce the original
+control exactly. In 2023, correct counts fall **1,760→1,691 / 2,588**, loss
+**.596723→.622469**; in 2022 they fall **1,701→1,659 / 2,528**. This specific
+representation is not adopted; no further search or final-test opening was
+performed. Saved models, predictions, checks and notebook are in the
+[surface comparison](../../reviews/explicit_surface_20261130/README.md).
+The earlier archive remains unchanged; this local follow-up is outside its
+manifest. This is explicit conditioning of existing surface information, not
+a new external source, and does not establish that surface is generally useless.
+
 **Current focus — completed bounded market-baseline replay (2026-11-30).** After the archive, the user asked to try the rule associated with 68.83%. Rebuilding probabilities from the pinned opening odds confirms that this is its **2022** score, compared with R4's 67.13% on the same 2,528 rows. On the same full 2,588 rows in **2023**, opening odds score **66.77% / loss .591583**, versus R4 **65.53% / .609407**; the saved opening-plus-history candidate reproduces **68.01% / .596723**. Both years' raw odds beat R4 in accuracy and loss in these existing comparisons. The raw odds rule was already the retained market-branch baseline; it was not rejected. R4 is the retained **pure-history** recommendation, not an all-information champion. [Replay, exact counts and limitations](../../reviews/market_baseline_20261130/README.md)
 
 The user's new instruction authorizes this bounded replay, not an open-ended search or automatic final-test unsealing. No new estimator was fitted and no 2024–2025 outcome was read. Explicitly retain R4, the raw opening-odds rule and the frozen opening-plus-history candidate for the next evaluator's declared comparison; fix that list and all parameters before opening final scores. The earlier 70% objective was not achieved, and the user subsequently cleared the automatic goal. [All-round index](../experiments-index.md) · [Archive/downloads](../archive/README.md) · [Market replay PR #7](https://github.com/Jerry-111/atp-match-prediction/pull/7) · [Merged archive PR #5](https://github.com/Jerry-111/atp-match-prediction/pull/5) · [Reproduction](../modeling.md)
