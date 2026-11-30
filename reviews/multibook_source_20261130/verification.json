@@ -1,0 +1,18 @@
+{
+  "status": "awaiting_free_api_access",
+  "real_new_bookmaker_quotes_acquired": 0,
+  "new_models_fitted": 0,
+  "final_test_evaluated": false,
+  "planned_requests": 18,
+  "tests": {
+    "command": ".venv/bin/python -m pytest tests/test_multibook_features.py tests/test_market_residual_round8.py -q",
+    "passed": 19
+  },
+  "sha256": {
+    "scripts/multibook_features.py": "2ecf53ad76414a05f46a96941072052eaa2710753e447b04ee8ef81f63bdc5d8",
+    "scripts/probe_multibook_source.py": "15f5c187025d68f6d7ebf6b14fd7eeffd4abe3169551cca47ac84f7496cfa2d3",
+    "tests/test_multibook_features.py": "633db4dd20e62ffed6cca902b7bb4ecf5077a889d44cf7bbf554a0f38ba8f820",
+    "reviews/multibook_source_20261130/probe_plan.json": "a5cb8155074b8fdc8a9ab2986984f0222a5204eb46844788758d9de21a57e546",
+    "reviews/multibook_source_20261130/README.md": "d0468acd777339ebe7b03fbbba0f45fb17ddaf3327fd66128d7f8a4bb193010a"
+  }
+}

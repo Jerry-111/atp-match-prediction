@@ -1,5 +1,15 @@
 # Multiple-bookmaker input: bounded feasibility update
 
+Follow-up: user authorized implementation and chose free-only sources. The
+[free-source preparation report](../../reviews/multibook_source_20261130/README.md)
+adds a verified documentation finding: Tennis API provides 50 free requests/day
+with historical-odds endpoint access, subject to obtaining an account/key.
+Timestamp-filtered feature code and an 18-request probe plan are prepared;
+19 focused tests pass. No real additional odds or performance result exists
+yet. Next dependency is the user's free API access, followed by source identity,
+orientation and timestamp checks. This updates the access uncertainty below
+without claiming the required coverage is proven.
+
 2026-11-30. User idea: use odds from several bookmakers instead of only one.
 Question: do other bookmakers add predictive information beyond the current
 Pinnacle opening quote and historical correction? This is a feasibility check,
