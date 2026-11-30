@@ -1,0 +1,11 @@
+/Users/everknot/Documents/Codex/2026-11-29/files-mentioned-by-the-user-cse158/work/atp-match-prediction/../reproduction/check_outputs.py:18: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  p=pd.read_csv(out/'predictions.csv',float_precision='round_trip').set_index('match_id')
+/Users/everknot/Documents/Codex/2026-11-29/files-mentioned-by-the-user-cse158/work/atp-match-prediction/../reproduction/check_outputs.py:19: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  x=pd.read_csv(out/'final_features.csv',float_precision='round_trip').set_index('match_id')
+/Users/everknot/Documents/Codex/2026-11-29/files-mentioned-by-the-user-cse158/work/atp-match-prediction/../reproduction/check_outputs.py:20: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  r1=pd.read_csv(out/'cli_round1.csv',float_precision='round_trip').set_index('match_id')
+/Users/everknot/Documents/Codex/2026-11-29/files-mentioned-by-the-user-cse158/work/atp-match-prediction/../reproduction/check_outputs.py:21: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  r4=pd.read_csv('results/round4/inference_predictions.csv',float_precision='round_trip').set_index('match_id')
+/Users/everknot/Documents/Codex/2026-11-29/files-mentioned-by-the-user-cse158/work/atp-match-prediction/../reproduction/check_outputs.py:22: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  table=pd.read_csv(out/'test_results.csv',float_precision='round_trip').set_index(['period','model'])
+5088 unique matches, 5 probability columns, 15 score rows, 71 cutoff dates. Max frozen-CLI probability difference 0.

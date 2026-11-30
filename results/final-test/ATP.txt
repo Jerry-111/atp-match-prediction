@@ -1,0 +1,97 @@
+CSE 158 ATP 冻结终测｜核验日志与复现命令
+2026-11-30；macOS arm64；Python 3.12.10；JupyterLab 4.6.6。
+
+结论
+第二步和第三步均通过。五个事先指定的模型已在同一批 5,088 场终测比赛上评分，逐场概率与 15 行成绩表附在交付目录。修改前后的两次完整 pytest 均为 592 passed、8 skipped、305 subtests passed。跳过项使用可选 Torch 环境。
+
+1　代码与协议
+上游 Jerry-111/atp-match-prediction 的 PR #5，提交 a28d85decd72b9f25cf263827178a8a0f3bd6ebb。未推送更改。
+使用 Will7480 发布的 experiments-r1-r15-2026-11-29 归档中第 1–4 轮的冻结模型。仓库验证器逐分片、逐文件校验了 48 个文件；各轮 12 个。原始归档提交为 e376852cfad872c6ed6a907ba2d5e44f895ac4a0。
+文档最初给出的三个 LR 期望值与提交表有差异，首次核验据此停止。本次按用户更正的 0.62980 / 0.62891 / 0.63021 继续；所有验证 log loss 均以绝对差 ≤ 0.0001 为通过。
+用户确认本届赛前静态元数据可用；同年和跨年的已完赛记录满足 T−21 后均可进入历史。日期采用原项目的赛事开始日，含截止日。赛前字段不适用历史赛果的 21 天滞后。
+
+2　从年度文件重跑数据
+baseline.py 校验 2015–2025 年原始文件的 SHA-256。30,716 条原始记录，26,372 条通过筛选，剔除 2 条重复记录和 1 条伪记录。预热 2,507，训练 16,186，验证 2,588，终测 5,088。2023 排名规则 1,640/2,588 = 63.37%，无同排名弃权。
+prepare_data 和 prepare_features 重建 18,774 行训练与验证数据。两份文件的 SHA-256 均完全一致。
+model_input.csv    b61a52744fd337eede9c5cc03203287c1a284df847ace3908cfb41882ea3fadf
+model_features.csv 6291a9b51f5aac5d12cf1611c1d89df34350a4f2111d20997ab007c496207d27
+
+3　冻结模型重放与抽查
+为遵守禁止重新拟合约束，使用各轮归档的已拟合模型与开发特征矩阵重新推断，再用重建数据的真实标签评分。四轮官方 report 模块也分别运行成功。未重新搜索、训练、校准或选择模型。
+第 1–4 轮预测分别有 17、15、12、21 列。每轮均按比赛 ID 对齐 2,588 场，与归档逐场概率相比，最大绝对差不超过 3.34×10⁻¹⁶。
+2023 模型 | 正确/场数 | 准确率 | 平均 log loss
+lr_000_C0.1 | 1640/2588 | 63.37% | 0.629795675
+lr_101_C0.01 | 1642/2588 | 63.45% | 0.628905812
+lr_111_C0.1 | 1646/2588 | 63.60% | 0.630207623
+raw_elo_k32_diff | 1640/2588 | 63.37% | 0.639146485
+oof_convex_ensemble | 1684/2588 | 65.07% | 0.611533552
+add_age_spline_C0.01 | 1696/2588 | 65.53% | 0.609406901
+lr_101 在八个预设 LR 子集中的验证损失最低。取用原有 lr_101 配置和 R4 冻结推荐 add_age_spline_C0.01。
+2023-422:55 辛辛那提决赛：A = Carlos Alcaraz，B = Novak Djokovic。赛事日期 2023-08-14，T−21 = 2023-07-24。独立从 Tour 主赛记录过滤并计数。
+历史项 | 胜/场 | 实际使用的最近赛事日期
+A 硬地 | 22/26 | 2023-03-20
+B 硬地 | 27/29 | 2023-02-27
+A 近期 | 17/18 | 2023-07-03
+B 近期 | 13/14 | 2023-07-03
+A 对 B 交手 | 2/3 | 2023-07-03
+硬地窗口为 [T−364, T−21]，近期窗口为 [T−90, T−21]，历史交手自 2006 年起。每项计数与重建表吻合。进一步用终测代码重建本场全部 259 列 R4 特征，与开发归档逐列比较的最大绝对差为 8.88×10⁻¹⁶。
+
+4　终测特征、预测与评分
+目标来自已公布的 Tour 主赛清单。以固定球员 ID 排序确定 A/B，5,088 个比赛 ID 唯一，清单中终测标签全部为空。2006–2025 年度文件均按原仓库清单核过 SHA-256。历史按赛事开始日期计时，单场实际结束时刻不在原始数据中。
+修改 9 个原有特征模块。advanced_features、dynamic_features、serve_features、adjusted_point_features、expanded_training 以及 paper_margin_features、paper_graph_features、paper_point_model、paper_profile_features 增加或传递显式季末参数 last_season。默认上限仍为 2023，只有评估器主动指定终测季。expanded_training 抽出只接收球员、场地、日期与历史状态的基础特征函数。
+新增 scripts/evaluate_final.py。按 71 个赛事开始日期分别构造历史快照，先剔除日期晚于 T−21 的整条记录，包括胜者、比分、发球和得分数据，再调用原有公式。目标场次与其历史集合逐批检查无交集。年龄和积分沿用 R4 原有的缺失处理。目标赛事提供的球员属性按 A/B 中性顺序投影，不包含胜负、比分或技术统计。
+259 个输入包括 202 个基础与赛制字段、22 个比分加权实力字段、12 个图特征、12 个逐分模型特征和 11 个球员属性字段。每批列名及顺序与冻结模式一致，数值全部有限。71 个实际最晚历史日期均 ≤ T−21。代码包 audit/history_cutoffs.csv 逐批列出截止日、最晚历史日期和纳入的 2024、2025 记录数。
+按仓库 season 分年。2024 赛季 2,590 场，2025 赛季 2,498 场；其中 53 场 2025 赛季比赛对应的赛事开始于 2024-12-29。
+赛前静态属性审计覆盖 123 届赛事。3 届原仓库标记的混合快照赛事共 97 场，继续使用校正排名，并按冻结规则将年龄、积分设为缺失。2025 年赛事 2025-560 的 49 名球员在不同记录中的年龄显示精度不同，最大差为 0.005 年，均在较低精度数值的半个末位单位内。沿用每条原始记录的精度。
+先生成并保存全部 5,088 × 5 个 P(A胜)，然后评分阶段独立从 2024.csv、2025.csv 按比赛 ID 取原始胜者。score_probabilities 以 P(A胜) ≥ 0.5 判为 A 胜。合并损失按全部逐场损失求均值。另用官方 R1 和 R4 推断命令复算五列概率，并独立核对标签、得分、基线差和按年汇总。
+独立复核结果：5,088 个唯一比赛 ID、5 列概率、15 行指标、71 个截止日全部通过。两条官方冻结推断命令与交付概率的最大绝对差为 0。
+
+终测成绩｜Δ 准确率 = 模型 − 同期仅排名 LR（百分点）；Δ 损失 = 模型 − 同期仅排名 LR（log loss 单位）
+赛季 | 模型 | 正确/场数 | 准确率 | 平均 log loss | Δ 准确率 | Δ 损失
+2024 | lr_000 | 1650/2590 | 63.71% | 0.631771 | +0.000 | +0.000000
+2024 | Elo_K32 | 1672/2590 | 64.56% | 0.627671 | +0.849 | -0.004100
+2024 | lr_101 | 1641/2590 | 63.36% | 0.626057 | -0.347 | -0.005715
+2024 | lr_111 | 1647/2590 | 63.59% | 0.625025 | -0.116 | -0.006747
+2024 | R4 | 1687/2590 | 65.14% | 0.604079 | +1.429 | -0.027692
+2025 | lr_000 | 1616/2498 | 64.69% | 0.629667 | +0.000 | +0.000000
+2025 | Elo_K32 | 1604/2498 | 64.21% | 0.630545 | -0.480 | +0.000879
+2025 | lr_101 | 1621/2498 | 64.89% | 0.625028 | +0.200 | -0.004639
+2025 | lr_111 | 1629/2498 | 65.21% | 0.625073 | +0.520 | -0.004593
+2025 | R4 | 1655/2498 | 66.25% | 0.613413 | +1.561 | -0.016253
+2024-2025 | lr_000 | 3266/5088 | 64.19% | 0.630738 | +0.000 | +0.000000
+2024-2025 | Elo_K32 | 3276/5088 | 64.39% | 0.629082 | +0.197 | -0.001656
+2024-2025 | lr_101 | 3262/5088 | 64.11% | 0.625552 | -0.079 | -0.005186
+2024-2025 | lr_111 | 3276/5088 | 64.39% | 0.625049 | +0.197 | -0.005690
+2024-2025 | R4 | 3342/5088 | 65.68% | 0.608662 | +1.494 | -0.022076
+
+交付件
+predictions.csv 中每行对应一场比赛。match_id、season、tourney_date、player_a_id、player_b_id 标识目标，后五列是 A 获胜概率。
+test_results.csv 中 accuracy 为 0–1 比例，accuracy_pct 为百分数，delta_accuracy_pp 为百分点差，delta_mean_log_loss 为平均损失差。Elo_K32 是 K=32 的整体 Elo，R4 是 add_age_spline_C0.01。
+
+复现命令（完整的准备、检查和停止条件见代码包的 reproduce.py 与复现说明.txt）
+git clone --no-checkout https://github.com/Jerry-111/atp-match-prediction.git atp-match-prediction
+cd atp-match-prediction
+git fetch origin pull/5/head:pr-5
+git checkout --detach a28d85decd72b9f25cf263827178a8a0f3bd6ebb
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements-modeling.txt jupyterlab
+.venv/bin/python ../reproduction/reproduce.py
+
+运行器依次执行的关键命令
+.venv/bin/python scripts/baseline.py
+.venv/bin/python -m scripts.prepare_data
+.venv/bin/python -m scripts.prepare_features
+.venv/bin/python -m pytest -q
+.venv/bin/python ../reproduction/restore_archives.py
+.venv/bin/python ../reproduction/verify_development.py
+.venv/bin/python -m scripts.model_report
+.venv/bin/python -m scripts.report_round2
+.venv/bin/python -m scripts.report_round3
+.venv/bin/python -m scripts.report_round4
+git apply ../reproduction/evaluator.patch
+.venv/bin/python -m pytest -q
+.venv/bin/python ../reproduction/check_static.py
+.venv/bin/python -m scripts.evaluate_final --out ../finalrun --workers 2
+.venv/bin/python -m scripts.predict_frozen --features ../finalrun/final_features.csv --output ../finalrun/cli_round1.csv
+.venv/bin/python -m scripts.train_round4 --predict-features ../finalrun/final_features.csv
+.venv/bin/python ../reproduction/check_outputs.py --out ../finalrun

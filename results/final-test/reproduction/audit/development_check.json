@@ -1,0 +1,90 @@
+{
+  "rounds": {
+    "1": {
+      "columns": 17,
+      "max_abs_probability_error": 2.220446049250313e-16,
+      "scores": {
+        "lr_000_C0.1": {
+          "matches": 2588,
+          "correct": 1640,
+          "accuracy": 0.633693972179289,
+          "mean_log_loss": 0.629795675429261
+        },
+        "lr_101_C0.01": {
+          "matches": 2588,
+          "correct": 1642,
+          "accuracy": 0.634466769706337,
+          "mean_log_loss": 0.6289058116157349
+        },
+        "lr_111_C0.1": {
+          "matches": 2588,
+          "correct": 1646,
+          "accuracy": 0.6360123647604328,
+          "mean_log_loss": 0.6302076233074675
+        },
+        "raw_elo_k32_diff": {
+          "matches": 2588,
+          "correct": 1640,
+          "accuracy": 0.633693972179289,
+          "mean_log_loss": 0.6391464853890776
+        },
+        "oof_convex_ensemble": {
+          "matches": 2588,
+          "correct": 1684,
+          "accuracy": 0.6506955177743431,
+          "mean_log_loss": 0.6115335523031606
+        }
+      }
+    },
+    "2": {
+      "columns": 15,
+      "max_abs_probability_error": 3.3306690738754696e-16,
+      "scores": {}
+    },
+    "3": {
+      "columns": 12,
+      "max_abs_probability_error": 2.220446049250313e-16,
+      "scores": {}
+    },
+    "4": {
+      "columns": 21,
+      "max_abs_probability_error": 2.220446049250313e-16,
+      "scores": {
+        "add_age_spline_C0.01": {
+          "matches": 2588,
+          "correct": 1696,
+          "accuracy": 0.6553323029366306,
+          "mean_log_loss": 0.6094069006143001
+        }
+      }
+    }
+  },
+  "cutoff": "2023-07-24",
+  "history": {
+    "surface_a": {
+      "wins": 22,
+      "matches": 26,
+      "latest": "2023-03-20"
+    },
+    "recent_a": {
+      "wins": 17,
+      "matches": 18,
+      "latest": "2023-07-03"
+    },
+    "surface_b": {
+      "wins": 27,
+      "matches": 29,
+      "latest": "2023-02-27"
+    },
+    "recent_b": {
+      "wins": 13,
+      "matches": 14,
+      "latest": "2023-07-03"
+    },
+    "h2h": {
+      "wins": 2,
+      "matches": 3,
+      "latest": "2023-07-03"
+    }
+  }
+}
