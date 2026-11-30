@@ -1,0 +1,151 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-29T10:02:36.977579+00:00",
+  "release_url": "https://github.com/Will7480/atp-match-prediction/releases/tag/experiments-r1-r15-2026-11-29",
+  "release_id": 462228604,
+  "tag": "experiments-r1-r15-2026-11-29",
+  "tag_commit": "8bfba11b8173a0f2ef8c5640125390e3123600e6",
+  "experiment_source_commit": "e376852cfad872c6ed6a907ba2d5e44f895ac4a0",
+  "published": true,
+  "assets_verified": 21,
+  "archive_parts_verified": 17,
+  "archive_members_locally_verified": 556,
+  "uncompressed_bytes": 5487054247,
+  "compressed_part_bytes": 3756501335,
+  "verification": "All remote asset sizes and GitHub-reported SHA-256 digests match local manifests; published manifest additionally downloaded without authentication; full Round 15 downloaded and restored independently.",
+  "assets": [
+    {
+      "name": "files.csv",
+      "bytes": 68948,
+      "digest": "sha256:b0b650e6c9b57f9f9cdf44e429b1d3fb4d1ba1a9d3c109a5dddb6e1a3218ab0e",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/files.csv"
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 6402,
+      "digest": "sha256:5d868a9bf3c842c78f588f16076d63f3a01b091130fc4265383115cfcf2361b4",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/manifest.json"
+    },
+    {
+      "name": "round01-results.tar.gz.part001",
+      "bytes": 20836761,
+      "digest": "sha256:d7046ae5ccd1cf8855e7da4fbba6a9860a19b5e34b6904bb7e255a29aab25c04",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round01-results.tar.gz.part001"
+    },
+    {
+      "name": "round02-results.tar.gz.part001",
+      "bytes": 29745791,
+      "digest": "sha256:5ce613e2c2e9dbad08130648a4b8666890789ea49bf71f41e8872688b2bf177f",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round02-results.tar.gz.part001"
+    },
+    {
+      "name": "round03-results.tar.gz.part001",
+      "bytes": 53564528,
+      "digest": "sha256:a25f898c998c86ea7eefc73bd4ea837fe0cad9ecf467226e6633c644a5119270",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round03-results.tar.gz.part001"
+    },
+    {
+      "name": "round04-results.tar.gz.part001",
+      "bytes": 69515261,
+      "digest": "sha256:1f205dfd991b0b22079b9e6d051bef9422c5c4d72ac0e8a076e29e2b18f62715",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round04-results.tar.gz.part001"
+    },
+    {
+      "name": "round05-results.tar.gz.part001",
+      "bytes": 92836910,
+      "digest": "sha256:0b1269b3c58256af44aec0344ec6a0935c8ee860ed978f6a90fc820839e05be8",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round05-results.tar.gz.part001"
+    },
+    {
+      "name": "round06-results.tar.gz.part001",
+      "bytes": 235091180,
+      "digest": "sha256:fcf292188070d25024054ba921731d335121987c85819170458d6e952fb7099f",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round06-results.tar.gz.part001"
+    },
+    {
+      "name": "round07-results.tar.gz.part001",
+      "bytes": 1073741824,
+      "digest": "sha256:6d1e175eef3788df62450c6315ff6bd96d5c88eeffda4c3aceda097d2d344b1e",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round07-results.tar.gz.part001"
+    },
+    {
+      "name": "round07-results.tar.gz.part002",
+      "bytes": 1073741824,
+      "digest": "sha256:6e9d6aea1f1f02676d03711a2401b3208585bacea4cc894453c7f05fc699e276",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round07-results.tar.gz.part002"
+    },
+    {
+      "name": "round07-results.tar.gz.part003",
+      "bytes": 530763728,
+      "digest": "sha256:2e833e3e61b04a5f6e949552256511047bcd4a3566eea0b5ccec18160c8d6209",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round07-results.tar.gz.part003"
+    },
+    {
+      "name": "round08-results.tar.gz.part001",
+      "bytes": 236700669,
+      "digest": "sha256:ec9692fa0d6536a09257dc626e2db001abcf1931a6c9b859db4a374aecc6c3c9",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round08-results.tar.gz.part001"
+    },
+    {
+      "name": "round09-results.tar.gz.part001",
+      "bytes": 161178237,
+      "digest": "sha256:ae3ecce3ff5c600e9cedc5190f82843f7323ed63c2933ef7e9f8dc1f294f2f6b",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round09-results.tar.gz.part001"
+    },
+    {
+      "name": "round10-results.tar.gz.part001",
+      "bytes": 88881908,
+      "digest": "sha256:cdc0f6872a93ecadaf7a4ced350a08da5bc2597e01979ac3a6d2dde071852fdc",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round10-results.tar.gz.part001"
+    },
+    {
+      "name": "round11-results.tar.gz.part001",
+      "bytes": 2413825,
+      "digest": "sha256:98cd5f031b79a23c55fe5a33d82debd80c4b723c3fd653382e99fb3ee30bc700",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round11-results.tar.gz.part001"
+    },
+    {
+      "name": "round12-results.tar.gz.part001",
+      "bytes": 51521600,
+      "digest": "sha256:97b59e3771f2d8e63e066096a7f9d2eaefe0fe6ae5ded7c4bb199ad51b2f2306",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round12-results.tar.gz.part001"
+    },
+    {
+      "name": "round13-results.tar.gz.part001",
+      "bytes": 7907628,
+      "digest": "sha256:a4264e1bc987426b0cfaee43bc57e8c0d6f9c084590ef5b42bf3fa39d5710d2e",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round13-results.tar.gz.part001"
+    },
+    {
+      "name": "round14-results.tar.gz.part001",
+      "bytes": 11806911,
+      "digest": "sha256:c84431ad7cb12564211d701daab95b803db9dfc0909cdfbaee25d193d5e1dd66",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round14-results.tar.gz.part001"
+    },
+    {
+      "name": "round15-results.tar.gz.part001",
+      "bytes": 16252750,
+      "digest": "sha256:14048690ddcd7c2818ad297c78b56cfb9cf68fe14945985bb3380509823e8589",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/round15-results.tar.gz.part001"
+    },
+    {
+      "name": "SHA256SUMS",
+      "bytes": 1805,
+      "digest": "sha256:5e6a2e4de7ce630c305b11b4c9f7d4a58cde8822c37becccf004ac839de01ae0",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/SHA256SUMS"
+    },
+    {
+      "name": "tabicl-LICENSE.txt",
+      "bytes": 12996,
+      "digest": "sha256:c959a1db8bc4b2f41c315a9b077c822372a4a84e1a83636bdb962715aaae6874",
+      "download_url": "https://github.com/Will7480/atp-match-prediction/releases/download/experiments-r1-r15-2026-11-29/tabicl-LICENSE.txt"
+    }
+  ],
+  "models_fitted": false,
+  "final_test_evaluated": false,
+  "limits": [
+    "Other large assets were checked against GitHub server digests, not downloaded again.",
+    "Archive byte integrity does not extend original modeling audit scope.",
+    "Missing original temporary files are documented separately."
+  ]
+}

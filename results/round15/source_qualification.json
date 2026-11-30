@@ -1,0 +1,259 @@
+{
+  "source_only": true,
+  "models_fitted": 0,
+  "predictions_scored": 0,
+  "final_2024_2025_raw_opened": false,
+  "maximum_history_cutoff": "2023-10-16",
+  "target_rows": 36421,
+  "eligible_history_matches": 43998,
+  "parsed_history_matches": 43996,
+  "unparsed_history_matches": 2,
+  "history_player_rows": 87996,
+  "format_length_counts": {
+    "BO3_3sets": 12614,
+    "BO3_2sets": 22749,
+    "BO5_3sets": 4317,
+    "BO5_4sets": 2677,
+    "BO5_5sets": 1639,
+    "unparsed": 2
+  },
+  "history_matches_by_season": {
+    "2006": 2588,
+    "2007": 2618,
+    "2008": 2537,
+    "2009": 2593,
+    "2010": 2549,
+    "2011": 2549,
+    "2012": 2480,
+    "2013": 2496,
+    "2014": 2473,
+    "2015": 2507,
+    "2016": 2506,
+    "2017": 2511,
+    "2018": 2537,
+    "2019": 2502,
+    "2020": 1214,
+    "2021": 2388,
+    "2022": 2528,
+    "2023": 2422
+  },
+  "variable_prefix_matches": 16930,
+  "pseudo_changed_matches": 9461,
+  "parse_failures": [
+    {
+      "source_id": "tour:2006-425:16",
+      "reason": "annotation_on_non_tiebreak_score"
+    },
+    {
+      "source_id": "tour:2006-425:37",
+      "reason": "annotation_on_non_tiebreak_score"
+    }
+  ],
+  "source_files": [
+    {
+      "season": 2006,
+      "url": "https://stats.tennismylife.org/data/2006.csv",
+      "sha256": "ba376218f92ff132822e991d90c7769325e9c3dc7ed23eaa9b0c9b7a615d196d"
+    },
+    {
+      "season": 2007,
+      "url": "https://stats.tennismylife.org/data/2007.csv",
+      "sha256": "f2b61a1186ad0b22b519855fcd85d3893627dc16cef7087e6e1476370013f43d"
+    },
+    {
+      "season": 2008,
+      "url": "https://stats.tennismylife.org/data/2008.csv",
+      "sha256": "3f989026653856a2184a9a3af6e34df77b67b9c9eefaef7033e50b47d330985d"
+    },
+    {
+      "season": 2009,
+      "url": "https://stats.tennismylife.org/data/2009.csv",
+      "sha256": "a0e89d7be77ab799786d7c62877b5302e0ce2932cb295ce5a6019e5acf5a34b9"
+    },
+    {
+      "season": 2010,
+      "url": "https://stats.tennismylife.org/data/2010.csv",
+      "sha256": "4e7194c8d152ffd1d05eed290b4f0b37afe649b58b20c786117eb5bfac1e5e97"
+    },
+    {
+      "season": 2011,
+      "url": "https://stats.tennismylife.org/data/2011.csv",
+      "sha256": "85da1df99ac8a192ccafd5a42514f10561d7afcd01f3260174e6722a9d8b90cf"
+    },
+    {
+      "season": 2012,
+      "url": "https://stats.tennismylife.org/data/2012.csv",
+      "sha256": "c3f7711c0a9607774a6f11c35d2137aaba2e5f547d495810d0ba4031259359da"
+    },
+    {
+      "season": 2013,
+      "url": "https://stats.tennismylife.org/data/2013.csv",
+      "sha256": "e57b7e0febec6506d91972bfe1bf48d974785bc77d60a01a5c25deca3fee9249"
+    },
+    {
+      "season": 2014,
+      "url": "https://stats.tennismylife.org/data/2014.csv",
+      "sha256": "9375237531f4a42bce6969ea141daa941d5672db796c84d0055e971042bd7b02"
+    },
+    {
+      "season": 2015,
+      "url": "https://stats.tennismylife.org/data/2015.csv",
+      "sha256": "fb6329e3cb04cfc51f5666608f45b0d48f6b262cc417e8279db303f82af39ebf"
+    },
+    {
+      "season": 2016,
+      "url": "https://stats.tennismylife.org/data/2016.csv",
+      "sha256": "ae88fa5107343c1b66c0bc73002c3b7ba91fa4ef4957b863a58fff0043532e88"
+    },
+    {
+      "season": 2017,
+      "url": "https://stats.tennismylife.org/data/2017.csv",
+      "sha256": "8401b7175bf116d2dc7ba15db834fa58e2a390d2a64dbbf17d3649e174877546"
+    },
+    {
+      "season": 2018,
+      "url": "https://stats.tennismylife.org/data/2018.csv",
+      "sha256": "28de0e46489a8b85d252dce8fbeefbf8b503de69023d732e7f6c0c0058a30ae6"
+    },
+    {
+      "season": 2019,
+      "url": "https://stats.tennismylife.org/data/2019.csv",
+      "sha256": "e582e8ab570a8e6d16ddb9e2892d94d05d360af8bcb9bacfc05856b25359f3e2"
+    },
+    {
+      "season": 2020,
+      "url": "https://stats.tennismylife.org/data/2020.csv",
+      "sha256": "357fdba3f6c75d09f5b9d223fdb4c5eaa508e6cc4362830d5ab16cc40e392325"
+    },
+    {
+      "season": 2021,
+      "url": "https://stats.tennismylife.org/data/2021.csv",
+      "sha256": "74a0ed7fb4b22a17d1a666d4a5de010dd4766e8ce9862690df8d8aca182e604e"
+    },
+    {
+      "season": 2022,
+      "url": "https://stats.tennismylife.org/data/2022.csv",
+      "sha256": "927a86c0a058861df9a9959c2bb9582a4189f4d26be9b5f9db5f31f739c2d70d"
+    },
+    {
+      "season": 2023,
+      "url": "https://stats.tennismylife.org/data/2023.csv",
+      "sha256": "fb4ad5ed014945bb7270dd073fc3319dde6e1ca18cd5cbc80f2823f0abc344c5"
+    }
+  ],
+  "pseudo_policy": "SHA256(set-order-v1|158|source_id|prefix_position), sort hashes; keep terminal; same positions for both sides",
+  "source_code_sha256": "73a4fe5822e3fb11c4b7c52cbeba4fcbd38c9ab908e7547e9bec7f2760d09f5a",
+  "injected_raw_rows": false,
+  "coverage_by_year": {
+    "2009": {
+      "targets": 2593,
+      "both_parsed_history": 2542,
+      "either_parsed_history": 2593,
+      "both_variable_prefix_history": 2475,
+      "both_five_set_history": 1987
+    },
+    "2010": {
+      "targets": 2549,
+      "both_parsed_history": 2472,
+      "either_parsed_history": 2547,
+      "both_variable_prefix_history": 2397,
+      "both_five_set_history": 1959
+    },
+    "2011": {
+      "targets": 2549,
+      "both_parsed_history": 2483,
+      "either_parsed_history": 2549,
+      "both_variable_prefix_history": 2410,
+      "both_five_set_history": 1948
+    },
+    "2012": {
+      "targets": 2480,
+      "both_parsed_history": 2414,
+      "either_parsed_history": 2478,
+      "both_variable_prefix_history": 2369,
+      "both_five_set_history": 1928
+    },
+    "2013": {
+      "targets": 2496,
+      "both_parsed_history": 2418,
+      "either_parsed_history": 2495,
+      "both_variable_prefix_history": 2371,
+      "both_five_set_history": 2049
+    },
+    "2014": {
+      "targets": 2473,
+      "both_parsed_history": 2402,
+      "either_parsed_history": 2473,
+      "both_variable_prefix_history": 2333,
+      "both_five_set_history": 1863
+    },
+    "2015": {
+      "targets": 2507,
+      "both_parsed_history": 2449,
+      "either_parsed_history": 2506,
+      "both_variable_prefix_history": 2393,
+      "both_five_set_history": 1939
+    },
+    "2016": {
+      "targets": 2506,
+      "both_parsed_history": 2439,
+      "either_parsed_history": 2504,
+      "both_variable_prefix_history": 2373,
+      "both_five_set_history": 1962
+    },
+    "2017": {
+      "targets": 2511,
+      "both_parsed_history": 2437,
+      "either_parsed_history": 2510,
+      "both_variable_prefix_history": 2361,
+      "both_five_set_history": 1885
+    },
+    "2018": {
+      "targets": 2537,
+      "both_parsed_history": 2472,
+      "either_parsed_history": 2536,
+      "both_variable_prefix_history": 2415,
+      "both_five_set_history": 1827
+    },
+    "2019": {
+      "targets": 2502,
+      "both_parsed_history": 2465,
+      "either_parsed_history": 2499,
+      "both_variable_prefix_history": 2411,
+      "both_five_set_history": 1801
+    },
+    "2020": {
+      "targets": 1214,
+      "both_parsed_history": 1165,
+      "either_parsed_history": 1214,
+      "both_variable_prefix_history": 1143,
+      "both_five_set_history": 841
+    },
+    "2021": {
+      "targets": 2388,
+      "both_parsed_history": 2312,
+      "either_parsed_history": 2382,
+      "both_variable_prefix_history": 2248,
+      "both_five_set_history": 1694
+    },
+    "2022": {
+      "targets": 2528,
+      "both_parsed_history": 2443,
+      "either_parsed_history": 2526,
+      "both_variable_prefix_history": 2388,
+      "both_five_set_history": 1934
+    },
+    "2023": {
+      "targets": 2588,
+      "both_parsed_history": 2492,
+      "either_parsed_history": 2586,
+      "both_variable_prefix_history": 2423,
+      "both_five_set_history": 1909
+    }
+  },
+  "artifact_sha256": {
+    "results/round15/source_records.csv.gz": "bd6acdf7abcf459cab8aed1e9c7d5a2726ff92a01f8fefb0e60597e3e0c85d1b",
+    "results/round15/target_coverage.csv": "e3d2872e2c0bdd4bf51661f80fe8f511bb59e0b6e270d448c05329340fad4eb8",
+    "results/round15/source_manifest.json": "9b8e068e477d52ac83aee2118b0162be360783554ea7216ecf801be2c7c2e779"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "recorded_at_utc": "2026-11-29T02:18:13.535876+00:00",
+  "empirical_fit_started": false,
+  "conditional_source_admission": true,
+  "admission_limits": [
+    "Assumed timely public Git release; not independently archived.",
+    "Original provider Total counters retained with documented point-reconstruction discrepancies.",
+    "No later mismatch-list exclusions, no repaired counts, no charted-subset evaluation denominator."
+  ],
+  "source_sha256": {
+    "data/manual/mcp_event_aliases_round14.json": "cffdbb5f84331b4ede3ee3abfb0d9a10d7fceae5a25910bd86f66b4f11830c51",
+    "docs/research/round14_decisions.md": "d13aeae4622d97ee5be6e541b04aca91e40298137492c927406fb314597db71b",
+    "docs/research/round14_mcp_evidence.md": "b1fc6b39a461da12fdc5149dc1273625e222b0e105ab2a849d4d24f9a2c2b278",
+    "docs/research/round14_mcp_protocol.md": "d97abdcaba0b32f6eecd7863a09733b322db1f0711f6839d3254ab34bd7ec320",
+    "docs/research/round14_mcp_review.md": "e310fbe158aec86753d0cd492872d602eaab85d5292cb018a213d8cae452bd6b",
+    "requirements-modeling.txt": "02609b115d3155d50b19d486bcd0e6d0853e958f29f6b7f3e1f292fa973ff4e5",
+    "results/round14/feature_artifact_audit.json": "8f487037374dc52c307f246529fee91e9a372dd7530e7e80e41e12d981818216",
+    "results/round14/feature_smoke.json": "713c995a850d91f41ac8cbaf430fb66532c14239f39631a072afb2d5c8e57661",
+    "results/round14/semantic_audit.json": "5f42afbd62f92f5c5a5faffb20c0481110e67dbbcb43dbb673cc737b00fdf061",
+    "results/round14/source_artifact_audit.json": "4e72f8bdfcc203959a9430798042c2d7103c868192599fd8b9210340df4d4b9c",
+    "results/round14/source_manifest.json": "8cdfa06a68d5cee5b7fe248c834f347ab7bc9ed546c4d62b5f4a349c4f807ec8",
+    "results/round14/source_qualification.json": "4032e181dda47ecd89ebd43e1ba50bd19d9969046f62b65538add4cfe6ef4b6b",
+    "scripts/audit_mcp_features_round14.py": "ce4ddf3a69f88aecb0bf79fcf1d8718ea3b77045ab5cb01161a133db0fe0d494",
+    "scripts/audit_mcp_round14.py": "c1c03d38838b8c01556204ecc0911b02324e91db2289aff55848cf4fdac8c044",
+    "scripts/audit_mcp_semantics_round14.py": "e04e4575818efc393036699677351ba5695a68b1e4758785c576d94eb89956b0",
+    "scripts/audit_mcp_source_round14.py": "9e4a247146c560df7c0946e8c222bf51a723b8d4f86fd0415acfb31911c267f0",
+    "scripts/audit_residual_state_round12.py": "75faccc56d77a3f34e2dbb79c361c03d9dbf4c60716c8e3f62e811a70cf8a87b",
+    "scripts/mcp_features_round14.py": "39321bffaf4797f02ab09568121b56dc7812111916135dc415ecd692db09c55e",
+    "scripts/mcp_source_round14.py": "778c979bff092f61b8b8b8b5a47aabd880d75e33df7b2c3aa3fd0e6b1a759e1b",
+    "scripts/metrics.py": "6744b3e5d7af2118273e792fb3c1602cd0383363db9e112089532f295d5030a0",
+    "scripts/residual_state_round12.py": "f505fa892ba075cb174c63a87fce42f5164467a1798e4ba87c61985147f45522",
+    "scripts/round2_learning.py": "1cb73e8a9247b3132d8d9c5656ccc138580ee8414afcf13405458e432b0e93c4",
+    "scripts/train_distillation_round7.py": "e5c239e62242cff2e1b2a92b6fa4893078e6ad84f89f26b874fd60d5bcee2fac",
+    "scripts/train_mcp_round14.py": "ce92f71114e9f17314e92b924273679ee0b72bfb3f43adbeb25a12f73ea30fed",
+    "scripts/train_models.py": "f472f7dc94a440c8e542dca3802cee86d9ee9dc3a066745f907a0318d2f754c2",
+    "scripts/train_residual_state_round12.py": "cbd545bd9330943b08568262d558afd5916e43ff9fbe4f286da7de51c53e33ab",
+    "scripts/train_round5.py": "2328a9369b530ff533baa76378e81a3a00c0af4b69200ddb865d6c82ec4dceb6",
+    "tests/test_audit_mcp_features_round14.py": "0aef7ce96b25d073fb2e7ca477df2b905fa13e59404fb79fad04bee9d6a615b7",
+    "tests/test_mcp_features_round14.py": "a0d47dbdbcf3243575e00c828d67666bafdce8f5f74bf58fd645416a1c463e01",
+    "tests/test_mcp_model_audit_round14.py": "065d8707e7e82ad5999bdb7b564b0893019645115c6ad78e9ce69f4865434aa3",
+    "tests/test_mcp_semantics_round14.py": "88885792eb2eb34c6f40886cad7b9bcfb599a5aac1455d8b8f43f165acfb2b93",
+    "tests/test_mcp_source_audit_round14.py": "643a96bd6f2bbe2a0cee35c097975455639069962ea4a9d1c8c5d2299bbdc456",
+    "tests/test_mcp_source_round14.py": "1a59f0a46e8141ba5d09ba49e2a51d87f5969a6ca70eb7e315ef42522715b633",
+    "tests/test_train_mcp_round14.py": "8bffb41bbbad96addaccf7cc20744c42d697993a0991fbdbcfcf789636b1ab70"
+  },
+  "readiness": {
+    "features": {
+      "ready": true,
+      "acknowledgement": "SOURCE and FEATURE AUDIT CODE READY; independent full 36421x14 arithmetic and temporal/exchange checks; source/oracle edits stopped."
+    },
+    "research": {
+      "ready": true,
+      "acknowledgement": "SEMANTIC conditional READY and CODE READY; primary literature, 15 runner tests/36 subtests plus 16 feature tests; edits stopped."
+    },
+    "audit": {
+      "ready": true,
+      "acknowledgement": "SOURCE MECHANICS and final MODEL AUDIT CODE READY after exact loss-guard expression regression; 14 audit tests; edits stopped."
+    }
+  },
+  "tests": {
+    "base_passed": 421,
+    "base_skipped": 8,
+    "base_subtests": 146,
+    "focused_passed": 91,
+    "focused_subtests": 63,
+    "log_sha256": {
+      "/tmp/atp-round14-base-tests.log": "088cf062f231222c714c72f4222986f475cba8c9811639cca827146852b0ccda",
+      "/tmp/atp-round14-focused-tests.log": "7d6af88d7b8e7d58fe7cfec5d34d1f5f6aff183aad34ae597e60960a5139acd2"
+    }
+  },
+  "authorization": "Explicit user manual continuation toward 70%; automatic goal service last reported usageLimited.",
+  "final_test_evaluated": false
+}

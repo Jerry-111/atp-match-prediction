@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-29T03:10:58.190237+00:00",
+  "tests": {
+    "passed": 592,
+    "skipped": 8,
+    "subtests_passed": 305,
+    "components": {
+      "existing_base": {
+        "passed": 512,
+        "skipped": 8,
+        "subtests": 209
+      },
+      "round15_focused": {
+        "passed": 80,
+        "skipped": 0,
+        "subtests": 96
+      }
+    },
+    "log_sha256": {
+      "/tmp/atp-round15-base-tests.log": "69cad81314b0ce21b8de3eafb62800c11b1b7dd80c0c32cf263ed91a10ed6179",
+      "/tmp/atp-round15-focused-tests.log": "3e72c7d3b9502055b6c768019380b8bc902ae6dc8b7fb097409b45febd6aa4ed"
+    }
+  },
+  "independent_model_audit_sha256": "b4cdbefb915e0ec0c726e88c4a6078d0ad64dc379b17671a7bea139071d39a3b",
+  "independent_source_and_feature_audit_sha256": "e26b33f70e2f2a8fd4663ec69cd60c8840acae462aceaec1d6136979b60b1224",
+  "pre_fit_readiness_sources_and_inputs_unchanged": true,
+  "frozen_sources_checked": 35,
+  "frozen_inputs_checked": 3,
+  "saved_models_checked": 16,
+  "maximum_errors": {
+    "probability": 0.0,
+    "reload": 0.0,
+    "old_control": 0.0,
+    "transform": 0.0,
+    "symmetry": 2.220446049250313e-16,
+    "batching": 0.0,
+    "permutation": 0.0,
+    "interval": 4.336808689942018e-19
+  },
+  "new_feature_rebuild_max_error": 1.7763568394002505e-15,
+  "source_matches_independently_rebuilt": 43998,
+  "source_player_rows_independently_rebuilt": 87996,
+  "new_feature_scalar_values_independently_rebuilt": 801262,
+  "final_test_evaluated": false,
+  "goal_reached": false,
+  "limits": [
+    "All 22 new fields rebuilt independently; the original 326 fields were hash-bound, not rebuilt from raw history.",
+    "Saved estimators, transforms and gradients checked without optimization replay.",
+    "R4 reference probabilities checked against bound artifacts; the four-model inference bundle does not contain a new R4 estimator.",
+    "Source identity, complete-score parsing and date cutoffs checked; not external re-adjudication of every score or publication date.",
+    "Historical set-result paths are not a causal or psychological trait measure and do not fully adjust game or point margins.",
+    "Repeated development gate and 2023 comparisons remain exploratory."
+  ]
+}

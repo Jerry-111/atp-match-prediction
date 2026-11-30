@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "development_rows": 36421,
+  "oof_rows": 6130,
+  "validation_rows": 2588,
+  "historical_rows": 44164,
+  "independent_editions": 1117,
+  "safe_round_editions": 1112,
+  "fallback_editions": 5,
+  "replaced_columns": 21,
+  "bitwise_unchanged_columns": 305,
+  "feature_reconstruction_errors": {
+    "old": 0.0,
+    "new": 4.926614671774132e-16
+  },
+  "maximum_errors": {
+    "probability": 0.0,
+    "old_control": 0.0,
+    "transform": 0.0,
+    "symmetry": 2.220446049250313e-16,
+    "batching": 0.0,
+    "interval": 4.336808689942018e-19
+  },
+  "saved_models_checked": 8,
+  "saved_model_fits_replayed": 0,
+  "independent_selection": {
+    "early_selected": "safe_event_round_batch",
+    "pooled_selected": "old_date_batch",
+    "net_correct": 9,
+    "gate_passed": false,
+    "recommended": "previous_probability_recommendation"
+  },
+  "fit_checks": [
+    {
+      "year": 2020,
+      "mode": "old_date_batch",
+      "rows": 27703,
+      "cutoff": "2019-12-16",
+      "max_weight_scaled_gradient": 9.236893375644756e-05
+    },
+    {
+      "year": 2020,
+      "mode": "safe_event_round_batch",
+      "rows": 27703,
+      "cutoff": "2019-12-16",
+      "max_weight_scaled_gradient": 8.667629798251264e-05
+    },
+    {
+      "year": 2021,
+      "mode": "old_date_batch",
+      "rows": 28917,
+      "cutoff": "2020-12-14",
+      "max_weight_scaled_gradient": 8.074995132727737e-05
+    },
+    {
+      "year": 2021,
+      "mode": "safe_event_round_batch",
+      "rows": 28917,
+      "cutoff": "2020-12-14",
+      "max_weight_scaled_gradient": 7.594490529020306e-05
+    },
+    {
+      "year": 2022,
+      "mode": "old_date_batch",
+      "rows": 31305,
+      "cutoff": "2021-12-13",
+      "max_weight_scaled_gradient": 8.25705561115577e-05
+    },
+    {
+      "year": 2022,
+      "mode": "safe_event_round_batch",
+      "rows": 31305,
+      "cutoff": "2021-12-13",
+      "max_weight_scaled_gradient": 7.726700351104095e-05
+    },
+    {
+      "year": 2023,
+      "mode": "old_date_batch",
+      "rows": 33833,
+      "cutoff": "2022-12-12",
+      "max_weight_scaled_gradient": 7.781624810670207e-05
+    },
+    {
+      "year": 2023,
+      "mode": "safe_event_round_batch",
+      "rows": 33833,
+      "cutoff": "2022-12-12",
+      "max_weight_scaled_gradient": 7.274887792765737e-05
+    }
+  ],
+  "pre_fit_source_hashes_unchanged": {
+    "docs/research/round13_ordering_protocol.md": true,
+    "scripts/train_round_order_round13.py": true,
+    "scripts/round_order_features_round13.py": true,
+    "scripts/audit_round_order_round13.py": true,
+    "tests/test_round_order_features_round13.py": true,
+    "tests/test_round_order_audit_round13.py": true,
+    "tests/test_train_round_order_round13.py": true,
+    "results/round13/feature_build_smoke.json": true,
+    "docs/research/round13_ordering_evidence.md": true
+  },
+  "source_sha256": {
+    "docs/research/round13_ordering_protocol.md": "9e107c27c1859437ecce17595b11bcf40644f2e26d86ec5d4f674f9dc5b6b873",
+    "scripts/train_round_order_round13.py": "c3138a473b1df4b8e809b42eaa7626c3a6cd006378f300318412beea3d59dc1b",
+    "scripts/round_order_features_round13.py": "c62e1d9517c92d00813f91a89491176e479b05c6089f4e7f0ce7c88ae95450e2",
+    "scripts/advanced_features.py": "3bdf46acfb574b8bfa63b9b273e7d3c45fdfdea862539ba0ba5f6b92c1803e06",
+    "scripts/round2_learning.py": "1cb73e8a9247b3132d8d9c5656ccc138580ee8414afcf13405458e432b0e93c4",
+    "scripts/residual_state_round12.py": "f505fa892ba075cb174c63a87fce42f5164467a1798e4ba87c61985147f45522",
+    "scripts/train_residual_state_round12.py": "cbd545bd9330943b08568262d558afd5916e43ff9fbe4f286da7de51c53e33ab",
+    "scripts/train_models.py": "f472f7dc94a440c8e542dca3802cee86d9ee9dc3a066745f907a0318d2f754c2",
+    "scripts/train_round5.py": "2328a9369b530ff533baa76378e81a3a00c0af4b69200ddb865d6c82ec4dceb6",
+    "scripts/metrics.py": "6744b3e5d7af2118273e792fb3c1602cd0383363db9e112089532f295d5030a0",
+    "scripts/multilevel_features.py": "554ebdd674dc306fc33872bdd4c628f241739f9d8c17dbd742c26a9646d78bb0",
+    "scripts/train_distillation_round7.py": "e5c239e62242cff2e1b2a92b6fa4893078e6ad84f89f26b874fd60d5bcee2fac"
+  },
+  "artifact_sha256": {
+    "control_reproduction.json": "c4879947016a6735ea32e0e6904aa2b19f72948f27f3f98bd7218b50f6678237",
+    "feature_metadata.json": "4e5ec475a71e1ab0232e6a0436d924f7ea66331792aee527c98a4a1d76873886",
+    "feature_replacements.npz": "b8a44bd3b2e6c839fd2dac601bf1effdf806f34f0ef7e8a17f02795cff766ce3",
+    "fit_populations.csv": "39d5c7073a38e5c7eb3379b5843ebbc79b9153ea54a83ca91303bf3d43011a72",
+    "frozen_models.joblib": "18732f36bb45bf855533e2a16ace73481f41ca26287e360c494d0e27acd78502",
+    "frozen_selection.json": "08d767943ffe43d9e4c0606290fc79bf9886ad09c431a6015c4ce1082f6ed35c",
+    "matched_controls.csv": "83f07bc7ebabdf700d4179e39b8159bb18c1aa08fde9d54afcdfae79270be42e",
+    "model_2020.joblib": "d4072f0a2cbeb3e2c4f009b2e3e529f0dcd2b6a896101263dbc75746f72bcaa6",
+    "model_2021.joblib": "b12122d128e4b0860a5b0fe58d98ec78644ea900bceeac70a3f17ffe96361701",
+    "model_2022.joblib": "bd0931d6f3517fc1ec944439e5ae16e24c9fa9c3320b2c27102b04cb7564be20",
+    "model_2023.joblib": "18732f36bb45bf855533e2a16ace73481f41ca26287e360c494d0e27acd78502",
+    "oof_predictions.csv": "53a6072c42998453ba449c40c74710037c01dfb3f99f59265a5ca1437a729f7f",
+    "pre2023_freeze.json": "e6fabc5be926084233d4a0d3e699dd1e7b93aa09163505e4d778b495f2bf981d",
+    "search_registry.json": "14adb11653c403405a8b1de44cc20fb8827de02271b45d518ded574b480dcdf9",
+    "summary.json": "b20a149a44cd080ce63ad108471e27b75bc58594b3b958ea3f01588a4b78ee82",
+    "temporal_cv.csv": "6d3ed2cdf72431cd687965e54b3a9f1735e1a58032f779fedc2784d934faabc5",
+    "validation_comparison.csv": "9d0a7723bfb1970b44fbaed6e04f4fd86c69c36b821173d87989459044e3aa34",
+    "validation_predictions.csv": "6853635251839b1ab7e52c9ea79f680d8f7bd372d3ab335d5c87c309bab2967c"
+  },
+  "audit_code_sha256": "c20fe33012825c7105f0c73578e0e414e0dea80f5c32f9dd2b3acea088c7ca3e",
+  "final_test_evaluated": false,
+  "limits": [
+    "Rebuilt both 75-column rating blocks and audited 21-field lineage; the other old inputs were hash-bound, not rebuilt.",
+    "Recomputed predictions and training gradients from saved estimators without replaying optimization.",
+    "Partial round order is not an actual match-time source; all results retain the existing T-minus-21 convention.",
+    "Repeated development gate and 2023 comparisons remain exploratory."
+  ]
+}

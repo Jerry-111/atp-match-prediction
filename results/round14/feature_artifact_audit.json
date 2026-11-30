@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "status": "passed_independent_feature_arithmetic",
+  "models_fitted": 0,
+  "new_predictions_scored": 0,
+  "final_2024_2025_raw_opened": false,
+  "production_feature_helpers_imported": false,
+  "target_rows": 36421,
+  "feature_columns": 14,
+  "scalar_values_checked": 509894,
+  "qualified_long_rows": 99524,
+  "source_snapshots": 51,
+  "selected_snapshots": 49,
+  "targets_without_snapshot": 15908,
+  "max_feature_abs_error": 1.7763568394002505e-15,
+  "max_exchange_abs_error": 0.0,
+  "max_permutation_abs_error": 0.0,
+  "max_future_poison_abs_error": 0.0,
+  "max_single_query_batch_abs_error": 0.0,
+  "single_query_batches_checked": 50,
+  "tolerance": 1e-10,
+  "source_audit_status": "passed_source_mechanics_only",
+  "input_sha256": {
+    "results/round3/development_targets.csv": "9bcb3ad4b0fbe745b23b776a750256f92ab9acc9fd1cb57aed0a16cef86435d2",
+    "results/round14/qualified_charts.csv.gz": "158adaf2eaa8d82abe2aa66e70fe6e8465e6a29a4c24b63328108931bc9c4d32",
+    "results/round14/source_manifest.json": "8cdfa06a68d5cee5b7fe248c834f347ab7bc9ed546c4d62b5f4a349c4f807ec8",
+    "results/round14/source_artifact_audit.json": "4e72f8bdfcc203959a9430798042c2d7103c868192599fd8b9210340df4d4b9c",
+    "results/round14/source_qualification.json": "4032e181dda47ecd89ebd43e1ba50bd19d9969046f62b65538add4cfe6ef4b6b",
+    "results/round14/feature_smoke.npz": "5aa6bedd7ded2c0a223563d194da4a38c9c118ab355711ef89f50c5fb12fda08",
+    "results/round14/feature_smoke.json": "713c995a850d91f41ac8cbaf430fb66532c14239f39631a072afb2d5c8e57661",
+    "scripts/mcp_features_round14.py": "39321bffaf4797f02ab09568121b56dc7812111916135dc415ecd692db09c55e",
+    "scripts/audit_mcp_features_round14.py": "ce4ddf3a69f88aecb0bf79fcf1d8718ea3b77045ab5cb01161a133db0fe0d494"
+  },
+  "limits": [
+    "Independent arithmetic uses already independently qualified provider counters; it does not re-certify raw points.",
+    "Git availability remains the approved source-publication assumption, not an independent archive.",
+    "No fitting, prediction accuracy, old 326-field design rebuild, or optimizer replay in this feature-only audit."
+  ]
+}

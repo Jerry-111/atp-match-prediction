@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-29T02:21:05.354802+00:00",
+  "tests": {
+    "passed": 512,
+    "skipped": 8,
+    "subtests_passed": 209,
+    "components": {
+      "existing_base": {
+        "passed": 421,
+        "skipped": 8,
+        "subtests": 146
+      },
+      "round14_focused": {
+        "passed": 91,
+        "skipped": 0,
+        "subtests": 63
+      }
+    },
+    "log_sha256": {
+      "/tmp/atp-round14-base-tests.log": "088cf062f231222c714c72f4222986f475cba8c9811639cca827146852b0ccda",
+      "/tmp/atp-round14-focused-tests.log": "7d6af88d7b8e7d58fe7cfec5d34d1f5f6aff183aad34ae597e60960a5139acd2"
+    }
+  },
+  "independent_model_audit_sha256": "572d68827e32975a5b5b5078085ef9c58a29ff3a97cc5f38f7b271686e1072c4",
+  "independent_source_audit_sha256": "4e72f8bdfcc203959a9430798042c2d7103c868192599fd8b9210340df4d4b9c",
+  "independent_feature_audit_sha256": "8f487037374dc52c307f246529fee91e9a372dd7530e7e80e41e12d981818216",
+  "pre_fit_readiness_sources_unchanged": true,
+  "frozen_sources_checked": 34,
+  "saved_models_checked": 12,
+  "maximum_errors": {
+    "probability": 0.0,
+    "reload": 0.0,
+    "old_control": 0.0,
+    "transform": 0.0,
+    "symmetry": 2.220446049250313e-16,
+    "batching": 0.0,
+    "permutation": 0.0,
+    "interval": 6.776263578034403e-20
+  },
+  "new_feature_rebuild_max_error": 1.7763568394002505e-15,
+  "source_player_rows_independently_rebuilt": 99524,
+  "new_feature_scalar_values_independently_rebuilt": 509894,
+  "final_test_evaluated": false,
+  "goal_reached": false,
+  "limits": [
+    "All new fields rebuilt independently; the original 326 fields were hash-bound, not rebuilt from raw history.",
+    "Saved estimators, transforms and gradients checked without optimization replay.",
+    "R4 reference probabilities checked against audited bound artifacts; the three-model inference bundle does not contain a new R4 estimator.",
+    "Source publication timing is conditional and provider counters retain documented point-reconstruction discrepancies.",
+    "Repeated development gate and 2023 comparisons remain exploratory."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "stage": "pre_fit_independent_source_feature_audit",
+  "empirical_models_fitted": 0,
+  "attempts": [
+    {
+      "status": "audit_harness_failed",
+      "log": "/tmp/atp-round15-independent-feature-audit-attempt1.log",
+      "log_sha256": "cb903fde5737abc67a91fdabd8a0738941ca0460b89ccc354774b75b2c218474",
+      "reason": "np.array_split(DataFrame) yielded ndarray; production correctly rejected query schema. Raw source, full coverage and feature comparison had already passed."
+    },
+    {
+      "status": "passed",
+      "log": "/tmp/atp-round15-independent-feature-audit.log",
+      "log_sha256": "79245ee6281d82d50b09cb11cdb4c6e4b6f5d8c643c17c7f2bc72720b64e309f"
+    }
+  ],
+  "correction": "Audit harness batches now use DataFrame.iloc on integer index chunks; no production source, features, model or data change. Corrected before any empirical fit or readiness freeze.",
+  "source_sha256": {
+    "scripts/audit_set_order_features_round15.py": "744b28430d55fc7292e66962cffc1f7c5e0a702aa0c57ba94886b7f0b8fe39f9",
+    "tests/test_set_order_feature_audit_round15.py": "4f0b83ce766d19d77e63c8b4579e340daafd6a82fed431facc98358bf4ab797a",
+    "results/round15/feature_artifact_audit.json": "e26b33f70e2f2a8fd4663ec69cd60c8840acae462aceaec1d6136979b60b1224"
+  },
+  "tests": {
+    "passed": 11,
+    "subtests_passed": 44
+  },
+  "final_test_evaluated": false
+}

@@ -1,0 +1,22 @@
+{
+  "completed_at_utc": "2026-11-29T02:18:33.815242+00:00",
+  "artifact_sha256": {
+    "control_reproduction.json": "c4879947016a6735ea32e0e6904aa2b19f72948f27f3f98bd7218b50f6678237",
+    "fit_populations.csv": "476b0222cc929316e3db23734bd18fc2ea416a623b1e9b782556ddec8ad954e1",
+    "frozen_models.joblib": "d6a5ad98527198172c96e45924f9403416d30fcb6d0cd8e25df05e8fb2d778ed",
+    "frozen_selection.json": "d3ec2d99458864a2f26fd41e2e2a8dfd357dc7e4cc91f2826c4d6f20693f1e39",
+    "matched_controls.csv": "db4963e610442738da8453885e20d5c074137b37e403a8afffe964fb23816c25",
+    "mcp_features.npz": "5aa6bedd7ded2c0a223563d194da4a38c9c118ab355711ef89f50c5fb12fda08",
+    "model_2020.joblib": "520fed80ccc9699ea23904e93fca297f2df7138b99f016f38f990f9520dbb57f",
+    "model_2021.joblib": "a70e9b8852f942d4b7237e368ab389d9d31b3c8a5a6e2725d3ac06b610e58f99",
+    "model_2022.joblib": "ae13aa88d6824515078cff65e3542335feefb785283153ae441c55f38a49d15f",
+    "model_2023.joblib": "d6a5ad98527198172c96e45924f9403416d30fcb6d0cd8e25df05e8fb2d778ed",
+    "oof_predictions.csv": "5eddd1255410c58c4c55c1b1f402e62cb2defb0a22f803140a1c14c1bd764747",
+    "pre2023_freeze.json": "31da7c58ee51c5ba402429bda3487ffdcb2bed12f80c8093298c2b0b0ae5e21b",
+    "search_registry.json": "be9301f790f297f95566909ffa6ffd501f114a410e52a0b4558aa7902ebe09cb",
+    "summary.json": "3ab360250842fb7be66808d1d3896bd0df02ede6e74d2e355e7515f328bd4829",
+    "temporal_cv.csv": "7a2b4db43539a36ffca6c428f58e451fe2c97f789d421745a42cb223a48bb221",
+    "validation_comparison.csv": "7eefb96c23846b49d00c0405a1cf596a2fdf83c8e05a7c270941e655792a6919",
+    "validation_predictions.csv": "9991410080add96be47ebc9732799a9f66a82a55a925de60c10552f1d1766b53"
+  }
+}

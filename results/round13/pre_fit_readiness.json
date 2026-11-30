@@ -1,0 +1,28 @@
+{
+  "recorded_at_utc": "2026-11-28T16:43:29.898787+00:00",
+  "empirical_fit_started": false,
+  "source_sha256": {
+    "docs/research/round13_ordering_protocol.md": "9e107c27c1859437ecce17595b11bcf40644f2e26d86ec5d4f674f9dc5b6b873",
+    "scripts/train_round_order_round13.py": "c3138a473b1df4b8e809b42eaa7626c3a6cd006378f300318412beea3d59dc1b",
+    "scripts/round_order_features_round13.py": "c62e1d9517c92d00813f91a89491176e479b05c6089f4e7f0ce7c88ae95450e2",
+    "scripts/audit_round_order_round13.py": "c20fe33012825c7105f0c73578e0e414e0dea80f5c32f9dd2b3acea088c7ca3e",
+    "tests/test_round_order_features_round13.py": "df096821b193afb5ac093fea6ba73a5193bef5360516ccf5773f52b15e827665",
+    "tests/test_round_order_audit_round13.py": "791b42b6369e1d3971de0ce2a5e7c903c7313f7c67bdf282783e37b6dc92e854",
+    "tests/test_train_round_order_round13.py": "e7e7f8d6a0f63c743da1c7076aa8825b7bf96f2e8785dae75b13d52e5f80cf68",
+    "results/round13/feature_build_smoke.json": "2bd8b6f16bd24ef23fbc3d5d6f5bf0483cd5f5feebd6edbe11aa64fe9ffc1a0e",
+    "docs/research/round13_ordering_evidence.md": "09c422b734480c58be668222ed8539f62fb8e628bfefc10d5862f01578854b02"
+  },
+  "readiness": {
+    "features": "CODE READY;11 synthetic tests plus full feature-only smoke, no fitting",
+    "research": "CODE READY;16 runner synthetic/mock tests, primary evidence review",
+    "audit": "CODE READY;12 audit tests and independent full75-field rebuild; latest39 focused tests passed"
+  },
+  "tests": {
+    "base_passed": 382,
+    "base_skipped": 8,
+    "base_subtests": 121,
+    "focused_output": ".......................................         [100%]\n39 passed, 25 subtests passed in 1.30s"
+  },
+  "final_test_evaluated": false,
+  "authorization": "Explicit user request to implement and run Round13; automatic goal service remains usageLimited at latest check"
+}

@@ -1,0 +1,166 @@
+{
+  "round": 15,
+  "rows": 2588,
+  "oof_rows": 6130,
+  "target_correct": 1812,
+  "recommendation": "previous_probability_recommendation",
+  "frozen_selection_sha256": "c296fa2bb4e713eee19852522ee69244542d70a1b73720069c5486b2ac56d07f",
+  "matched_intervals": {
+    "unordered_vs_original": {
+      "accuracy": {
+        "accuracy_improvement": -0.0015455950540958269,
+        "net_correct": -4,
+        "corrected": 19,
+        "newly_wrong": 23,
+        "ci95": [
+          -0.0064111603545527794,
+          0.0029870467654069645
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; no correction for repeated search."
+      },
+      "log_loss": {
+        "mean_log_loss_reduction": 7.858344326434915e-05,
+        "ci95": [
+          -0.000878277522675386,
+          0.001011758970456454
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; does not account for model search."
+      }
+    },
+    "real_order_vs_unordered": {
+      "accuracy": {
+        "accuracy_improvement": -0.002704791344667697,
+        "net_correct": -7,
+        "corrected": 13,
+        "newly_wrong": 20,
+        "ci95": [
+          -0.006117473657412065,
+          0.0008866235008809983
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; no correction for repeated search."
+      },
+      "log_loss": {
+        "mean_log_loss_reduction": -0.0003933726988471789,
+        "ci95": [
+          -0.0012896746622365247,
+          0.0004847783964717912
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; does not account for model search."
+      }
+    },
+    "pseudo_order_vs_unordered": {
+      "accuracy": {
+        "accuracy_improvement": -0.0019319938176197836,
+        "net_correct": -5,
+        "corrected": 6,
+        "newly_wrong": 11,
+        "ci95": [
+          -0.004717073912978935,
+          0.0008300316407388381
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; no correction for repeated search."
+      },
+      "log_loss": {
+        "mean_log_loss_reduction": -0.0001352259567113287,
+        "ci95": [
+          -0.00034840792958608846,
+          9.536125183024958e-05
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; does not account for model search."
+      }
+    },
+    "real_order_vs_pseudo_order": {
+      "accuracy": {
+        "accuracy_improvement": -0.0007727975270479134,
+        "net_correct": -2,
+        "corrected": 13,
+        "newly_wrong": 15,
+        "ci95": [
+          -0.004926482841003346,
+          0.003442754216602876
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; no correction for repeated search."
+      },
+      "log_loss": {
+        "mean_log_loss_reduction": -0.0002581467421358501,
+        "ci95": [
+          -0.0010622926530673112,
+          0.0005457182403740407
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; does not account for model search."
+      }
+    },
+    "real_order_vs_original": {
+      "accuracy": {
+        "accuracy_improvement": -0.004250386398763524,
+        "net_correct": -11,
+        "corrected": 25,
+        "newly_wrong": 36,
+        "ci95": [
+          -0.010561993217091408,
+          0.0016134637195684826
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; no correction for repeated search."
+      },
+      "log_loss": {
+        "mean_log_loss_reduction": -0.00031478925558282964,
+        "ci95": [
+          -0.0013789803458337272,
+          0.0007445125514362557
+        ],
+        "date_blocks": 35,
+        "repetitions": 2000,
+        "interpretation": "Exploratory paired date-block interval; does not account for model search."
+      }
+    }
+  },
+  "global_fits": 16,
+  "control_reproduction": {
+    "2020": {
+      "rows": 1214,
+      "max_absolute_error": 0.0,
+      "classification_changes": 0,
+      "correct": 804
+    },
+    "2021": {
+      "rows": 2388,
+      "max_absolute_error": 0.0,
+      "classification_changes": 0,
+      "correct": 1569
+    },
+    "2022": {
+      "rows": 2528,
+      "max_absolute_error": 0.0,
+      "classification_changes": 0,
+      "correct": 1708
+    },
+    "2023": {
+      "rows": 2588,
+      "max_absolute_error": 0.0,
+      "classification_changes": 0,
+      "correct": 1706
+    }
+  },
+  "final_test_evaluated": false,
+  "exploratory_after_2023": true,
+  "new_information": "historical_set_result_order",
+  "pseudo_used_for_selection": false
+}

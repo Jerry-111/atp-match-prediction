@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "status": "source_review_complete_input_not_admitted",
+  "created_at_utc": "2026-11-28T16:59:48.161972+00:00",
+  "models_fitted": 0,
+  "new_predictions_scored": 0,
+  "final_2024_2025_raw_opened": false,
+  "admitted_for_model_input": false,
+  "scope": "One complete male aggregate at 2018 commit, reused historical metadata/README/tree. No raw point file or current HEAD.",
+  "precheck_path": "results/round13/mcp_snapshot_feasibility.json",
+  "precheck_sha256_at_review": "55768bf13bce4a7a9366e33ce2fdafba37e20eb2b34a8b2057c4905710dda86c",
+  "commit_sha": "4ae95cee9897b767d6e0b598b0e3345224db3fe0",
+  "commit_declared_utc": "2018-11-26T14:59:59Z",
+  "public_availability_independently_verified": false,
+  "aggregate": {
+    "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4ae95cee9897b767d6e0b598b0e3345224db3fe0/charting-m-stats-ServeDirection.csv",
+    "cache_path": "/tmp/atp-round13-mcp-audit/charting-m-stats-ServeDirection.csv",
+    "bytes": 787852,
+    "sha256": "c936b78816f4b9b6844f885e6090114af265df24f7d7338e7771586d8b4bc512",
+    "git_blob_sha1": "63a29360b89aa739b8bd4a86acc21db990307875",
+    "tree_blob_matched": true,
+    "header": [
+      "match_id",
+      "row",
+      "deuce_wide",
+      "deuce_middle",
+      "deuce_t",
+      "ad_wide",
+      "ad_middle",
+      "ad_t",
+      "err_net",
+      "err_wide",
+      "err_deep",
+      "err_wide_deep",
+      "err_foot",
+      "err_unknown"
+    ],
+    "physical_rows": 8718,
+    "unique_match_ids": 1451,
+    "distinct_rows": 8706,
+    "row_width_counts": {
+      "19": 3858,
+      "14": 4860
+    },
+    "nonempty_overflow_rows": 0,
+    "duplicate_excess_rows": 12,
+    "duplicate_match_ids": {
+      "20180928-M-Shenzhen-QF-Alex_De_Minaur-Damir_Dzumhur": 12,
+      "20180919-M-St_Petersburg-R16-Stanislas_Wawrinka-Karen_Khachanov": 12
+    },
+    "duplicate_rows_identical": true,
+    "row_codes": {
+      "1 Total": 1453,
+      "1 1": 1453,
+      "1 2": 1453,
+      "2 Total": 1453,
+      "2 1": 1453,
+      "2 2": 1453
+    },
+    "all_numeric_payload_nonnegative_integers": true,
+    "total_equals_two_components_checked_players": 2902,
+    "aggregate_match_ids_absent_from_metadata": [],
+    "metadata_matches_without_aggregate": 15,
+    "serve_1_2_denominator_semantics_verified": false,
+    "row_prefix_ownership_independently_numerically_verified": false
+  },
+  "metadata": {
+    "rows": 1467,
+    "unique_match_ids": 1466,
+    "all_leading_three_fields_ascii": true,
+    "case_only_id_name_differences": 7,
+    "id_name_failures": [
+      {
+        "line": 1281,
+        "match_id": "19960707-M-Wimbledon-F-Richard_Krajicek-Malivai_Washington",
+        "player_1": "",
+        "player_2": "Malivai Washington"
+      }
+    ],
+    "full_csv_parse_certified": false,
+    "duplicate_match_ids": {
+      "20091129-M-Tour_Finals-F-Nikolay_Davydenko-Juan_Martin_Del_Potro": 2
+    }
+  },
+  "identity_probe": {
+    "target_path": "results/round3/development_targets.csv",
+    "target_sha256": "9bcb3ad4b0fbe745b23b776a750256f92ab9acc9fd1cb57aed0a16cef86435d2",
+    "columns_read": [
+      "season",
+      "player_a_name",
+      "player_b_name",
+      "player_a_id",
+      "player_b_id",
+      "tourney_id",
+      "surface",
+      "tourney_date"
+    ],
+    "roster_seasons": "2009..2018",
+    "method": "casefold plus outer whitespace; no fuzzy alias/outcome/score",
+    "source_distinct_nonempty_names": 405,
+    "counts": {
+      "unique": 257,
+      "unmatched": 148
+    },
+    "ATP_identity_admitted": false,
+    "limitation": "Unique names are candidate links only, not independently certified persons or per-row historical identity evidence."
+  },
+  "direction_counterexample": {
+    "match_id": "20181104-M-Paris_Masters-F-Novak_Djokovic-Karen_Khachanov",
+    "metadata_player_1": "Novak Djokovic",
+    "metadata_player_2": "Karen Khachanov",
+    "primary_report_winner": "Karen Khachanov",
+    "report_url": "https://www.tennisabstract.com/charting/20181104-M-Paris_Masters-F-Novak_Djokovic-Karen_Khachanov.html",
+    "conclusion": "Player 1 is not necessarily winner. Outcome read only for this old source-direction counterexample; never used for matching or model labels.",
+    "metadata_surface": "Carpet",
+    "existing_2018_target_surface": "Hard",
+    "surface_conflict_resolved": false,
+    "report_access": "Web text readable. Direct urllib returned403; no workaround/bytecache. Current report is not archival availability proof and contextual player/tour averages must not be used."
+  },
+  "other_source_files_read": {
+    "2019_matches.txt": {
+      "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4ae95cee9897b767d6e0b598b0e3345224db3fe0/charting-m-matches.csv",
+      "cache_path": "/tmp/atp-round13-mcp-probe/2019_matches.txt",
+      "bytes": 220928,
+      "sha256": "7ef96963c4848b753ae639bb32229b5bcb1e300076c32cb1cb3461a491fca5da"
+    },
+    "2019_readme.txt": {
+      "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4ae95cee9897b767d6e0b598b0e3345224db3fe0/README.md",
+      "cache_path": "/tmp/atp-round13-mcp-probe/2019_readme.txt",
+      "bytes": 4299,
+      "sha256": "83d21a18a75eeba609c8e81fefa9dde83891566911e785d2e2a610159434530a"
+    },
+    "2019_tree.txt": {
+      "url": "https://api.github.com/repos/JeffSackmann/tennis_MatchChartingProject/git/trees/4ae95cee9897b767d6e0b598b0e3345224db3fe0?recursive=1",
+      "cache_path": "/tmp/atp-round13-mcp-probe/2019_tree.txt",
+      "bytes": 11258,
+      "sha256": "e62d98dbd0013bfc52a7cf06401c23496d2d23e0ff26400961c5c7e09377463e"
+    },
+    "commits_2019.json": {
+      "url": "https://api.github.com/repos/JeffSackmann/tennis_MatchChartingProject/commits?path=charting-m-matches.csv&until=2018-12-10T00:00:00Z&per_page=1",
+      "cache_path": "/tmp/atp-round13-mcp-probe/commits_2019.json",
+      "bytes": 3504,
+      "sha256": "5c55808ae50f660eeca26c44d02e2a103e67cc3d3c06e3568bd64b9a1a0b1d08"
+    },
+    "2021_readme.txt": {
+      "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/34bad79b7011e2502a2fa275c441ccc92f04f32b/README.md",
+      "cache_path": "/tmp/atp-round13-mcp-probe/2021_readme.txt",
+      "bytes": 4663,
+      "sha256": "fca0888125a26afdaf9b31055af9c08ed968c14ba8351cabe8c44055c86d56db"
+    }
+  },
+  "primary_references": [
+    "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4ae95cee9897b767d6e0b598b0e3345224db3fe0/README.md",
+    "https://git-scm.com/docs/git-commit#_commit_information",
+    "https://www.tennisabstract.com/charting/20150321-M-Irving_CH-SF-Gilles_Muller-Tim_Smyczek.html"
+  ],
+  "limits": [
+    "Git author/committer dates are mutable source claims, not proof of first public release.",
+    "Each training/evaluation row needs same-commit metadata+aggregate at its own T-21, plus historical match-date cutoff. A later fold snapshot cannot backfill earlier rows.",
+    "Snapshot tables replace prior versions; never concatenate cumulative releases. Before first eligible release remain missing.",
+    "No automatic conversion of row 1/2 labels to serve-number denominators until source semantics are independently checked.",
+    "Unresolved IDs, malformed records, conflicting duplicates and surface metadata stay missing; complete target cohort retained.",
+    "Small prechecks do not certify all training snapshots or verified coverage. Only an explicitly conditional publication-assumption experiment could eventually follow."
+  ],
+  "frozen_R13_observed_sha256_unchanged": {
+    "scripts/round_order_features_round13.py": "c62e1d9517c92d00813f91a89491176e479b05c6089f4e7f0ce7c88ae95450e2",
+    "scripts/train_round_order_round13.py": "c3138a473b1df4b8e809b42eaa7626c3a6cd006378f300318412beea3d59dc1b",
+    "docs/research/round13_ordering_protocol.md": "9e107c27c1859437ecce17595b11bcf40644f2e26d86ec5d4f674f9dc5b6b873"
+  },
+  "precheck_sha256_initial_read": "462ea0b57b01371f62c39a0bc52c53b2774ca779bf4beeebc82a017459cb97b9",
+  "precheck_2022_addendum_review": {
+    "commit_sha": "79fc7a739c77e7d2897ad161626b00baedf3139b",
+    "cutoff": "2021-12-13",
+    "metadata_readme_tree_byte_hashes_independently_checked": true,
+    "aggregate_body_downloaded": false,
+    "scope": "Reviewed added snapshot metadata and cache hashes; this does not extend the independent aggregate semantics checks beyond the 2018 snapshot."
+  }
+}

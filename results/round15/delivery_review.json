@@ -1,0 +1,136 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-29T03:14:34.203856+00:00",
+  "round": 15,
+  "no_retraining": true,
+  "frozen_files_modified": false,
+  "final_test_evaluated": false,
+  "final_2024_2025_raw_opened": false,
+  "hash_checks": {
+    "prefit_source_files": 35,
+    "prefit_inputs": 3,
+    "run_manifest_artifacts": 17,
+    "verification_audit_and_test_logs": true,
+    "all_unchanged_after_inference": true
+  },
+  "numerical_delivery": {
+    "overview_rows": 11,
+    "all_match_denominators": 2588,
+    "four_experiment_correct": [
+      1706,
+      1702,
+      1695,
+      1697
+    ],
+    "all_current_and_prior_metrics_match_bound_tables": true,
+    "goal_target": 1812,
+    "goal_reached": false,
+    "reference_retained": "R4"
+  },
+  "notebook": {
+    "executed_code_cells": 3,
+    "execution_counts": [
+      1,
+      2,
+      3
+    ],
+    "error_outputs": 0,
+    "embedded_plot_matches_png": true,
+    "html_contains_matching_plot_and_results": true
+  },
+  "plot_visual_review": "Readable labels/values, unchanged full denominator, 70% target line, different market regimes separated; no clipping observed.",
+  "links": {
+    "local_references_checked": 300,
+    "missing": [],
+    "modeling_fragment": "fifteenth-round-historical-set-result-paths"
+  },
+  "cli": {
+    "help_exit_code": 0,
+    "inference_rows": 2588,
+    "inference_columns": 4,
+    "max_probability_error_from_csv_roundtrip": 0.0,
+    "classification_changes": 0,
+    "temporary_output_only": true,
+    "fit_command_not_executed": true,
+    "source_rebuild_not_reexecuted": true,
+    "protocol_hash_in_both_reproduction_sections": "0638cf97df98ba05c84f843f9ae399fc52a33d3f7783de4b539345a43ccb0a63"
+  },
+  "environment_versions_match_current": true,
+  "git_ignore": {
+    "ignored_artifact_paths": [
+      "results/round15/models/model_2023.joblib",
+      "results/round15/models/model_2021.joblib",
+      "results/round15/models/frozen_models.joblib",
+      "results/round15/models/model_2022.joblib",
+      "results/round15/models/model_2020.joblib",
+      "results/round15/feature_smoke.npz",
+      "results/round15/models/set_order_features.npz",
+      "results/round15/source_records.csv.gz"
+    ],
+    "public_deliverables_checked_not_ignored": [
+      "results/round15/models/validation_predictions.csv",
+      "results/round15/models/oof_predictions.csv",
+      "results/round15/models/search_registry.json",
+      "results/round15/models/run_manifest.json",
+      "results/round15/models/artifact_audit.json",
+      "results/round15/target_coverage.csv",
+      "results/round15/source_manifest.json",
+      "results/round15/source_qualification.json",
+      "results/round15/overview.md",
+      "round15.ipynb",
+      "round15.html"
+    ]
+  },
+  "reviewed_sha256": {
+    "results/round15/overview.md": "65ba768e5b2ef2903133a30b311dd25fb3dd9a38b0409f09672851c35bbac9d3",
+    "docs/research/round15_set_order_findings.md": "3482d59c4f9d2377a285861a3c7d30da2b07cae863c753af7b86642c35423442",
+    "docs/research/round15_set_order_protocol.md": "0638cf97df98ba05c84f843f9ae399fc52a33d3f7783de4b539345a43ccb0a63",
+    "docs/research/round15_set_order_evidence.md": "ba2c6da1c481daffabf174091206019aa36b41951a6dd88a3aa1195c4750862e",
+    "docs/research/round15_decisions.md": "de5c10f14f4922829d99aa1737d903493317fb0f7d13b874ff3207d3084e89da",
+    "docs/modeling.md": "d992d64c298f72dfc7fa3fbb93be2b2c4af1a1ae54719b1c2887a853411fdfdb",
+    "docs/agents/handoff.md": "af2e720cb3f5c1166c74ee2fdc56ec9509a17e29d2bf186df3338386333b0e59",
+    "docs/project-plan.zh.md": "bff3e2bee1ece0401925d298eda2b7211d31fa5e294747afaf1a43a718c72028",
+    "round15.ipynb": "bffdb73fc742bd80ad83911c8235d5ce98d914d835b4b167696985bccd740c60",
+    "round15.html": "34937f415b4c7f2b2bd194233233b995b45e686a023a5c085d44157dd2fade25",
+    "results/round15/overview_comparison.csv": "9a14980758f31946e935599ff4063107f478de3eb1cc27fccc841687cde178f9",
+    "results/round15/round15_comparison.png": "4a11e6f700256366a22ca96d7037e87159e29e06a12c65ce52b9032e5178b3ad",
+    "results/round15/verification.json": "ec73370480097b50996dfde36f9c8d3b2d98f19e39c7dc962c6279c2de0d24b7",
+    "results/round15/environment.json": "de64e3e69d3b39a55090ea6ad4a74b4aa2e74532ba56bd5077a1e9ef7fe7ca06",
+    ".gitignore": "e56183635a651dda0d5794b16018481b519b82907680119b529b83384a6f6d3a",
+    "scripts/report_set_order_round15.py": "be05cbd1fad7fd9881feb0aec6de26ac605896e892459b9cd755a7778bc23346"
+  },
+  "limits": [
+    "No real model refit or source-cache restoration replay; commands were checked against CLI/source and actual isolated inference.",
+    "Local links/fragments checked; external literature URLs were not fetched again.",
+    "PNG visually inspected; notebook/HTML execution/output structure checked without a fresh browser layout run.",
+    "Earlier independent audits support source/features/models; this delivery QA does not repeat every numerical audit or certify external scores.",
+    "Repeated development and 2023 comparisons remain exploratory; final 2024–2025 outcomes remain sealed."
+  ],
+  "staged_whitespace_review": {
+    "standard_check": {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "exit_code": 2,
+      "stdout": "scripts/audit_set_order_features_round15.py:492: new blank line at EOF.\n",
+      "stderr": ""
+    },
+    "excluding_blank_at_eof": {
+      "command": [
+        "git",
+        "-c",
+        "core.whitespace=-blank-at-eof",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "retained_warning": "One final blank line in already frozen feature auditor; no functional effect. Preserve pre-fit source hash instead of changing frozen code. Standard git diff --check is not warning-free."
+  }
+}

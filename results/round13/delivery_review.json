@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-11-28T17:02:35.310237+00:00",
+  "local_link_paths_checked": 212,
+  "notebook_executed_code_cells": 3,
+  "notebook_error_outputs": 0,
+  "comparison_rows": 10,
+  "plot_visually_inspected": true,
+  "frozen_source_hashes_unchanged": 9,
+  "run_artifact_hashes_unchanged": 18,
+  "new_source_probe_independently_reviewed": true,
+  "new_source_admitted_for_model_input": false,
+  "final_test_evaluated": false,
+  "goal_reached": false,
+  "notes": [
+    "Report reproduction command audits the new output directory; report rendering still uses the original frozen run.",
+    "Local path check is additional to the independent document/anchor review; no new optimizer replay or broadened test run."
+  ]
+}

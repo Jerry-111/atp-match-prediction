@@ -1,0 +1,46 @@
+{
+  "procedure_gate": {
+    "procedure": "retain_round4",
+    "early_selection": {
+      "choice": "chart_coverage",
+      "correct": 2381,
+      "selection_rows": 3602,
+      "mean_log_loss": 0.606489153715947,
+      "loss_limit": 0.614177070959239,
+      "eligible_models": [
+        "chart_coverage",
+        "chart_direction",
+        "original",
+        "previous_probability_recommendation"
+      ],
+      "mixture_search": false
+    },
+    "gate_season": 2022,
+    "gate_rows": 2528,
+    "reference_correct": 1697,
+    "candidate_correct": 1709,
+    "net_correct": 12,
+    "required_net_correct": 13,
+    "reference_log_loss": 0.5946582163399363,
+    "candidate_log_loss": 0.5905408656188015,
+    "allowed_loss_increase": 0.005
+  },
+  "pooled_selection": {
+    "choice": "chart_coverage",
+    "correct": 4090,
+    "selection_rows": 6130,
+    "mean_log_loss": 0.599912110924824,
+    "loss_limit": 0.60818952373614,
+    "eligible_models": [
+      "chart_coverage",
+      "chart_direction",
+      "original",
+      "previous_probability_recommendation"
+    ],
+    "mixture_search": false
+  },
+  "recommendation": "previous_probability_recommendation",
+  "decision_threshold": 0.5,
+  "selection_before_2023": true,
+  "final_test_evaluated": false
+}

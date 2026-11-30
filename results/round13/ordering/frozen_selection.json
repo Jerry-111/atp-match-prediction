@@ -1,0 +1,50 @@
+{
+  "round": 13,
+  "procedure_gate": {
+    "procedure": "retain_round4",
+    "early_selection": {
+      "choice": "safe_event_round_batch",
+      "correct": 2373,
+      "selection_rows": 3602,
+      "accuracy": 0.6588006662965019,
+      "mean_log_loss": 0.6054532101549918,
+      "loss_limit": 0.614177070959239,
+      "eligible_models": [
+        "old_date_batch",
+        "previous_probability_recommendation",
+        "safe_event_round_batch"
+      ],
+      "mixture_search": false
+    },
+    "gate_season": 2022,
+    "gate_rows": 2528,
+    "reference_correct": 1697,
+    "candidate_correct": 1706,
+    "net_correct": 9,
+    "required_net_correct": 13,
+    "reference_log_loss": 0.5946582163399363,
+    "candidate_log_loss": 0.5901403984661393,
+    "allowed_loss_increase": 0.005
+  },
+  "pooled_selection": {
+    "choice": "old_date_batch",
+    "correct": 4081,
+    "selection_rows": 6130,
+    "accuracy": 0.6657422512234911,
+    "mean_log_loss": 0.5991530219237343,
+    "loss_limit": 0.60818952373614,
+    "eligible_models": [
+      "old_date_batch",
+      "previous_probability_recommendation",
+      "safe_event_round_batch"
+    ],
+    "mixture_search": false
+  },
+  "recommendation": "previous_probability_recommendation",
+  "frozen_at_utc": "2026-11-28T16:43:46.936871+00:00",
+  "protocol_sha256": "9e107c27c1859437ecce17595b11bcf40644f2e26d86ec5d4f674f9dc5b6b873",
+  "historical_lag_days": 21,
+  "decision_threshold": 0.5,
+  "final_test_evaluated": false,
+  "exploratory_after_2023": true
+}

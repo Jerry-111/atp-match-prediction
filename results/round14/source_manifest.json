@@ -1,0 +1,1304 @@
+{
+  "schema_version": 1,
+  "status": "content_pinned_source_only",
+  "repository": "JeffSackmann/tennis_MatchChartingProject",
+  "publication_assumption": "Git content assumed publicly available at max(author,committer); not independently archived",
+  "independent_archive_verified": false,
+  "snapshot_policy": "last metadata-path commit available at each target T-21 00:00 UTC; same-commit metadata+ServeDirection; intermediate aggregate-only commits intentionally omitted",
+  "maximum_cutoff_utc": "2023-10-16T00:00:00Z",
+  "metadata_history_api": {
+    "path": "data/raw/mcp_round14/metadata_path_commits.json",
+    "url": "https://api.github.com/repos/JeffSackmann/tennis_MatchChartingProject/commits?path=charting-m-matches.csv&until=2023-10-16T00%3A00%3A00Z&per_page=100",
+    "sha256": "9860f20854170070ff6d28e74259c41f200abf92902e6d0c672a0bf0fedb7579",
+    "bytes": 179770,
+    "status": "present",
+    "retrieved_at_utc": "2026-11-29T01:56:43.370037+00:00"
+  },
+  "snapshots": [
+    {
+      "snapshot_sha": "3da2cd4f39cc4cc7d4c964c3edcf69b5d05254ac",
+      "commit_sha": "3da2cd4f39cc4cc7d4c964c3edcf69b5d05254ac",
+      "author_date": "2015-03-11T17:28:47Z",
+      "committer_date": "2015-03-11T17:28:47Z",
+      "snapshot_available_utc": "2015-03-11T17:28:47Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/3da2cd4f39cc4cc7d4c964c3edcf69b5d05254ac",
+      "selected_target_count": 252,
+      "metadata": {
+        "path": "data/raw/mcp_round14/3da2cd4f39cc4cc7d4c964c3edcf69b5d05254ac/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/3da2cd4f39cc4cc7d4c964c3edcf69b5d05254ac/charting-m-matches.csv",
+        "sha256": "a5402afc8c84756e56a57a999c9b33575bf822d8740a47552831d7676e483657",
+        "bytes": 53687,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:45.190375+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/3da2cd4f39cc4cc7d4c964c3edcf69b5d05254ac/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/3da2cd4f39cc4cc7d4c964c3edcf69b5d05254ac/charting-m-stats-ServeDirection.csv",
+        "sha256": null,
+        "bytes": 0,
+        "status": "missing_at_snapshot",
+        "http_status": 404
+      }
+    },
+    {
+      "snapshot_sha": "969d10a172d6a02ad46d384fa6bd85917d5401ec",
+      "commit_sha": "969d10a172d6a02ad46d384fa6bd85917d5401ec",
+      "author_date": "2015-04-07T10:41:24Z",
+      "committer_date": "2015-04-07T10:42:32Z",
+      "snapshot_available_utc": "2015-04-07T10:42:32Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/969d10a172d6a02ad46d384fa6bd85917d5401ec",
+      "selected_target_count": 53,
+      "metadata": {
+        "path": "data/raw/mcp_round14/969d10a172d6a02ad46d384fa6bd85917d5401ec/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/969d10a172d6a02ad46d384fa6bd85917d5401ec/charting-m-matches.csv",
+        "sha256": "c43147490069d9f8ac703a37cd9e2a37cf92e57d321c9919f5ae050a8834486d",
+        "bytes": 59336,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:45.195242+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/969d10a172d6a02ad46d384fa6bd85917d5401ec/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/969d10a172d6a02ad46d384fa6bd85917d5401ec/charting-m-stats-ServeDirection.csv",
+        "sha256": "b94c227cdc816600ca09da0c12b36b9574c08b8e47dd047d65e42044409a97f7",
+        "bytes": 206903,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:46.297639+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "8de3ad2bf5b8fa15796775f07973c5fb2e2eebc2",
+      "commit_sha": "8de3ad2bf5b8fa15796775f07973c5fb2e2eebc2",
+      "author_date": "2015-04-17T16:12:42Z",
+      "committer_date": "2015-04-17T16:12:42Z",
+      "snapshot_available_utc": "2015-04-17T16:12:42Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/8de3ad2bf5b8fa15796775f07973c5fb2e2eebc2",
+      "selected_target_count": 508,
+      "metadata": {
+        "path": "data/raw/mcp_round14/8de3ad2bf5b8fa15796775f07973c5fb2e2eebc2/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/8de3ad2bf5b8fa15796775f07973c5fb2e2eebc2/charting-m-matches.csv",
+        "sha256": "bb1c6a808d7d45d06aae626bd6391b51b6206edabcac4f9b8cfe1ee62e69d18b",
+        "bytes": 62988,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:45.202310+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/8de3ad2bf5b8fa15796775f07973c5fb2e2eebc2/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/8de3ad2bf5b8fa15796775f07973c5fb2e2eebc2/charting-m-stats-ServeDirection.csv",
+        "sha256": "a54a7d0c033a503160216b174b88785d651f1768a5ea3079c94782f18b80d08a",
+        "bytes": 219232,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:46.510582+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "dc55cebd77fffc5f418540c47f9febda500fc342",
+      "commit_sha": "dc55cebd77fffc5f418540c47f9febda500fc342",
+      "author_date": "2015-06-11T16:38:31Z",
+      "committer_date": "2015-06-11T16:38:31Z",
+      "snapshot_available_utc": "2015-06-11T16:38:31Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/dc55cebd77fffc5f418540c47f9febda500fc342",
+      "selected_target_count": 314,
+      "metadata": {
+        "path": "data/raw/mcp_round14/dc55cebd77fffc5f418540c47f9febda500fc342/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/dc55cebd77fffc5f418540c47f9febda500fc342/charting-m-matches.csv",
+        "sha256": "b0f0116c16c83cf61ca9cbcf15814ca86a976f5edce6fb7a8787bebdaa9c3a10",
+        "bytes": 70047,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:45.218298+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/dc55cebd77fffc5f418540c47f9febda500fc342/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/dc55cebd77fffc5f418540c47f9febda500fc342/charting-m-stats-ServeDirection.csv",
+        "sha256": "78f36b83321b0562c947d60e63b11e4afe971b771772538eaf4c98c97d412671",
+        "bytes": 243331,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:46.313092+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "34a0d00e3144ec6b712d9c721b32ec8f5c4ecda0",
+      "commit_sha": "34a0d00e3144ec6b712d9c721b32ec8f5c4ecda0",
+      "author_date": "2015-07-24T11:11:32Z",
+      "committer_date": "2015-07-24T11:11:32Z",
+      "snapshot_available_utc": "2015-07-24T11:11:32Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/34a0d00e3144ec6b712d9c721b32ec8f5c4ecda0",
+      "selected_target_count": 373,
+      "metadata": {
+        "path": "data/raw/mcp_round14/34a0d00e3144ec6b712d9c721b32ec8f5c4ecda0/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/34a0d00e3144ec6b712d9c721b32ec8f5c4ecda0/charting-m-matches.csv",
+        "sha256": "a3dadd2a90998e1656c599ebd0b0fd4a7453afb7bf17170429c847204a11b119",
+        "bytes": 74613,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:46.272727+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/34a0d00e3144ec6b712d9c721b32ec8f5c4ecda0/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/34a0d00e3144ec6b712d9c721b32ec8f5c4ecda0/charting-m-stats-ServeDirection.csv",
+        "sha256": "a7a00f85ac09355f204cd0cc9842d109386f96f3faa3361da7f5ca9f2a6038c1",
+        "bytes": 259055,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:46.616293+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "493f893d923e183208e1d3b9ae6b0a11cf85b95d",
+      "commit_sha": "493f893d923e183208e1d3b9ae6b0a11cf85b95d",
+      "author_date": "2015-09-15T18:44:10Z",
+      "committer_date": "2015-09-15T18:44:10Z",
+      "snapshot_available_utc": "2015-09-15T18:44:10Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/493f893d923e183208e1d3b9ae6b0a11cf85b95d",
+      "selected_target_count": 193,
+      "metadata": {
+        "path": "data/raw/mcp_round14/493f893d923e183208e1d3b9ae6b0a11cf85b95d/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/493f893d923e183208e1d3b9ae6b0a11cf85b95d/charting-m-matches.csv",
+        "sha256": "c2123d51190eef2231664bf4997f2f180e1fe72c16d93a984b4a7c94791c5375",
+        "bytes": 79780,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:46.592147+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/493f893d923e183208e1d3b9ae6b0a11cf85b95d/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/493f893d923e183208e1d3b9ae6b0a11cf85b95d/charting-m-stats-ServeDirection.csv",
+        "sha256": "388be9ef30401ed07b95492b35003bb8c5b51dcf66fdf55515bedf4769a8cc3f",
+        "bytes": 277557,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:46.974457+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "0e039c3c8dab12a0baa90f43ed73d68dedfce589",
+      "commit_sha": "0e039c3c8dab12a0baa90f43ed73d68dedfce589",
+      "author_date": "2015-10-09T14:11:12Z",
+      "committer_date": "2015-10-09T14:11:12Z",
+      "snapshot_available_utc": "2015-10-09T14:11:12Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/0e039c3c8dab12a0baa90f43ed73d68dedfce589",
+      "selected_target_count": 46,
+      "metadata": {
+        "path": "data/raw/mcp_round14/0e039c3c8dab12a0baa90f43ed73d68dedfce589/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/0e039c3c8dab12a0baa90f43ed73d68dedfce589/charting-m-matches.csv",
+        "sha256": "1df882f336948a0cc227fef3518532b4d34e2e10ed41dbca1a4d248cdac18142",
+        "bytes": 91467,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:46.610558+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/0e039c3c8dab12a0baa90f43ed73d68dedfce589/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/0e039c3c8dab12a0baa90f43ed73d68dedfce589/charting-m-stats-ServeDirection.csv",
+        "sha256": "9ec7f91b564325bac2033fbe04304d85135f3b62bcb8ff768e62b6b16cbae20f",
+        "bytes": 319705,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:47.122453+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "12f59e7d47cf8dfb3317cdca86a6ef51d7b5ded8",
+      "commit_sha": "12f59e7d47cf8dfb3317cdca86a6ef51d7b5ded8",
+      "author_date": "2015-10-29T14:41:39Z",
+      "committer_date": "2015-10-29T14:41:39Z",
+      "snapshot_available_utc": "2015-10-29T14:41:39Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/12f59e7d47cf8dfb3317cdca86a6ef51d7b5ded8",
+      "selected_target_count": 0,
+      "metadata": {
+        "path": "data/raw/mcp_round14/12f59e7d47cf8dfb3317cdca86a6ef51d7b5ded8/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/12f59e7d47cf8dfb3317cdca86a6ef51d7b5ded8/charting-m-matches.csv",
+        "sha256": "45fb96df1555ccbdbeeefdad76ba8838465e00768e84e2a62cc128c2dc4f6e04",
+        "bytes": 101911,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:46.828444+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/12f59e7d47cf8dfb3317cdca86a6ef51d7b5ded8/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/12f59e7d47cf8dfb3317cdca86a6ef51d7b5ded8/charting-m-stats-ServeDirection.csv",
+        "sha256": "19cd1d4e3cfde924a2381b3de88ab8a738004201e349c00d7dea7cfb7f63fb6f",
+        "bytes": 357724,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:47.684263+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "c1b51df69e8708d8d9d7a572e4ffec17a258172d",
+      "commit_sha": "c1b51df69e8708d8d9d7a572e4ffec17a258172d",
+      "author_date": "2015-11-20T12:14:49Z",
+      "committer_date": "2015-11-20T12:14:49Z",
+      "snapshot_available_utc": "2015-11-20T12:14:49Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/c1b51df69e8708d8d9d7a572e4ffec17a258172d",
+      "selected_target_count": 254,
+      "metadata": {
+        "path": "data/raw/mcp_round14/c1b51df69e8708d8d9d7a572e4ffec17a258172d/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/c1b51df69e8708d8d9d7a572e4ffec17a258172d/charting-m-matches.csv",
+        "sha256": "5211b907d12d237dd788ae2c36b70ade3e0664081c929e6bfeab5a0be760e41a",
+        "bytes": 112309,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:46.956112+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/c1b51df69e8708d8d9d7a572e4ffec17a258172d/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/c1b51df69e8708d8d9d7a572e4ffec17a258172d/charting-m-stats-ServeDirection.csv",
+        "sha256": "7a5cb6cbf78ea236d9eb4bfa0bbdbee40adcbd8aebde6060dfbd3b9a8e368988",
+        "bytes": 394983,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:47.410839+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "7b73d73bc34fcdd9fa61f1ea65176be8155e11b6",
+      "commit_sha": "7b73d73bc34fcdd9fa61f1ea65176be8155e11b6",
+      "author_date": "2016-01-02T23:36:21Z",
+      "committer_date": "2016-01-02T23:38:34Z",
+      "snapshot_available_utc": "2016-01-02T23:38:34Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/7b73d73bc34fcdd9fa61f1ea65176be8155e11b6",
+      "selected_target_count": 79,
+      "metadata": {
+        "path": "data/raw/mcp_round14/7b73d73bc34fcdd9fa61f1ea65176be8155e11b6/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/7b73d73bc34fcdd9fa61f1ea65176be8155e11b6/charting-m-matches.csv",
+        "sha256": "a8fb4e2c9edbf81b77f3fd394ad43da4220c57f835e09f15e0ed041baa87d60a",
+        "bytes": 129082,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:47.393721+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/7b73d73bc34fcdd9fa61f1ea65176be8155e11b6/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/7b73d73bc34fcdd9fa61f1ea65176be8155e11b6/charting-m-stats-ServeDirection.csv",
+        "sha256": "be024222f53d64ceb26e74e980832fdafdb9ecf7306000f38283d706c41152ca",
+        "bytes": 456364,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:47.846629+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "87eba55eeada3673e0e287cb80d706750c449389",
+      "commit_sha": "87eba55eeada3673e0e287cb80d706750c449389",
+      "author_date": "2016-01-17T17:13:07Z",
+      "committer_date": "2016-01-17T17:29:14Z",
+      "snapshot_available_utc": "2016-01-17T17:29:14Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/87eba55eeada3673e0e287cb80d706750c449389",
+      "selected_target_count": 250,
+      "metadata": {
+        "path": "data/raw/mcp_round14/87eba55eeada3673e0e287cb80d706750c449389/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/87eba55eeada3673e0e287cb80d706750c449389/charting-m-matches.csv",
+        "sha256": "b0c82ccb5fe5499a8ee35dc4b40639c2ceee3190f7070eb69d73a7091df57a30",
+        "bytes": 134453,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:47.545882+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/87eba55eeada3673e0e287cb80d706750c449389/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/87eba55eeada3673e0e287cb80d706750c449389/charting-m-stats-ServeDirection.csv",
+        "sha256": "33e05f765cdec53a1e651593edea274ae2075a5a7379a750d6953584d43c53fb",
+        "bytes": 475682,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:48.406170+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "2dfaeb1a8d876daffe5f6783619061634907f480",
+      "commit_sha": "2dfaeb1a8d876daffe5f6783619061634907f480",
+      "author_date": "2016-02-08T20:49:26Z",
+      "committer_date": "2016-02-08T20:49:26Z",
+      "snapshot_available_utc": "2016-02-08T20:49:26Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/2dfaeb1a8d876daffe5f6783619061634907f480",
+      "selected_target_count": 441,
+      "metadata": {
+        "path": "data/raw/mcp_round14/2dfaeb1a8d876daffe5f6783619061634907f480/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/2dfaeb1a8d876daffe5f6783619061634907f480/charting-m-matches.csv",
+        "sha256": "488f07d8f18de60511df0e66b3537809551d588edfea72e9112e32a2b834d76f",
+        "bytes": 142763,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:47.736343+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/2dfaeb1a8d876daffe5f6783619061634907f480/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/2dfaeb1a8d876daffe5f6783619061634907f480/charting-m-stats-ServeDirection.csv",
+        "sha256": "3793307dde903f19dba7a856a725efd6fc4cf98e07682bd6f123f6882cfac6a1",
+        "bytes": 505348,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:49.314368+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "698c988ec942096168dc14b30fe1da1c90f47fee",
+      "commit_sha": "698c988ec942096168dc14b30fe1da1c90f47fee",
+      "author_date": "2016-04-06T16:08:39Z",
+      "committer_date": "2016-04-06T16:08:39Z",
+      "snapshot_available_utc": "2016-04-06T16:08:39Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/698c988ec942096168dc14b30fe1da1c90f47fee",
+      "selected_target_count": 645,
+      "metadata": {
+        "path": "data/raw/mcp_round14/698c988ec942096168dc14b30fe1da1c90f47fee/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/698c988ec942096168dc14b30fe1da1c90f47fee/charting-m-matches.csv",
+        "sha256": "e83598305366c9e6b9297abfd05ff252f4db030ecf2750e67f1399a6b1a849a3",
+        "bytes": 163243,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:48.236389+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/698c988ec942096168dc14b30fe1da1c90f47fee/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/698c988ec942096168dc14b30fe1da1c90f47fee/charting-m-stats-ServeDirection.csv",
+        "sha256": "b3fa6fe2befa3d3e65859c7697a5f1644b7f97ebea2737a726c5caa538bf283f",
+        "bytes": 631705,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:48.847246+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "94ebd46c1c98b12f1ecd0062d8c11d31210bec97",
+      "commit_sha": "94ebd46c1c98b12f1ecd0062d8c11d31210bec97",
+      "author_date": "2016-06-20T23:30:34Z",
+      "committer_date": "2016-06-20T23:30:34Z",
+      "snapshot_available_utc": "2016-06-20T23:30:34Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/94ebd46c1c98b12f1ecd0062d8c11d31210bec97",
+      "selected_target_count": 1424,
+      "metadata": {
+        "path": "data/raw/mcp_round14/94ebd46c1c98b12f1ecd0062d8c11d31210bec97/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/94ebd46c1c98b12f1ecd0062d8c11d31210bec97/charting-m-matches.csv",
+        "sha256": "2326b9965390202669080a69f4ea4ecdda0b88ff055ee7abc67ea912abffe903",
+        "bytes": 180594,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:48.271771+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/94ebd46c1c98b12f1ecd0062d8c11d31210bec97/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/94ebd46c1c98b12f1ecd0062d8c11d31210bec97/charting-m-stats-ServeDirection.csv",
+        "sha256": "0f4885883499af3bf1e6eeb909a84ab98fb9d0faa3566a5279369d2711d34688",
+        "bytes": 693196,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:48.849503+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "11b82ad2e06e74d6e8ffe18bfce1322a49561a63",
+      "commit_sha": "11b82ad2e06e74d6e8ffe18bfce1322a49561a63",
+      "author_date": "2017-02-08T13:35:22Z",
+      "committer_date": "2017-02-08T13:35:22Z",
+      "snapshot_available_utc": "2017-02-08T13:35:22Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/11b82ad2e06e74d6e8ffe18bfce1322a49561a63",
+      "selected_target_count": 1691,
+      "metadata": {
+        "path": "data/raw/mcp_round14/11b82ad2e06e74d6e8ffe18bfce1322a49561a63/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/11b82ad2e06e74d6e8ffe18bfce1322a49561a63/charting-m-matches.csv",
+        "sha256": "101870db8834c0b26d3a87b8a1e7ee1b6ac21d7a745497490749b1100ac5db1d",
+        "bytes": 214760,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:48.839131+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/11b82ad2e06e74d6e8ffe18bfce1322a49561a63/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/11b82ad2e06e74d6e8ffe18bfce1322a49561a63/charting-m-stats-ServeDirection.csv",
+        "sha256": "140b76551c7ffa443278f886bc7c66c3c2b7ac7ec7b6aeb2d33dcbfe04e69ca7",
+        "bytes": 812079,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:49.385717+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "ba9f200f4949216348176a52ce90b0a6a015bf44",
+      "commit_sha": "ba9f200f4949216348176a52ce90b0a6a015bf44",
+      "author_date": "2017-09-14T13:23:14Z",
+      "committer_date": "2017-09-14T13:23:14Z",
+      "snapshot_available_utc": "2017-09-14T13:23:14Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/ba9f200f4949216348176a52ce90b0a6a015bf44",
+      "selected_target_count": 909,
+      "metadata": {
+        "path": "data/raw/mcp_round14/ba9f200f4949216348176a52ce90b0a6a015bf44/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/ba9f200f4949216348176a52ce90b0a6a015bf44/charting-m-matches.csv",
+        "sha256": "783b13862c790b838734b5023317356219e9ed70ae08e8265963b99294290a0f",
+        "bytes": 249991,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:49.738598+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/ba9f200f4949216348176a52ce90b0a6a015bf44/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/ba9f200f4949216348176a52ce90b0a6a015bf44/charting-m-stats-ServeDirection.csv",
+        "sha256": "eadd63cec377a9d05dacef6db8d792a3d9a8594f1fb6fd6d7d8f002c1d56edd9",
+        "bytes": 931823,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:50.155317+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "086fc6ccbf6858f7b93aaca290d4a6aba9216434",
+      "commit_sha": "086fc6ccbf6858f7b93aaca290d4a6aba9216434",
+      "author_date": "2018-02-22T12:51:04Z",
+      "committer_date": "2018-02-22T12:51:04Z",
+      "snapshot_available_utc": "2018-02-22T12:51:04Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/086fc6ccbf6858f7b93aaca290d4a6aba9216434",
+      "selected_target_count": 645,
+      "metadata": {
+        "path": "data/raw/mcp_round14/086fc6ccbf6858f7b93aaca290d4a6aba9216434/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/086fc6ccbf6858f7b93aaca290d4a6aba9216434/charting-m-matches.csv",
+        "sha256": "a0e5c29083e0c08077a0bd09676c130d16b3ad118c49bc78e96db255f7fc8456",
+        "bytes": 280883,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:49.335503+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/086fc6ccbf6858f7b93aaca290d4a6aba9216434/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/086fc6ccbf6858f7b93aaca290d4a6aba9216434/charting-m-stats-ServeDirection.csv",
+        "sha256": "b7317d0fc12e938b903b3d5e0f757178743a13bcac1124c136d5d76fa5d83764",
+        "bytes": 1038150,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:49.951627+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "d63cbb4c5e670db691baf4a99d71650e82aa5775",
+      "commit_sha": "d63cbb4c5e670db691baf4a99d71650e82aa5775",
+      "author_date": "2018-05-16T15:08:50Z",
+      "committer_date": "2018-05-16T15:08:50Z",
+      "snapshot_available_utc": "2018-05-16T15:08:50Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/d63cbb4c5e670db691baf4a99d71650e82aa5775",
+      "selected_target_count": 111,
+      "metadata": {
+        "path": "data/raw/mcp_round14/d63cbb4c5e670db691baf4a99d71650e82aa5775/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/d63cbb4c5e670db691baf4a99d71650e82aa5775/charting-m-matches.csv",
+        "sha256": "cf1af1c082256bdc62477f2ed016e12751ab323c9b7982eeea780fc43c072dc8",
+        "bytes": 297225,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:49.698985+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/d63cbb4c5e670db691baf4a99d71650e82aa5775/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/d63cbb4c5e670db691baf4a99d71650e82aa5775/charting-m-stats-ServeDirection.csv",
+        "sha256": "b7317d0fc12e938b903b3d5e0f757178743a13bcac1124c136d5d76fa5d83764",
+        "bytes": 1038150,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:50.337697+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "67fec1d3a4feb2bf2f401a7e05f08dab30675bff",
+      "commit_sha": "67fec1d3a4feb2bf2f401a7e05f08dab30675bff",
+      "author_date": "2018-05-28T12:57:12Z",
+      "committer_date": "2018-05-28T12:57:12Z",
+      "snapshot_available_utc": "2018-05-28T12:57:12Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/67fec1d3a4feb2bf2f401a7e05f08dab30675bff",
+      "selected_target_count": 1004,
+      "metadata": {
+        "path": "data/raw/mcp_round14/67fec1d3a4feb2bf2f401a7e05f08dab30675bff/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/67fec1d3a4feb2bf2f401a7e05f08dab30675bff/charting-m-matches.csv",
+        "sha256": "f495adc024887a252012e17d655704442ea617f06648a1360598812012bf204c",
+        "bytes": 311085,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:50.004725+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/67fec1d3a4feb2bf2f401a7e05f08dab30675bff/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/67fec1d3a4feb2bf2f401a7e05f08dab30675bff/charting-m-stats-ServeDirection.csv",
+        "sha256": "49e36517307d8ebd41cff909fe399035881ade7506cb47413a370f8a9024981f",
+        "bytes": 1141134,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:51.717415+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "9f44dc6190f2ff83e26c186cb18d7045c9ffd9cd",
+      "commit_sha": "9f44dc6190f2ff83e26c186cb18d7045c9ffd9cd",
+      "author_date": "2018-09-26T08:48:47Z",
+      "committer_date": "2018-09-26T08:48:47Z",
+      "snapshot_available_utc": "2018-09-26T08:48:47Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/9f44dc6190f2ff83e26c186cb18d7045c9ffd9cd",
+      "selected_target_count": 101,
+      "metadata": {
+        "path": "data/raw/mcp_round14/9f44dc6190f2ff83e26c186cb18d7045c9ffd9cd/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/9f44dc6190f2ff83e26c186cb18d7045c9ffd9cd/charting-m-matches.csv",
+        "sha256": "14c3b9d6b2a54ef3e30bbadb906ebd828e86b60d07ef4768f0179eceece74334",
+        "bytes": 345894,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:50.381791+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/9f44dc6190f2ff83e26c186cb18d7045c9ffd9cd/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/9f44dc6190f2ff83e26c186cb18d7045c9ffd9cd/charting-m-stats-ServeDirection.csv",
+        "sha256": "a557891b674c6c2e5d1a43ad1aafb6cf0df7dec71c8ef73a650648fa8ae3f183",
+        "bytes": 1262298,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:52.425247+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "4ae95cee9897b767d6e0b598b0e3345224db3fe0",
+      "commit_sha": "4ae95cee9897b767d6e0b598b0e3345224db3fe0",
+      "author_date": "2018-11-26T14:59:59Z",
+      "committer_date": "2018-11-26T14:59:59Z",
+      "snapshot_available_utc": "2018-11-26T14:59:59Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/4ae95cee9897b767d6e0b598b0e3345224db3fe0",
+      "selected_target_count": 582,
+      "metadata": {
+        "path": "data/raw/mcp_round14/4ae95cee9897b767d6e0b598b0e3345224db3fe0/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4ae95cee9897b767d6e0b598b0e3345224db3fe0/charting-m-matches.csv",
+        "sha256": "7ef96963c4848b753ae639bb32229b5bcb1e300076c32cb1cb3461a491fca5da",
+        "bytes": 220928,
+        "status": "present"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/4ae95cee9897b767d6e0b598b0e3345224db3fe0/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4ae95cee9897b767d6e0b598b0e3345224db3fe0/charting-m-stats-ServeDirection.csv",
+        "sha256": "c936b78816f4b9b6844f885e6090114af265df24f7d7338e7771586d8b4bc512",
+        "bytes": 787852,
+        "status": "present"
+      }
+    },
+    {
+      "snapshot_sha": "707428aaf84656cc160b4651eb35fa16a662499c",
+      "commit_sha": "707428aaf84656cc160b4651eb35fa16a662499c",
+      "author_date": "2019-02-06T14:46:41Z",
+      "committer_date": "2019-02-06T14:46:41Z",
+      "snapshot_available_utc": "2019-02-06T14:46:41Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/707428aaf84656cc160b4651eb35fa16a662499c",
+      "selected_target_count": 291,
+      "metadata": {
+        "path": "data/raw/mcp_round14/707428aaf84656cc160b4651eb35fa16a662499c/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/707428aaf84656cc160b4651eb35fa16a662499c/charting-m-matches.csv",
+        "sha256": "6f7564b3a500fc7c9333dc3b7feb6bec6d9829cf02856e3023f062411b9d2db1",
+        "bytes": 244689,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:51.713513+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/707428aaf84656cc160b4651eb35fa16a662499c/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/707428aaf84656cc160b4651eb35fa16a662499c/charting-m-stats-ServeDirection.csv",
+        "sha256": "ee3ad5b35991b3e8a0d3e4298a5fdec71df933b6171335f4ad62be4818f945b6",
+        "bytes": 867679,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:53.202614+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "8628979a876cd52083c1b110a3ad5f0d94dfea5e",
+      "commit_sha": "8628979a876cd52083c1b110a3ad5f0d94dfea5e",
+      "author_date": "2019-03-31T13:35:32Z",
+      "committer_date": "2019-03-31T13:35:32Z",
+      "snapshot_available_utc": "2019-03-31T13:35:32Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/8628979a876cd52083c1b110a3ad5f0d94dfea5e",
+      "selected_target_count": 1629,
+      "metadata": {
+        "path": "data/raw/mcp_round14/8628979a876cd52083c1b110a3ad5f0d94dfea5e/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/8628979a876cd52083c1b110a3ad5f0d94dfea5e/charting-m-matches.csv",
+        "sha256": "904ccd918ebbfc7772d4383c79f8ba10126aca4ffde7a236f3fc318dab1ff11c",
+        "bytes": 275996,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:51.872146+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/8628979a876cd52083c1b110a3ad5f0d94dfea5e/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/8628979a876cd52083c1b110a3ad5f0d94dfea5e/charting-m-stats-ServeDirection.csv",
+        "sha256": "a758c3c1f93ef56f17b5ebae7ca4db99b354a44866048667f090cec422ec7207",
+        "bytes": 974396,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:52.626955+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1",
+      "commit_sha": "3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1",
+      "author_date": "2019-12-02T15:10:18Z",
+      "committer_date": "2019-12-02T15:10:18Z",
+      "snapshot_available_utc": "2019-12-02T15:10:18Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1",
+      "selected_target_count": 363,
+      "metadata": {
+        "path": "data/raw/mcp_round14/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1/charting-m-matches.csv",
+        "sha256": "2ab565b753724e335e3320bc3b71e51f869b763a52c93b216dc1eb1202e25d4c",
+        "bytes": 354219,
+        "status": "present"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/3c6edb63dd1f9a3c447bbab185427f9f7f21d2b1/charting-m-stats-ServeDirection.csv",
+        "sha256": "84f2371813d1df17b53666bb8851e9f03ee951acdba28df8c8f94d8cabbf971b",
+        "bytes": 1242909,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:53.488253+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "9abf9be01e60a53a0147dbb1bbba61853157777e",
+      "commit_sha": "9abf9be01e60a53a0147dbb1bbba61853157777e",
+      "author_date": "2020-01-20T12:44:00Z",
+      "committer_date": "2020-01-20T12:44:00Z",
+      "snapshot_available_utc": "2020-01-20T12:44:00Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/9abf9be01e60a53a0147dbb1bbba61853157777e",
+      "selected_target_count": 172,
+      "metadata": {
+        "path": "data/raw/mcp_round14/9abf9be01e60a53a0147dbb1bbba61853157777e/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/9abf9be01e60a53a0147dbb1bbba61853157777e/charting-m-matches.csv",
+        "sha256": "f13028fec008fc8ed713d3cd8c8d92f0a63a4c2e61aab1025825c4433dcb7849",
+        "bytes": 370335,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:53.959457+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/9abf9be01e60a53a0147dbb1bbba61853157777e/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/9abf9be01e60a53a0147dbb1bbba61853157777e/charting-m-stats-ServeDirection.csv",
+        "sha256": "a3936eab09ab44bc3646fa392add6ef71eb75f31181453f59aa4bc2e52f2abb2",
+        "bytes": 1298273,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:55.928126+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "86a7d596aa33b87ad0e4277c27ae25722e616467",
+      "commit_sha": "86a7d596aa33b87ad0e4277c27ae25722e616467",
+      "author_date": "2020-02-18T19:09:52Z",
+      "committer_date": "2020-02-18T19:09:52Z",
+      "snapshot_available_utc": "2020-02-18T19:09:52Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/86a7d596aa33b87ad0e4277c27ae25722e616467",
+      "selected_target_count": 0,
+      "metadata": {
+        "path": "data/raw/mcp_round14/86a7d596aa33b87ad0e4277c27ae25722e616467/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/86a7d596aa33b87ad0e4277c27ae25722e616467/charting-m-matches.csv",
+        "sha256": "79e882bbc6b3116889c017f20dbd236bbe8e86d3dfe944f9da24d13180e7aecb",
+        "bytes": 382177,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:54.465553+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/86a7d596aa33b87ad0e4277c27ae25722e616467/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/86a7d596aa33b87ad0e4277c27ae25722e616467/charting-m-stats-ServeDirection.csv",
+        "sha256": "d75d50111281257de09629b1ace529276561a951d04effac1dc0ad78edc3269d",
+        "bytes": 1338646,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:55.179936+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "34bad79b7011e2502a2fa275c441ccc92f04f32b",
+      "commit_sha": "34bad79b7011e2502a2fa275c441ccc92f04f32b",
+      "author_date": "2020-03-18T18:48:25Z",
+      "committer_date": "2020-03-18T18:48:25Z",
+      "snapshot_available_utc": "2020-03-18T18:48:25Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/34bad79b7011e2502a2fa275c441ccc92f04f32b",
+      "selected_target_count": 733,
+      "metadata": {
+        "path": "data/raw/mcp_round14/34bad79b7011e2502a2fa275c441ccc92f04f32b/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/34bad79b7011e2502a2fa275c441ccc92f04f32b/charting-m-matches.csv",
+        "sha256": "a6465f6c9ec1ecc70b8b5d5d056ffcb6364db37024d8e86b477f8e6857711c6d",
+        "bytes": 394491,
+        "status": "present"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/34bad79b7011e2502a2fa275c441ccc92f04f32b/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/34bad79b7011e2502a2fa275c441ccc92f04f32b/charting-m-stats-ServeDirection.csv",
+        "sha256": "e2d8d1be86ecda54a8f5b9acbdabd71982d94d642a910fc5bc71e36d29c6b23b",
+        "bytes": 1381321,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:59.124481+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "0ec18a2d098966f9dbdaf340f754244994e97815",
+      "commit_sha": "0ec18a2d098966f9dbdaf340f754244994e97815",
+      "author_date": "2020-12-24T11:44:56Z",
+      "committer_date": "2020-12-24T11:44:56Z",
+      "snapshot_available_utc": "2020-12-24T11:44:56Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/0ec18a2d098966f9dbdaf340f754244994e97815",
+      "selected_target_count": 439,
+      "metadata": {
+        "path": "data/raw/mcp_round14/0ec18a2d098966f9dbdaf340f754244994e97815/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/0ec18a2d098966f9dbdaf340f754244994e97815/charting-m-matches.csv",
+        "sha256": "72c55c2dde96ffd2956fa2ed326bd2281cd4cee7c5221f3bcbd46b1df8d73538",
+        "bytes": 447203,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:54.800003+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/0ec18a2d098966f9dbdaf340f754244994e97815/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/0ec18a2d098966f9dbdaf340f754244994e97815/charting-m-stats-ServeDirection.csv",
+        "sha256": "3edad48f1facfabce326759f0b89fefd5fa24183fac60b8e02a56690117790b0",
+        "bytes": 1557239,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:59.321559+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "9dcc0810ef4d914fdbc5fa3588cc23ed28e9848e",
+      "commit_sha": "9dcc0810ef4d914fdbc5fa3588cc23ed28e9848e",
+      "author_date": "2021-02-15T12:08:51Z",
+      "committer_date": "2021-02-15T12:08:51Z",
+      "snapshot_available_utc": "2021-02-15T12:08:51Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/9dcc0810ef4d914fdbc5fa3588cc23ed28e9848e",
+      "selected_target_count": 217,
+      "metadata": {
+        "path": "data/raw/mcp_round14/9dcc0810ef4d914fdbc5fa3588cc23ed28e9848e/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/9dcc0810ef4d914fdbc5fa3588cc23ed28e9848e/charting-m-matches.csv",
+        "sha256": "037ac66fc9383a5704a234acf762d1e5cc1cbf28f9db90a58ea11ed7606ee996",
+        "bytes": 455405,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:55.792207+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/9dcc0810ef4d914fdbc5fa3588cc23ed28e9848e/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/9dcc0810ef4d914fdbc5fa3588cc23ed28e9848e/charting-m-stats-ServeDirection.csv",
+        "sha256": "f09ea0c9acae242bc7f5491102cd4ff8536955dccbb856d59a18d88998f185ba",
+        "bytes": 1586222,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:57.282132+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "3f7e024f0dd14308944257df02bf9d03228613fa",
+      "commit_sha": "3f7e024f0dd14308944257df02bf9d03228613fa",
+      "author_date": "2021-03-16T10:42:58Z",
+      "committer_date": "2021-03-16T10:42:58Z",
+      "snapshot_available_utc": "2021-03-16T10:42:58Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/3f7e024f0dd14308944257df02bf9d03228613fa",
+      "selected_target_count": 52,
+      "metadata": {
+        "path": "data/raw/mcp_round14/3f7e024f0dd14308944257df02bf9d03228613fa/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/3f7e024f0dd14308944257df02bf9d03228613fa/charting-m-matches.csv",
+        "sha256": "e3dd5ee2e0e541cd0900a163c9fa4eb82c9168af447652c567dc378120771f01",
+        "bytes": 460418,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:56.907738+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/3f7e024f0dd14308944257df02bf9d03228613fa/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/3f7e024f0dd14308944257df02bf9d03228613fa/charting-m-stats-ServeDirection.csv",
+        "sha256": "fbe9c2b474ed7519fdf51d78df62105e3ea401971a9ef4dfd04daee97b4add87",
+        "bytes": 1603415,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:00.118586+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "4b5c343cd761675041ca2fad7ec8cbc27a22838b",
+      "commit_sha": "4b5c343cd761675041ca2fad7ec8cbc27a22838b",
+      "author_date": "2021-03-23T12:13:13Z",
+      "committer_date": "2021-03-23T12:13:13Z",
+      "snapshot_available_utc": "2021-03-23T12:13:13Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/4b5c343cd761675041ca2fad7ec8cbc27a22838b",
+      "selected_target_count": 227,
+      "metadata": {
+        "path": "data/raw/mcp_round14/4b5c343cd761675041ca2fad7ec8cbc27a22838b/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4b5c343cd761675041ca2fad7ec8cbc27a22838b/charting-m-matches.csv",
+        "sha256": "ec37bf7ab54d4f4a301343bf00aeff2ef48192fb628e17e2937ddaf9e32106a4",
+        "bytes": 462023,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:57.788830+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/4b5c343cd761675041ca2fad7ec8cbc27a22838b/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/4b5c343cd761675041ca2fad7ec8cbc27a22838b/charting-m-stats-ServeDirection.csv",
+        "sha256": "d04c04e29bbf12bc61858652dee08a8355b944268a2136719b5aa608b1d32356",
+        "bytes": 1609114,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:58.403742+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "dec6ab16d30831e659a25f9ed754bdaf34b6598b",
+      "commit_sha": "dec6ab16d30831e659a25f9ed754bdaf34b6598b",
+      "author_date": "2021-04-17T11:50:24Z",
+      "committer_date": "2021-04-17T11:50:24Z",
+      "snapshot_available_utc": "2021-04-17T11:50:24Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/dec6ab16d30831e659a25f9ed754bdaf34b6598b",
+      "selected_target_count": 228,
+      "metadata": {
+        "path": "data/raw/mcp_round14/dec6ab16d30831e659a25f9ed754bdaf34b6598b/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/dec6ab16d30831e659a25f9ed754bdaf34b6598b/charting-m-matches.csv",
+        "sha256": "118a2b1072fe8235eca4bfd5f2c23265747179bdabb5c1ff55713f7866c670dd",
+        "bytes": 468983,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:58.866509+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/dec6ab16d30831e659a25f9ed754bdaf34b6598b/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/dec6ab16d30831e659a25f9ed754bdaf34b6598b/charting-m-stats-ServeDirection.csv",
+        "sha256": "e7a89e83f5ba070c8175e532b058b22b2b9b2a932841c794a6bd09f649321ca1",
+        "bytes": 1122041,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:59.459162+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "a0fdc7932d26538c65478312d21d6b9a7ccc1e53",
+      "commit_sha": "a0fdc7932d26538c65478312d21d6b9a7ccc1e53",
+      "author_date": "2021-05-15T11:59:13Z",
+      "committer_date": "2021-05-15T11:59:13Z",
+      "snapshot_available_utc": "2021-05-15T11:59:13Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/a0fdc7932d26538c65478312d21d6b9a7ccc1e53",
+      "selected_target_count": 260,
+      "metadata": {
+        "path": "data/raw/mcp_round14/a0fdc7932d26538c65478312d21d6b9a7ccc1e53/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/a0fdc7932d26538c65478312d21d6b9a7ccc1e53/charting-m-matches.csv",
+        "sha256": "ae3cdc2e967d4bd41a1997c47ea6604a734a3a931e8891db6d585eb1e46400db",
+        "bytes": 478583,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:56:59.755638+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/a0fdc7932d26538c65478312d21d6b9a7ccc1e53/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/a0fdc7932d26538c65478312d21d6b9a7ccc1e53/charting-m-stats-ServeDirection.csv",
+        "sha256": "087115250ee1cc0d506acd60f264a999ac133b064c4eae5a043abf33c9771e91",
+        "bytes": 1155120,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:00.999494+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "e00ed7e45b3c5e73a6083b19b4ff307b10d9152b",
+      "commit_sha": "e00ed7e45b3c5e73a6083b19b4ff307b10d9152b",
+      "author_date": "2021-06-15T09:29:53Z",
+      "committer_date": "2021-06-15T09:29:53Z",
+      "snapshot_available_utc": "2021-06-15T09:29:53Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/e00ed7e45b3c5e73a6083b19b4ff307b10d9152b",
+      "selected_target_count": 154,
+      "metadata": {
+        "path": "data/raw/mcp_round14/e00ed7e45b3c5e73a6083b19b4ff307b10d9152b/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/e00ed7e45b3c5e73a6083b19b4ff307b10d9152b/charting-m-matches.csv",
+        "sha256": "f8fb1b402dae54e5f29c0fb8df25a87b035668625a2611c71de399896891ea8b",
+        "bytes": 482741,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:00.391020+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/e00ed7e45b3c5e73a6083b19b4ff307b10d9152b/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/e00ed7e45b3c5e73a6083b19b4ff307b10d9152b/charting-m-stats-ServeDirection.csv",
+        "sha256": "76659d49c5722e6ecfe3a3eec4cac0dd7848f9041b583944740b12663c8a3bb6",
+        "bytes": 1169327,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:00.944940+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "244d3d51e5c2a388d171d64a864e2c036aa48ada",
+      "commit_sha": "244d3d51e5c2a388d171d64a864e2c036aa48ada",
+      "author_date": "2021-07-01T10:54:58Z",
+      "committer_date": "2021-07-01T10:54:58Z",
+      "snapshot_available_utc": "2021-07-01T10:54:58Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/244d3d51e5c2a388d171d64a864e2c036aa48ada",
+      "selected_target_count": 98,
+      "metadata": {
+        "path": "data/raw/mcp_round14/244d3d51e5c2a388d171d64a864e2c036aa48ada/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/244d3d51e5c2a388d171d64a864e2c036aa48ada/charting-m-matches.csv",
+        "sha256": "34a403867bce2007762d6ec5292f1ff9c2b3872241351a9472c0685bf56bcb82",
+        "bytes": 484288,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:00.587108+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/244d3d51e5c2a388d171d64a864e2c036aa48ada/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/244d3d51e5c2a388d171d64a864e2c036aa48ada/charting-m-stats-ServeDirection.csv",
+        "sha256": "be178a026c759b22cf4a7d8c8ec8ccbe22a3962e9a41f52acc9d65498c6b0147",
+        "bytes": 1174624,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:02.374122+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "cd2087a38a2b33f5c547a052e9f8503ef33da30d",
+      "commit_sha": "cd2087a38a2b33f5c547a052e9f8503ef33da30d",
+      "author_date": "2021-07-15T08:17:30Z",
+      "committer_date": "2021-07-15T08:17:30Z",
+      "snapshot_available_utc": "2021-07-15T08:17:30Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/cd2087a38a2b33f5c547a052e9f8503ef33da30d",
+      "selected_target_count": 270,
+      "metadata": {
+        "path": "data/raw/mcp_round14/cd2087a38a2b33f5c547a052e9f8503ef33da30d/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/cd2087a38a2b33f5c547a052e9f8503ef33da30d/charting-m-matches.csv",
+        "sha256": "4aad00f2c068f391f82b9b7e782276d2f0aa5132a924ec14558598c4080aa1a7",
+        "bytes": 485878,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:00.583784+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/cd2087a38a2b33f5c547a052e9f8503ef33da30d/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/cd2087a38a2b33f5c547a052e9f8503ef33da30d/charting-m-stats-ServeDirection.csv",
+        "sha256": "4c2a8ce144308aaa9737522681132d7bec78ee9a3a68598f9eceafcf6e4dba72",
+        "bytes": 1180205,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:01.329100+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "7917f688f66890f41894906fbe86bd4e4eeff0b1",
+      "commit_sha": "7917f688f66890f41894906fbe86bd4e4eeff0b1",
+      "author_date": "2021-08-15T10:40:46Z",
+      "committer_date": "2021-08-15T10:40:46Z",
+      "snapshot_available_utc": "2021-08-15T10:40:46Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/7917f688f66890f41894906fbe86bd4e4eeff0b1",
+      "selected_target_count": 199,
+      "metadata": {
+        "path": "data/raw/mcp_round14/7917f688f66890f41894906fbe86bd4e4eeff0b1/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/7917f688f66890f41894906fbe86bd4e4eeff0b1/charting-m-matches.csv",
+        "sha256": "7a4ad8f8aabf124d3839e0c4b5dcf8dcb6013a71487a9a289921dcfcf32b1552",
+        "bytes": 490529,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:01.575614+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/7917f688f66890f41894906fbe86bd4e4eeff0b1/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/7917f688f66890f41894906fbe86bd4e4eeff0b1/charting-m-stats-ServeDirection.csv",
+        "sha256": "be2389da860240f3f52e97e155bae7e8407bb0f5429af872d00eeceed5106ab9",
+        "bytes": 1196521,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:02.168710+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "a88ca33d5a2fd87d8a9dd31cfbaea235a2fdbad7",
+      "commit_sha": "a88ca33d5a2fd87d8a9dd31cfbaea235a2fdbad7",
+      "author_date": "2021-09-16T07:41:08Z",
+      "committer_date": "2021-09-16T07:41:08Z",
+      "snapshot_available_utc": "2021-09-16T07:41:08Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/a88ca33d5a2fd87d8a9dd31cfbaea235a2fdbad7",
+      "selected_target_count": 164,
+      "metadata": {
+        "path": "data/raw/mcp_round14/a88ca33d5a2fd87d8a9dd31cfbaea235a2fdbad7/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/a88ca33d5a2fd87d8a9dd31cfbaea235a2fdbad7/charting-m-matches.csv",
+        "sha256": "43347a2b3a600cfea54ee6ad1fc7a2af5934f8f03302ff522f74f2d0151d8664",
+        "bytes": 497556,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:01.601664+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/a88ca33d5a2fd87d8a9dd31cfbaea235a2fdbad7/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/a88ca33d5a2fd87d8a9dd31cfbaea235a2fdbad7/charting-m-stats-ServeDirection.csv",
+        "sha256": "dcfde42fccf7ca175ea08936610171748ff1ba0f8a66ce31c27427216a05ecb5",
+        "bytes": 1220619,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:05.217708+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "e5940d797864ded7586c29c7dd7329d603b566cf",
+      "commit_sha": "e5940d797864ded7586c29c7dd7329d603b566cf",
+      "author_date": "2021-10-15T10:01:05Z",
+      "committer_date": "2021-10-15T10:01:05Z",
+      "snapshot_available_utc": "2021-10-15T10:01:05Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/e5940d797864ded7586c29c7dd7329d603b566cf",
+      "selected_target_count": 26,
+      "metadata": {
+        "path": "data/raw/mcp_round14/e5940d797864ded7586c29c7dd7329d603b566cf/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/e5940d797864ded7586c29c7dd7329d603b566cf/charting-m-matches.csv",
+        "sha256": "f48c2c5696d26935c89c9a69dcc66999d2f3fe215503b39c136ab34b869c66ad",
+        "bytes": 501689,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:01.885346+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/e5940d797864ded7586c29c7dd7329d603b566cf/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/e5940d797864ded7586c29c7dd7329d603b566cf/charting-m-stats-ServeDirection.csv",
+        "sha256": "5df52a6fbc2c8cdc8eec091564376d05d214089c8c701ce5a0461d4e7f2a1b62",
+        "bytes": 1234670,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:02.429509+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "79fc7a739c77e7d2897ad161626b00baedf3139b",
+      "commit_sha": "79fc7a739c77e7d2897ad161626b00baedf3139b",
+      "author_date": "2021-11-14T23:15:55Z",
+      "committer_date": "2021-11-14T23:15:55Z",
+      "snapshot_available_utc": "2021-11-14T23:15:55Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/79fc7a739c77e7d2897ad161626b00baedf3139b",
+      "selected_target_count": 51,
+      "metadata": {
+        "path": "data/raw/mcp_round14/79fc7a739c77e7d2897ad161626b00baedf3139b/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/79fc7a739c77e7d2897ad161626b00baedf3139b/charting-m-matches.csv",
+        "sha256": "d9e40e4ae7900913a1d3faf435fcc6c3bac3648b6b543758f4a0fe0c0920725d",
+        "bytes": 507491,
+        "status": "present"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/79fc7a739c77e7d2897ad161626b00baedf3139b/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/79fc7a739c77e7d2897ad161626b00baedf3139b/charting-m-stats-ServeDirection.csv",
+        "sha256": "0fc29dd6971fef24c0fa0a8189d74a1a65bc18f8b2606b1d9848ca33b40d0cb6",
+        "bytes": 1250604,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:03.260679+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "5ecb4f51f4a3b2b84c8848254d194fb5429a7b00",
+      "commit_sha": "5ecb4f51f4a3b2b84c8848254d194fb5429a7b00",
+      "author_date": "2021-12-16T08:36:25Z",
+      "committer_date": "2021-12-16T08:36:25Z",
+      "snapshot_available_utc": "2021-12-16T08:36:25Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/5ecb4f51f4a3b2b84c8848254d194fb5429a7b00",
+      "selected_target_count": 255,
+      "metadata": {
+        "path": "data/raw/mcp_round14/5ecb4f51f4a3b2b84c8848254d194fb5429a7b00/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/5ecb4f51f4a3b2b84c8848254d194fb5429a7b00/charting-m-matches.csv",
+        "sha256": "2a54d49a0620eb123a8a06f26bfb2c1bcbc628038228a3aafabbff6f150c256a",
+        "bytes": 510913,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:03.955556+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/5ecb4f51f4a3b2b84c8848254d194fb5429a7b00/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/5ecb4f51f4a3b2b84c8848254d194fb5429a7b00/charting-m-stats-ServeDirection.csv",
+        "sha256": "0df0367729f52fd9ea553f3f167ed78625bffd60fc88cf9820f481062e7c5ceb",
+        "bytes": 1262873,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:04.629955+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "2a53179d70c82b23484b6bb3a134f2c80300468d",
+      "commit_sha": "2a53179d70c82b23484b6bb3a134f2c80300468d",
+      "author_date": "2022-01-15T11:32:18Z",
+      "committer_date": "2022-01-15T11:32:18Z",
+      "snapshot_available_utc": "2022-01-15T11:32:18Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/2a53179d70c82b23484b6bb3a134f2c80300468d",
+      "selected_target_count": 371,
+      "metadata": {
+        "path": "data/raw/mcp_round14/2a53179d70c82b23484b6bb3a134f2c80300468d/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/2a53179d70c82b23484b6bb3a134f2c80300468d/charting-m-matches.csv",
+        "sha256": "3d556a82c790d1d6c2182b27efe22df6e9135d47e5a16c58468c239dd4be5a86",
+        "bytes": 514660,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:03.374111+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/2a53179d70c82b23484b6bb3a134f2c80300468d/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/2a53179d70c82b23484b6bb3a134f2c80300468d/charting-m-stats-ServeDirection.csv",
+        "sha256": "9410f8d521a532bebcbfb9fefc54c51e7d6dba1d037397170e3d626d13df0f66",
+        "bytes": 1275266,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:05.594295+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "f82e786a931a1ed5b4fcb52a1abb172d90493efd",
+      "commit_sha": "f82e786a931a1ed5b4fcb52a1abb172d90493efd",
+      "author_date": "2022-02-15T10:33:00Z",
+      "committer_date": "2022-02-15T10:33:00Z",
+      "snapshot_available_utc": "2022-02-15T10:33:00Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/f82e786a931a1ed5b4fcb52a1abb172d90493efd",
+      "selected_target_count": 145,
+      "metadata": {
+        "path": "data/raw/mcp_round14/f82e786a931a1ed5b4fcb52a1abb172d90493efd/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/f82e786a931a1ed5b4fcb52a1abb172d90493efd/charting-m-matches.csv",
+        "sha256": "37e6d16f930e4c3040bd040334d39d406710ae74589293e25418a1d267649679",
+        "bytes": 520723,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:03.715590+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/f82e786a931a1ed5b4fcb52a1abb172d90493efd/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/f82e786a931a1ed5b4fcb52a1abb172d90493efd/charting-m-stats-ServeDirection.csv",
+        "sha256": "f10f387f9e8cc0fe0feeb7cdee05984151d4d25dbf4037a8ec2dd7d5273c1e40",
+        "bytes": 1295943,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:04.521454+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "a216edcdb3f984678c1defbb88f83a07f394fe19",
+      "commit_sha": "a216edcdb3f984678c1defbb88f83a07f394fe19",
+      "author_date": "2022-03-15T11:43:28Z",
+      "committer_date": "2022-03-15T11:43:28Z",
+      "snapshot_available_utc": "2022-03-15T11:43:28Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/a216edcdb3f984678c1defbb88f83a07f394fe19",
+      "selected_target_count": 229,
+      "metadata": {
+        "path": "data/raw/mcp_round14/a216edcdb3f984678c1defbb88f83a07f394fe19/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/a216edcdb3f984678c1defbb88f83a07f394fe19/charting-m-matches.csv",
+        "sha256": "139231dd2a489ebdfc0791de61120a71c74be034c9d746e19e083470ae29a4db",
+        "bytes": 526964,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:05.062583+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/a216edcdb3f984678c1defbb88f83a07f394fe19/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/a216edcdb3f984678c1defbb88f83a07f394fe19/charting-m-stats-ServeDirection.csv",
+        "sha256": "27d9cbdb7ba2aebbc5283427cd71aaf20876c4ac6bce3f58e2f904e9c03ff761",
+        "bytes": 1316592,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:05.812030+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "8557dffe3ff97d7a289c0dd8b3c8b667787fc0d1",
+      "commit_sha": "8557dffe3ff97d7a289c0dd8b3c8b667787fc0d1",
+      "author_date": "2022-04-15T17:46:51Z",
+      "committer_date": "2022-04-15T17:46:51Z",
+      "snapshot_available_utc": "2022-04-15T17:46:51Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/8557dffe3ff97d7a289c0dd8b3c8b667787fc0d1",
+      "selected_target_count": 231,
+      "metadata": {
+        "path": "data/raw/mcp_round14/8557dffe3ff97d7a289c0dd8b3c8b667787fc0d1/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/8557dffe3ff97d7a289c0dd8b3c8b667787fc0d1/charting-m-matches.csv",
+        "sha256": "99c5eaaea2a815a26d039db03146dacf4d382f827d03d106e44cb0013ff55492",
+        "bytes": 534720,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:05.294111+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/8557dffe3ff97d7a289c0dd8b3c8b667787fc0d1/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/8557dffe3ff97d7a289c0dd8b3c8b667787fc0d1/charting-m-stats-ServeDirection.csv",
+        "sha256": "edd3903dbf23fe47e7faa9adb896f7fa334381e7687c7fe9fcfaa800ba0a678b",
+        "bytes": 1342135,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:06.024218+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "18c2022073800d71d31f99ace48819ad5067f1f6",
+      "commit_sha": "18c2022073800d71d31f99ace48819ad5067f1f6",
+      "author_date": "2022-05-15T08:36:19Z",
+      "committer_date": "2022-05-15T08:36:19Z",
+      "snapshot_available_utc": "2022-05-15T08:36:19Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/18c2022073800d71d31f99ace48819ad5067f1f6",
+      "selected_target_count": 284,
+      "metadata": {
+        "path": "data/raw/mcp_round14/18c2022073800d71d31f99ace48819ad5067f1f6/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/18c2022073800d71d31f99ace48819ad5067f1f6/charting-m-matches.csv",
+        "sha256": "2bcfbdd747b84bdeaf1a61b0de810ef5f3ba99de2ab87c1b0892b857422ce342",
+        "bytes": 542485,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:05.608618+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/18c2022073800d71d31f99ace48819ad5067f1f6/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/18c2022073800d71d31f99ace48819ad5067f1f6/charting-m-stats-ServeDirection.csv",
+        "sha256": "2e1cbb6e0982d8623ce13115eeb04cf813317bc3270f8d67f975e6392d770100",
+        "bytes": 1365632,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:07.622591+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "ebe36916a5ef9acba51d495f224d5b4d2aa825e1",
+      "commit_sha": "ebe36916a5ef9acba51d495f224d5b4d2aa825e1",
+      "author_date": "2022-06-15T09:42:03Z",
+      "committer_date": "2022-06-15T09:42:03Z",
+      "snapshot_available_utc": "2022-06-15T09:42:03Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/ebe36916a5ef9acba51d495f224d5b4d2aa825e1",
+      "selected_target_count": 258,
+      "metadata": {
+        "path": "data/raw/mcp_round14/ebe36916a5ef9acba51d495f224d5b4d2aa825e1/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/ebe36916a5ef9acba51d495f224d5b4d2aa825e1/charting-m-matches.csv",
+        "sha256": "5768ccae181fbc80f4ff1785166da8c0d3d02742ca58c02359452e382c0f6614",
+        "bytes": 551693,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:06.322892+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/ebe36916a5ef9acba51d495f224d5b4d2aa825e1/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/ebe36916a5ef9acba51d495f224d5b4d2aa825e1/charting-m-stats-ServeDirection.csv",
+        "sha256": "09257dc7ae2e8b1d893444bdeb7410a832c72c06a2db0436755b0846923c0141",
+        "bytes": 1395344,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:07.115353+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "e058f9955cac2b8fc67b53329ee887b12469b159",
+      "commit_sha": "e058f9955cac2b8fc67b53329ee887b12469b159",
+      "author_date": "2022-07-16T18:14:47Z",
+      "committer_date": "2022-07-16T18:14:47Z",
+      "snapshot_available_utc": "2022-07-16T18:14:47Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/e058f9955cac2b8fc67b53329ee887b12469b159",
+      "selected_target_count": 704,
+      "metadata": {
+        "path": "data/raw/mcp_round14/e058f9955cac2b8fc67b53329ee887b12469b159/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/e058f9955cac2b8fc67b53329ee887b12469b159/charting-m-matches.csv",
+        "sha256": "3d5b9f3e95fcb58e281e9197e004b64a4071351584d9bf00e69d2a6d63cad195",
+        "bytes": 554857,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:06.415480+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/e058f9955cac2b8fc67b53329ee887b12469b159/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/e058f9955cac2b8fc67b53329ee887b12469b159/charting-m-stats-ServeDirection.csv",
+        "sha256": "c47b7dffb66f583168e8ae219c9f3793b87dfdfe51c254563de4b61b081891cc",
+        "bytes": 1407012,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:08.200279+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "433143ec2aabfffa30baf4d81f2ae20759b8f63a",
+      "commit_sha": "433143ec2aabfffa30baf4d81f2ae20759b8f63a",
+      "author_date": "2022-12-04T13:48:33Z",
+      "committer_date": "2022-12-04T13:48:33Z",
+      "snapshot_available_utc": "2022-12-04T13:48:33Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/433143ec2aabfffa30baf4d81f2ae20759b8f63a",
+      "selected_target_count": 1685,
+      "metadata": {
+        "path": "data/raw/mcp_round14/433143ec2aabfffa30baf4d81f2ae20759b8f63a/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/433143ec2aabfffa30baf4d81f2ae20759b8f63a/charting-m-matches.csv",
+        "sha256": "ee4dc4015e91a6d9cd46a1f70d2ef4abfba6dbba0c6acacbacb3bb8f41963336",
+        "bytes": 602535,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:06.478532+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/433143ec2aabfffa30baf4d81f2ae20759b8f63a/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/433143ec2aabfffa30baf4d81f2ae20759b8f63a/charting-m-stats-ServeDirection.csv",
+        "sha256": "8c1a4bd7dd64949869ba4dabe7ce2b2923b021c1ed5f1cec1e3b48ecf51025e0",
+        "bytes": 1543911,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:07.255429+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "159bd537355ff9d296af77f85c764017692bdf52",
+      "commit_sha": "159bd537355ff9d296af77f85c764017692bdf52",
+      "author_date": "2023-07-01T05:14:35Z",
+      "committer_date": "2023-07-01T05:14:35Z",
+      "snapshot_available_utc": "2023-07-01T05:14:35Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/159bd537355ff9d296af77f85c764017692bdf52",
+      "selected_target_count": 653,
+      "metadata": {
+        "path": "data/raw/mcp_round14/159bd537355ff9d296af77f85c764017692bdf52/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/159bd537355ff9d296af77f85c764017692bdf52/charting-m-matches.csv",
+        "sha256": "25fef17340bfc7cd22b31e145d389c7518c91f5cba43b143fd436472ff16dde6",
+        "bytes": 990905,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:07.882459+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/159bd537355ff9d296af77f85c764017692bdf52/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/159bd537355ff9d296af77f85c764017692bdf52/charting-m-stats-ServeDirection.csv",
+        "sha256": "94a3e1ff5c408253efba6e96e88b9e350370d3a555c0a28f5d3f6a42b027d9b0",
+        "bytes": 1586923,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:10.823276+00:00"
+      }
+    },
+    {
+      "snapshot_sha": "e5bf7a2bde0446798374584442ceeeae1e49a725",
+      "commit_sha": "e5bf7a2bde0446798374584442ceeeae1e49a725",
+      "author_date": "2023-09-11T10:48:29Z",
+      "committer_date": "2023-09-11T10:48:29Z",
+      "snapshot_available_utc": "2023-09-11T10:48:29Z",
+      "commit_url": "https://github.com/JeffSackmann/tennis_MatchChartingProject/commit/e5bf7a2bde0446798374584442ceeeae1e49a725",
+      "selected_target_count": 250,
+      "metadata": {
+        "path": "data/raw/mcp_round14/e5bf7a2bde0446798374584442ceeeae1e49a725/charting-m-matches.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/e5bf7a2bde0446798374584442ceeeae1e49a725/charting-m-matches.csv",
+        "sha256": "9a4336c3a7a53183ceb3ddf09867f151c460dd30ee03bd2fce1bb8fd5a2a664d",
+        "bytes": 724331,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:08.781533+00:00"
+      },
+      "serve_direction": {
+        "path": "data/raw/mcp_round14/e5bf7a2bde0446798374584442ceeeae1e49a725/charting-m-stats-ServeDirection.csv",
+        "url": "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/e5bf7a2bde0446798374584442ceeeae1e49a725/charting-m-stats-ServeDirection.csv",
+        "sha256": "9e56f14f2573899a75fa0927ce5a00ee2b810d1aa708c3cc93e803a2f7abff8e",
+        "bytes": 1041197,
+        "status": "present",
+        "retrieved_at_utc": "2026-11-29T01:57:09.355039+00:00"
+      }
+    }
+  ],
+  "target_rows": 36421,
+  "snapshots_selected_by_any_target": 49,
+  "input_sha256": {
+    "results/round3/development_targets.csv": "9bcb3ad4b0fbe745b23b776a750256f92ab9acc9fd1cb57aed0a16cef86435d2",
+    "data/processed/mens_singles_2006_2025.csv": "6bbd220cdc1a7bc90427f31fb897fd1a4314c2aa4b352f80385b91401fb20613"
+  },
+  "license": "MCP CC BY-NC-SA 4.0; retain Jeff Sackmann / Tennis Abstract attribution",
+  "models_fitted": 0,
+  "final_2024_2025_raw_opened": false,
+  "current_HEAD_or_point_files_read": false,
+  "event_identity_policy": {
+    "path": "data/manual/mcp_event_aliases_round14.json",
+    "sha256": "cffdbb5f84331b4ede3ee3abfb0d9a10d7fceae5a25910bd86f66b4f11830c51",
+    "application": "confirm only after unique pair/round/0..20d candidate; never disambiguate"
+  }
+}
