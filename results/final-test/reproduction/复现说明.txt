@@ -1,0 +1,17 @@
+CSE 158 ATP 冻结终测复现说明
+
+运行位置：macOS，新建工作目录，在其中解压本包为 reproduction/，并在相邻目录检出项目。需要 Python 3.12 和网络访问权限。
+使用新检出目录有助于逐文件核对原始发布归档。第 1–4 轮报告会重新生成 notebook 与 HTML。
+
+git clone --no-checkout https://github.com/Jerry-111/atp-match-prediction.git atp-match-prediction
+cd atp-match-prediction
+git fetch origin pull/5/head:pr-5
+git checkout --detach a28d85decd72b9f25cf263827178a8a0f3bd6ebb
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements-modeling.txt jupyterlab
+.venv/bin/python ../reproduction/reproduce.py
+
+reproduce.py 逐项检查原始数据分区、两份重建表的哈希、仓库测试、第 1–4 轮官方归档以及 2023 冻结推断。它只在这些核验完成后应用 evaluator.patch。脚本不训练模型。两次 pytest 均使用仓库默认测试环境。
+终测按每个不同的赛事开始日期处理一批比赛。每批只向历史特征函数提供截止日及以前的记录。允许同年既往比赛。目标赛事仅提供赛前静态元数据。程序生成所有预测后，评分阶段再单独按 ID 从原始文件读取胜者。
+最终产物写入相对于仓库的 ../finalrun/，其中 final_features.csv 包含 match_id 与 259 列冻结输入。最后用仓库的两条冻结推断 CLI 独立复算概率，再用 check_outputs.py 核对交付表、合并加权和 71 个截止日。
+audit/ 收录本次运行的逐日期截止审计、四轮冻结推断对照、静态字段检查及归档核验记录。
