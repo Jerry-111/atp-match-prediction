@@ -1,0 +1,21 @@
+{
+  "status": "awaiting_historical_utr",
+  "integration_prepared": true,
+  "real_utr_rows_loaded": 0,
+  "fit_calls": 0,
+  "final_test_evaluated": false,
+  "cohorts": {
+    "2021": 2388,
+    "2022": 2528,
+    "2023": 2588
+  },
+  "player_cutoff_requests": 15008,
+  "unique_players": 452,
+  "archived_input_sha256": {
+    "results/round3/development_targets.csv": "9bcb3ad4b0fbe745b23b776a750256f92ab9acc9fd1cb57aed0a16cef86435d2",
+    "results/round5/market/linked_matches.csv": "e4885dc5df1071537f1fb9a06b10cbb173e6d36d2c4c44f75a5439606ee0dd13",
+    "results/round4/oof_predictions.csv": "d8d6b70c777bd52f9d15ebdf39cbae1b9c4b10786702cab232eadff7f400d3b6",
+    "results/round4/validation_predictions.csv": "228ee3a0e2c628ffaaa98bea11026f015ec9d53ac6e560705947cc98ba079dac"
+  },
+  "note": "Requests are not rating observations. No UTR accuracy has been measured."
+}

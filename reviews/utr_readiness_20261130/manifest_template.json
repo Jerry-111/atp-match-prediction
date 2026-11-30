@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "ratings_csv_sha256": "",
+  "historical_as_published": false,
+  "identity_mapping_verified": false,
+  "permitted_use": "",
+  "sources": {
+    "SOURCE_ID": {
+      "url": "",
+      "availability_evidence": ""
+    }
+  }
+}

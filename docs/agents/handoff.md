@@ -1,5 +1,23 @@
 # Team handoff
 
+**Latest bounded follow-up — historical UTR integration (2026-11-30).** The
+user approved adding UTR, then clarified that no historical export/access
+channel is currently available. Branch `codex/utr-historical-inputs` adds an
+attested/hash-checked CSV importer, past-only official verified-singles rating
+matcher and a one-coefficient opening-odds correction runner. Fourteen tests
+pass, including temporal revisions, identity conflicts, missing-data fallback,
+A/B symmetry and synthetic chronological fits/disk reload. Preparation on the
+real fixed cohorts creates **15,008 player/cutoff requests for 452 players**
+across 7,504 development matches. These are requests, not UTR observations.
+**Real UTR rows and real-data fit calls remain zero; no UTR accuracy exists.**
+Use a suitable historical export with `scripts.check_utr`; do not backfill
+current scores or enable final tests. The adopted first comparison uses T-21
+UTR and fixed opening quotes, preserves all targets, and reports both full
+and covered cohorts without automatically adopting a model.
+[Source feasibility](../research/utr_feasibility_20261130.md) ·
+[Input contract and frozen comparison](../research/utr_integration_20261130.md) ·
+[Requests, templates and readiness](../../reviews/utr_readiness_20261130/README.md)
+
 **Idea to revisit — multiple bookmakers (2026-11-30).** The user asks whether
 more bookmaker quotes can be used. Existing data contain Pinnacle only. A new
 bounded provider-documentation check finds timestamped multi-book APIs, but
