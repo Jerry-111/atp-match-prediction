@@ -1,5 +1,141 @@
 # Team handoff
 
+**PR conflict resolution (2026-11-30).** PR #7 is already merged into main
+at `b576e58`; the conflicting open change was PR #8. Merge main into the
+adoption branch, retaining its 21-cell notebook organization and complete
+upstream Related Work discussion, then append our bookmaker/source section
+and keep the adopted-model introduction. All upstream code cells and saved
+outputs remain unchanged; the HTML is regenerated without execution.
+Upstream's separately produced evaluation artifacts are preserved verbatim,
+not inspected for model selection or rerun here. This clarifies the earlier
+"sealed" statements as the state of our adoption/replay, not a claim that the
+new upstream tree contains no separate final-evaluation artifacts. The adopted
+weights, manifest and development predictions are unchanged.
+
+**Current project choice, explicitly adopted by user (2026-11-30).** Use original
+R8 opening `history_linear_C0.03_alpha1`, C=.03/alpha=1, 1,760/2,588 (68.01%)
+on reused 2023 development data. The user chose this observed-accuracy candidate
+after the sensitivity discussion; alpha=.95 remains only a tied diagnostic.
+This supersedes "unselected" as its current project-use status, but does not
+rewrite its failure to pass the old development gate, worse earlier-year
+performance, or log-loss comparison. R4 stays the no-odds comparator/fallback.
+The [Git model package](../../models/adopted_opening_history/README.md) contains
+weights, schema, hashes and all saved predictions; replay checks all 2,588
+probabilities to 1e-12 and exact missing-price fallback without fitting.
+`analysis.ipynb` Related Work and `workbook.html` now distinguish Pinnacle and
+Marathonbet from Valuebetennis and Tennis API. Final years remain sealed.
+Publication branch: `codex/adopt-opening-history`; historical review below is retained.
+
+**Independent-review numerical replay (2026-11-30).** User supplied Claude's
+review of the earlier `56c0d62` snapshot. Replayed saved development probabilities:
+38/39 stated numerical acceptance checks agree; the 2013 rank percentage should
+round to 66.1%, not 66.2%. The 68.01% history candidate changes correct counts by
+−11/−39/+32 across 2021H2/2022/2023 (total −18), with worse log loss in all three.
+The R8 branch still retains raw opening odds; its pooled exploratory choice adds
+5 correct in 2023, whereas +32 is the post-hoc highest observation. Report
+same-year accuracy gains over ranking and loss gaps to opening odds alongside
+absolute scores. The open-ended 70% search remains stopped as decided on
+November 29; annual difficulty and selection uncertainty make a fixed percentage
+an unsuitable trigger for further tuning, not a proven performance ceiling.
+
+Six focused tests pass. No predictive model was fitted or changed; eight scalar
+retrospective diagnostic GLMs were fitted and are not adopted predictors.
+The review's favourite-bin rates and simulation tail did not fully reproduce;
+preserve those differences. Non-significance does not establish zero incremental
+information; expected market accuracy is not an upper bound; inferred tournament
+duration does not certify completion. Do not silently change the archived .5
+tie rule. No freshness experiment or final-year evaluation was executed in this
+replay. Preserve the later Marathon and sensitivity results below, which postdate
+Claude's snapshot. [Full response and reproduction](../../reviews/independent_review_20261130/README.md)
+· [Checks and hashes](../../reviews/independent_review_20261130/artifacts/verification.json)
+
+**Opening residual sensitivity (2026-11-30).** User asks about cherry-picking
+the 68.01% candidate. A bounded post-hoc scan of 21 residual strengths
+(.50–1.50, step .05), using saved forward predictions and every target, finds
+no higher 2023 accuracy: alpha .95 and 1.00 both yield 1,760/2,588. At .95,
+2023 log loss is .596011 versus .596723; 2022 correct is 1,704 versus 1,701.
+No new fits, subgroup selection, model replacement or final-test access.
+Both years, all settings, hashes and replay checks are saved in the
+[executed sensitivity notebook](../../reviews/opening_residual_sensitivity_20261130/analysis.ipynb).
+This is explicitly after inspecting 2023, not fresh validation evidence.
+
+**Multi-book fixed comparison completed (2026-11-30).** Branch
+`codex/multibook-identity-audit` acquires 11,845 development-only source rows
+using 25 filtered annual pages, plus one pagination probe and two identity-based
+odds checks. Cumulative free requests: 48; last reported remaining: 2. Canonical
+Marathon prices cover 2,302/2,388 (2021), 2,423/2,528 (2022), 2,456/2,588 (2023).
+Use source player IDs, never result-row positions, to orient prices. Snapshot
+times remain unknown: this is an **asynchronous archived-prematch diagnostic**,
+not an opening-time or synchronized-book comparison. The frozen equal-weight
+raw consensus scores 1,719/2,588 (66.42%) versus Pinnacle opening 1,728 (66.77%).
+One fixed-C coefficient on the Marathon-minus-opening logit difference, trained
+on prior-year saved out-of-fold base predictions, changes the old history
+candidate 1,760→1,752 (68.01→67.70%), while log loss improves .596723→.595752.
+Both additions also reduce 2022 accuracy. Preserve the old candidate, no further
+weight search or automatic adoption. Two new fits only; 33 focused tests and
+3 subtests pass; notebook executed; exact missing fallback and disk reload
+verified. Raw responses and third-party price table remain local; no credential
+stored in Git. Final 2024–2025 test remains sealed. If continuing this route,
+obtain verified common-cutoff quotes before claiming a multi-book timing gain.
+[Full results and reproducibility](../../reviews/multibook_archive_20261130/README.md)
+
+**Multi-book access verified (2026-11-30).** User supplied a RapidAPI credential;
+it was used only in local process memory and is not stored in code, reports or
+Git. All 18 planned history requests succeeded: 16 nonempty, 15 with both
+Pinnacle and Marathonbet in at least one source group; 994/1,107 quote records.
+The collector now handles both flat and keyed responses. Its original summary
+mislabelled flat market names as match IDs; corrected analysis preserves raw
+responses and explicitly leaves identity/orientation unverified. Two metadata
+checks bring the request total to 20 (one HTTP 400, one successful 264-row day
+response); the last response reported 30 of the free 50 requests remaining.
+No fit, score improvement or final-test opening. 21 focused tests pass.
+Next: source player/event mapping, quote-side and timestamp verification, then
+a quota-bounded acquisition plan for the full cohort. Do not train on unverified
+name-pair probes or request that the user paste a key in chat.
+[Actual response hashes, coverage and limitations](../../reviews/multibook_source_20261130/actual_probe_analysis.json)
+
+**Latest bounded follow-up — historical UTR integration (2026-11-30).** The
+user approved adding UTR, then clarified that no historical export/access
+channel is currently available. Branch `codex/utr-historical-inputs` adds an
+attested/hash-checked CSV importer, past-only official verified-singles rating
+matcher and a one-coefficient opening-odds correction runner. Fourteen tests
+pass, including temporal revisions, identity conflicts, missing-data fallback,
+A/B symmetry and synthetic chronological fits/disk reload. Preparation on the
+real fixed cohorts creates **15,008 player/cutoff requests for 452 players**
+across 7,504 development matches. These are requests, not UTR observations.
+**Real UTR rows and real-data fit calls remain zero; no UTR accuracy exists.**
+Use a suitable historical export with `scripts.check_utr`; do not backfill
+current scores or enable final tests. The adopted first comparison uses T-21
+UTR and fixed opening quotes, preserves all targets, and reports both full
+and covered cohorts without automatically adopting a model.
+[Source feasibility](../research/utr_feasibility_20261130.md) ·
+[Input contract and frozen comparison](../research/utr_integration_20261130.md) ·
+[Requests, templates and readiness](../../reviews/utr_readiness_20261130/README.md)
+
+**Idea to revisit — multiple bookmakers (2026-11-30).** The user asks whether
+more bookmaker quotes can be used. Existing data contain Pinnacle only. A new
+bounded provider-documentation check finds timestamped multi-book APIs, but
+full 2021–2023 ATP coverage/access is unresolved: The Odds API lists only Slams
+for those years and requires paid historical access; Tennis API documents
+Pinnacle/Marathon history without establishing the required coverage. No data
+purchase or new fit occurred. Compare synchronized single-book/multi-book
+probabilities before adding disagreement features, retain missing rows, and
+keep final tests sealed. [Evidence, design and limitations](../research/multibook_feasibility_20261130.md)
+
+**Latest bounded follow-up — explicit surface (2026-11-30).** The user then
+requested adding the current match surface explicitly to opening odds plus
+history. Branch `codex/explicit-surface-market` adds Clay/Grass interactions
+with the existing 190 odd predictors (380 added terms, Hard reference), with
+fixed C=.03/alpha=1 and the archived masks. Six fits reproduce the original
+control exactly. In 2023, correct counts fall **1,760→1,691 / 2,588**, loss
+**.596723→.622469**; in 2022 they fall **1,701→1,659 / 2,528**. This specific
+representation is not adopted; no further search or final-test opening was
+performed. Saved models, predictions, checks and notebook are in the
+[surface comparison](../../reviews/explicit_surface_20261130/README.md).
+The earlier archive remains unchanged; this local follow-up is outside its
+manifest. This is explicit conditioning of existing surface information, not
+a new external source, and does not establish that surface is generally useless.
+
 **Current focus — completed bounded market-baseline replay (2026-11-30).** After the archive, the user asked to try the rule associated with 68.83%. Rebuilding probabilities from the pinned opening odds confirms that this is its **2022** score, compared with R4's 67.13% on the same 2,528 rows. On the same full 2,588 rows in **2023**, opening odds score **66.77% / loss .591583**, versus R4 **65.53% / .609407**; the saved opening-plus-history candidate reproduces **68.01% / .596723**. Both years' raw odds beat R4 in accuracy and loss in these existing comparisons. The raw odds rule was already the retained market-branch baseline; it was not rejected. R4 is the retained **pure-history** recommendation, not an all-information champion. [Replay, exact counts and limitations](../../reviews/market_baseline_20261130/README.md)
 
 The user's new instruction authorizes this bounded replay, not an open-ended search or automatic final-test unsealing. No new estimator was fitted and no 2024–2025 outcome was read. Explicitly retain R4, the raw opening-odds rule and the frozen opening-plus-history candidate for the next evaluator's declared comparison; fix that list and all parameters before opening final scores. The earlier 70% objective was not achieved, and the user subsequently cleared the automatic goal. [All-round index](../experiments-index.md) · [Archive/downloads](../archive/README.md) · [Market replay PR #7](https://github.com/Jerry-111/atp-match-prediction/pull/7) · [Merged archive PR #5](https://github.com/Jerry-111/atp-match-prediction/pull/5) · [Reproduction](../modeling.md)

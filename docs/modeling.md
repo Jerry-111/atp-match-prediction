@@ -1,5 +1,11 @@
 # Strong-model validation protocol
 
+**Current project-use decision (2026-11-30):** the user adopts the original R8
+opening/history candidate `history_linear_C0.03_alpha1`, C=.03/alpha=1.
+[Load the committed model and reproduce the 68.01% development result](../models/adopted_opening_history/README.md).
+This is a post-hoc choice after viewing 2023, not a retroactive change to the
+old selection gates documented below. No new fit or final-test evaluation.
+
 
 **Archive status (2026-11-29):** optimization stopped at the user's request after Round 15. Existing saved models, matrices and predictions can now be obtained from the [complete archive](archive/README.md); see the [all-round index](experiments-index.md) for results. The commands below document reproduction of historical experiments, not an active training job or permission to open the sealed final test.
 

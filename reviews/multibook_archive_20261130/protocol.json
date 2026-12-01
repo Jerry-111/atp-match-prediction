@@ -1,0 +1,13 @@
+{
+  "status": "Frozen before new scores; exploratory, no automatic adoption",
+  "information_condition": "Asynchronous archived prematch prices. Marathon snapshot time unknown; neither opening nor synchronized multi-book performance is established.",
+  "source": "2021–2023 filtered results pages, Marathon odd1/odd2, 2 identity-based odds endpoint checks",
+  "cohorts": {"2021": 2388, "2022": 2528, "2023": 2588},
+  "final_holdout": "2024–2025 closed",
+  "raw_controls": ["Pinnacle opening with existing R4 fallback", "Pinnacle latest with existing fallback", "Marathon archived with Pinnacle opening then R4 fallback", "Equal mean of individually devigged Pinnacle opening and Marathon, only where both exist"],
+  "learned_control": "Existing history_linear_C0.03_alpha1 opening candidate; no refit or selection of this base",
+  "new_model": "One coefficient: logit(base) + beta * standardized(logit(Marathon)-logit(Pinnacle opening)); C=.03, no intercept, train-only RMS scale and clipping at +-8. Only both-book rows affect fitting; missing either book preserves exact base.",
+  "fit_schedule": ["2021 saved out-of-fold base predictions to 2022 full cohort", "2021–2022 saved out-of-fold base predictions to 2023 full cohort"],
+  "evaluation": "Shared scorer; accuracy, log loss, Brier, both-book coverage and paired win/loss counts. No tuning after viewing scores.",
+  "limitation": "2023 reused exploratory data; archived snapshots cannot prove a gain at a common decision time. Preserve negative results. Do not replace the existing model."
+}

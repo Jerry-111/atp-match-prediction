@@ -63,6 +63,7 @@ results/round15/**/inference_predictions.csv
 __pycache__/
 .ipynb_checkpoints/
 data/raw/
+reviews/multibook_archive_20261130/linked_matches.csv
 data/processed/*
 !data/processed/mens_singles_2006_2025.csv
 !data/processed/model_input.csv

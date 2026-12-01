@@ -1,0 +1,108 @@
+{
+  "protocol": {
+    "status": "Frozen before new scores; exploratory, no automatic adoption",
+    "information_condition": "Asynchronous archived prematch prices. Marathon snapshot time unknown; neither opening nor synchronized multi-book performance is established.",
+    "source": "2021\u20132023 filtered results pages, Marathon odd1/odd2, 2 identity-based odds endpoint checks",
+    "cohorts": {
+      "2021": 2388,
+      "2022": 2528,
+      "2023": 2588
+    },
+    "final_holdout": "2024\u20132025 closed",
+    "raw_controls": [
+      "Pinnacle opening with existing R4 fallback",
+      "Pinnacle latest with existing fallback",
+      "Marathon archived with Pinnacle opening then R4 fallback",
+      "Equal mean of individually devigged Pinnacle opening and Marathon, only where both exist"
+    ],
+    "learned_control": "Existing history_linear_C0.03_alpha1 opening candidate; no refit or selection of this base",
+    "new_model": "One coefficient: logit(base) + beta * standardized(logit(Marathon)-logit(Pinnacle opening)); C=.03, no intercept, train-only RMS scale and clipping at +-8. Only both-book rows affect fitting; missing either book preserves exact base.",
+    "fit_schedule": [
+      "2021 saved out-of-fold base predictions to 2022 full cohort",
+      "2021\u20132022 saved out-of-fold base predictions to 2023 full cohort"
+    ],
+    "evaluation": "Shared scorer; accuracy, log loss, Brier, both-book coverage and paired win/loss counts. No tuning after viewing scores.",
+    "limitation": "2023 reused exploratory data; archived snapshots cannot prove a gain at a common decision time. Preserve negative results. Do not replace the existing model."
+  },
+  "source_hashes": {
+    "reviews/multibook_archive_20261130/protocol.json": "d590787d926a230201cf2b04777375eda6e032b416a80b879dc6402689b2e2e9",
+    "reviews/multibook_archive_20261130/linked_matches.csv": "694d2ad3e18095054c84bcc256a3c058e355b7895bdd9f20efd7182a6ade508c",
+    "reviews/multibook_archive_20261130/linkage_audit.json": "61a2e9cc0907ea3683032f7a3c52db6b32cc07f3ded07affe544ea531e7f2982",
+    "results/round8/market_residual/opening/oof_predictions.csv": "6383e44775a81545bc5eafe4171b4c3bf7959e72a77b926c17d25b2dfd27a013",
+    "results/round8/market_residual/latest/oof_predictions.csv": "da96e8ea1c67f6bd72fe27d5138ac9c78bf49b671b889b7a2a76c08442acd28a",
+    "results/round8/market_residual/opening/validation_predictions.csv": "c6822cef144c20f0fe3f67940a7b627333e3900f8f4672d4f7f13f3788e7a65c",
+    "results/round8/market_residual/latest/validation_predictions.csv": "d5d342861485f7e5fbd71b9940619eacda735d495ec5f96e2b388c7c0ad72d51",
+    "results/round5/market/linked_matches.csv": "e4885dc5df1071537f1fb9a06b10cbb173e6d36d2c4c44f75a5439606ee0dd13"
+  },
+  "endpoint_checks": [
+    {
+      "match_id": "2021-429:3",
+      "source_match_key": "13674-7806-16946-4",
+      "verified": true,
+      "sha256": "fa7bf7b5a48f64afa58fc219a087c43e2831953a63cd650696fa16c1c8b318bc"
+    },
+    {
+      "match_id": "2023-500:6",
+      "source_match_key": "31392-18524-18436-4",
+      "verified": true,
+      "sha256": "77705bd7a1b10dc1320abc18e82125e7d8eac2dfe53a250ef6905667d3e9ad4e"
+    }
+  ],
+  "paired": [
+    {
+      "season": 2022,
+      "candidate": "equal_consensus",
+      "control": "pinnacle_opening",
+      "gains": 7,
+      "losses": 12
+    },
+    {
+      "season": 2022,
+      "candidate": "archive_correction",
+      "control": "base",
+      "gains": 10,
+      "losses": 12
+    },
+    {
+      "season": 2023,
+      "candidate": "equal_consensus",
+      "control": "pinnacle_opening",
+      "gains": 8,
+      "losses": 17
+    },
+    {
+      "season": 2023,
+      "candidate": "archive_correction",
+      "control": "base",
+      "gains": 15,
+      "losses": 23
+    }
+  ],
+  "models": {
+    "2022": {
+      "beta": -0.06695960342659521,
+      "scale": 0.14773754503565328,
+      "C": 0.03,
+      "train_rows": 882,
+      "train_seasons": [
+        2021
+      ],
+      "evaluation_year": 2022
+    },
+    "2023": {
+      "beta": -0.07380769227243686,
+      "scale": 0.14188100431054074,
+      "C": 0.03,
+      "train_rows": 3302,
+      "train_seasons": [
+        2021,
+        2022
+      ],
+      "evaluation_year": 2023
+    }
+  },
+  "fit_count": 2,
+  "final_holdout_opened": false,
+  "exact_missing_fallback": true,
+  "exact_model_reload": true
+}

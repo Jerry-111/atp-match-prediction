@@ -1,5 +1,18 @@
 # Can match history improve on ATP rankings?
 
+**Current project model — adopted by the user on 2026-11-30:** Pinnacle opening
+odds + historical correction, **`history_linear_C0.03_alpha1`** (C=.03, alpha=1).
+It scores **1,760/2,588 = 68.01%** on the repeatedly used 2023 development cohort.
+The [model weights, manifest, predictions and loading instructions](models/adopted_opening_history/README.md)
+are committed directly to Git. This is an explicit post-hoc project choice, not
+an independent test result or a change to the historical selection records.
+Raw opening odds and R4 remain comparators; R4 supplies missing-price fallback.
+The adoption replay uses only 2023; separately produced upstream evaluation
+material is preserved without rerunning it or retuning this model. Pinnacle,
+Marathonbet and their data sources are now
+documented in the notebook's [Related Work](analysis.ipynb) and [HTML report](workbook.html).
+The dated experiment entries below preserve their original decisions.
+
 **Experiment archive — closed at the user's request on 2026-11-29.** All fifteen completed rounds are indexed in [the experiment catalog](docs/experiments-index.md), including negative results and saved failures. The formal history recommendation remains R4; the best development-frozen pure-history accuracy exploration is **1,715/2,588 (66.27%)**. The 70% objective was not reached. No further experiment is running, and 2024–2025 remain sealed. [All results and model downloads](docs/archive/README.md) · [GitHub Release](https://github.com/Will7480/atp-match-prediction/releases/tag/experiments-r1-r15-2026-11-29) · [PR #5](https://github.com/Jerry-111/atp-match-prediction/pull/5)
 
 **Market clarification (2026-11-30).** A fresh replay of the archived decimal opening odds confirms 68.83% in 2022 and **66.77% in 2023**, compared with R4's 67.13% and 65.53% on the same respective cohorts. Raw opening odds improve both accuracy and log loss in these existing comparisons and are already the retained market-branch baseline. R4 is the pure-history recommendation, not a winner over all information conditions. [Recomputed comparisons](reviews/market_baseline_20261130/README.md) · [Updated teammate handoff](docs/agents/handoff-message.zh.md). No new training or final-test evaluation was performed.

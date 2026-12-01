@@ -1,0 +1,325 @@
+{
+  "status": "real_quotes_acquired_identity_timing_not_ready",
+  "requests": 18,
+  "nonempty_queries": 16,
+  "queries_with_both_books": 15,
+  "quote_records": {
+    "Pinnacle": 994,
+    "Marathonbet": 1107
+  },
+  "new_models_fitted": 0,
+  "final_test_evaluated": false,
+  "initial_summary_correction": "Initial source_match_keys field counted top-level market names in flat responses. Raw responses are unchanged. This analysis handles flat and keyed shapes; no identity has been certified.",
+  "executed_runner_sha256": "15f5c187025d68f6d7ebf6b14fd7eeffd4abe3169551cca47ac84f7496cfa2d3",
+  "corrected_runner_sha256": "a27d0e6f50cd9338c581212645ed9cd729670d6fc8b656c59035bdfdd1f561a3",
+  "probes": [
+    {
+      "probe": 0,
+      "match_id": "2021-429:3",
+      "season": 2021,
+      "surface": "Hard",
+      "response_sha256": "adc8b24bab77c7a39ad00a7b001600cbf9f8138225f29a01e6c42459465de83c",
+      "shape": "flat",
+      "source_groups": 1,
+      "source_match_keys": [],
+      "quote_counts": {
+        "Pinnacle": 14,
+        "Marathonbet": 37
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 1,
+      "match_id": "2021-7480:1",
+      "season": 2021,
+      "surface": "Hard",
+      "response_sha256": "7e06ae03da7a4bee6150b8477aa5420e7e4d2342a49525a05c0e1ccb191bc760",
+      "shape": "flat",
+      "source_groups": 1,
+      "source_match_keys": [],
+      "quote_counts": {
+        "Pinnacle": 30,
+        "Marathonbet": 21
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 2,
+      "match_id": "2021-425:18",
+      "season": 2021,
+      "surface": "Clay",
+      "response_sha256": "7990e5dee4314733b287f2880b0ef1c519c73c72b1f27a187ace2041850d9818",
+      "shape": "flat",
+      "source_groups": 1,
+      "source_match_keys": [],
+      "quote_counts": {
+        "Pinnacle": 88,
+        "Marathonbet": 99
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 3,
+      "match_id": "2021-9510:5",
+      "season": 2021,
+      "surface": "Clay",
+      "response_sha256": "2221ce8cb085c42beed5a936f99bfc711fe4e0df098e3486758ccf53aebd6852",
+      "shape": "flat",
+      "source_groups": 1,
+      "source_match_keys": [],
+      "quote_counts": {
+        "Pinnacle": 70,
+        "Marathonbet": 220
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 4,
+      "match_id": "2021-540:41",
+      "season": 2021,
+      "surface": "Grass",
+      "response_sha256": "7e987891b56d43c5bc19da359499d1244c63b664c067aa2e842c88932d0f43e0",
+      "shape": "flat",
+      "source_groups": 1,
+      "source_match_keys": [],
+      "quote_counts": {
+        "Pinnacle": 97,
+        "Marathonbet": 96
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 5,
+      "match_id": "2021-8994:20",
+      "season": 2021,
+      "surface": "Grass",
+      "response_sha256": "846745a454e7945daea9bce077703c1a591f6c654f6cffea02f840f6752512ff",
+      "shape": "flat",
+      "source_groups": 1,
+      "source_match_keys": [],
+      "quote_counts": {
+        "Pinnacle": 38,
+        "Marathonbet": 34
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 6,
+      "match_id": "2022-560:75",
+      "season": 2022,
+      "surface": "Hard",
+      "response_sha256": "9a83d1c7ea1a3dfb83e36e4545926d2be5d0bdfb67b9c967e0bd57465b57a7a4",
+      "shape": "flat",
+      "source_groups": 1,
+      "source_match_keys": [],
+      "quote_counts": {
+        "Pinnacle": 47
+      },
+      "both_books": false,
+      "identity_verified": false
+    },
+    {
+      "probe": 7,
+      "match_id": "2022-807:28",
+      "season": 2022,
+      "surface": "Hard",
+      "response_sha256": "ab0cea7caf1acfa1d9a11051f3fd9ca356a12628bba5c71b93b8f086d0ac40a6",
+      "shape": "flat",
+      "source_groups": 1,
+      "source_match_keys": [],
+      "quote_counts": {
+        "Pinnacle": 62,
+        "Marathonbet": 80
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 8,
+      "match_id": "2022-520:98",
+      "season": 2022,
+      "surface": "Clay",
+      "response_sha256": "47af84f14abc3d7e439bdd9cbe86a71359ec6f56d4f53ad26332804a6900e65f",
+      "shape": "empty",
+      "source_groups": 0,
+      "source_match_keys": [],
+      "quote_counts": {},
+      "both_books": false,
+      "identity_verified": false
+    },
+    {
+      "probe": 9,
+      "match_id": "2022-416:4",
+      "season": 2022,
+      "surface": "Clay",
+      "response_sha256": "8749556014dd5a2313c29fda3bc318cab17286054ec2a414c20611033933b98b",
+      "shape": "flat",
+      "source_groups": 1,
+      "source_match_keys": [],
+      "quote_counts": {
+        "Pinnacle": 49,
+        "Marathonbet": 105
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 10,
+      "match_id": "2022-321:7",
+      "season": 2022,
+      "surface": "Grass",
+      "response_sha256": "850786345b427fd10845984b209f5333c3c296accca19dc9cddaf3473f7b9e44",
+      "shape": "keyed",
+      "source_groups": 2,
+      "source_match_keys": [
+        "63572-14716-17566-4",
+        "63572-14716-17757-5"
+      ],
+      "quote_counts": {
+        "Pinnacle": 148,
+        "Marathonbet": 121
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 11,
+      "match_id": "2022-500:24",
+      "season": 2022,
+      "surface": "Grass",
+      "response_sha256": "da2242dd5ff025995036e5a700656f8b3d316c3ccc5da34dde06846c5fd5c592",
+      "shape": "keyed",
+      "source_groups": 2,
+      "source_match_keys": [
+        "22807-28296-17565-9",
+        "22807-28296-17567-5"
+      ],
+      "quote_counts": {
+        "Pinnacle": 135,
+        "Marathonbet": 192
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 12,
+      "match_id": "2023-352:53",
+      "season": 2023,
+      "surface": "Hard",
+      "response_sha256": "fd0310bcf20d2d37296a4a27b62b062c006bf763c3056c0634cf51549f2aa71c",
+      "shape": "flat",
+      "source_groups": 1,
+      "source_match_keys": [],
+      "quote_counts": {
+        "Pinnacle": 35,
+        "Marathonbet": 15
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 13,
+      "match_id": "2023-5014:20",
+      "season": 2023,
+      "surface": "Hard",
+      "response_sha256": "ecf29c569be9fbc2d40fcdfd65bef467ad2d547bd0eaf3db1c86f5bea6b5a55a",
+      "shape": "flat",
+      "source_groups": 1,
+      "source_match_keys": [],
+      "quote_counts": {
+        "Pinnacle": 20,
+        "Marathonbet": 11
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 14,
+      "match_id": "2023-416:82",
+      "season": 2023,
+      "surface": "Clay",
+      "response_sha256": "9c6d73cbf172761587e6f58cde10221b2d230838abf472e4ef16813033051023",
+      "shape": "keyed",
+      "source_groups": 2,
+      "source_match_keys": [
+        "30470-63572-18429-7",
+        "63572-30470-18425-10"
+      ],
+      "quote_counts": {
+        "Pinnacle": 59,
+        "Marathonbet": 40
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 15,
+      "match_id": "2023-425:5",
+      "season": 2023,
+      "surface": "Clay",
+      "response_sha256": "47af84f14abc3d7e439bdd9cbe86a71359ec6f56d4f53ad26332804a6900e65f",
+      "shape": "empty",
+      "source_groups": 0,
+      "source_match_keys": [],
+      "quote_counts": {},
+      "both_books": false,
+      "identity_verified": false
+    },
+    {
+      "probe": 16,
+      "match_id": "2023-741:24",
+      "season": 2023,
+      "surface": "Grass",
+      "response_sha256": "50a70c86f27a25f0a4319495c262a3c7d65d1d94765429e5e539df3ccfbef03d",
+      "shape": "keyed",
+      "source_groups": 2,
+      "source_match_keys": [
+        "18094-35957-18403-5",
+        "18094-35957-18439-9"
+      ],
+      "quote_counts": {
+        "Pinnacle": 71,
+        "Marathonbet": 31
+      },
+      "both_books": true,
+      "identity_verified": false
+    },
+    {
+      "probe": 17,
+      "match_id": "2023-500:6",
+      "season": 2023,
+      "surface": "Grass",
+      "response_sha256": "d4ce95055cb77e3b46d191c597dffb93bfe790934802fa98e691be72a02b66ca",
+      "shape": "flat",
+      "source_groups": 1,
+      "source_match_keys": [],
+      "quote_counts": {
+        "Pinnacle": 31,
+        "Marathonbet": 5
+      },
+      "both_books": true,
+      "identity_verified": false
+    }
+  ],
+  "followup_metadata_requests": [
+    {
+      "purpose": "annual metadata with level filter",
+      "http_status": 400
+    },
+    {
+      "purpose": "2021-11-07 metadata",
+      "http_status": 200,
+      "rows": 264,
+      "remaining_daily_requests": 30,
+      "response_sha256": "b635191cf9fc6f99adb7e6ecfb32fbb31d1c964856210857e9637c2fe3e8dedc"
+    }
+  ],
+  "total_requests_this_session": 20,
+  "tests_passed": 21
+}

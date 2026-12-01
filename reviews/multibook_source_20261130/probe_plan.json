@@ -1,0 +1,236 @@
+[
+  {
+    "match_id": "2021-429:3",
+    "season": 2021,
+    "surface": "Hard",
+    "tourney_date": "2021-11-08",
+    "query": {
+      "year": 2021,
+      "player1": "Marton Fucsovics",
+      "player2": "Adrian Mannarino",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2021&player1=Marton+Fucsovics&player2=Adrian+Mannarino&market_id=1"
+  },
+  {
+    "match_id": "2021-7480:1",
+    "season": 2021,
+    "surface": "Hard",
+    "tourney_date": "2021-07-19",
+    "query": {
+      "year": 2021,
+      "player1": "Evgeny Donskoy",
+      "player2": "Jason Jung",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2021&player1=Evgeny+Donskoy&player2=Jason+Jung&market_id=1"
+  },
+  {
+    "match_id": "2021-425:18",
+    "season": 2021,
+    "surface": "Clay",
+    "tourney_date": "2021-04-19",
+    "query": {
+      "year": 2021,
+      "player1": "Daniel Evans",
+      "player2": "Corentin Moutet",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2021&player1=Daniel+Evans&player2=Corentin+Moutet&market_id=1"
+  },
+  {
+    "match_id": "2021-9510:5",
+    "season": 2021,
+    "surface": "Clay",
+    "tourney_date": "2021-05-22",
+    "query": {
+      "year": 2021,
+      "player1": "Raul Brancaccio",
+      "player2": "Marco Cecchinato",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2021&player1=Raul+Brancaccio&player2=Marco+Cecchinato&market_id=1"
+  },
+  {
+    "match_id": "2021-540:41",
+    "season": 2021,
+    "surface": "Grass",
+    "tourney_date": "2021-06-28",
+    "query": {
+      "year": 2021,
+      "player1": "Pablo Cuevas",
+      "player2": "Laslo Djere",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2021&player1=Pablo+Cuevas&player2=Laslo+Djere&market_id=1"
+  },
+  {
+    "match_id": "2021-8994:20",
+    "season": 2021,
+    "surface": "Grass",
+    "tourney_date": "2021-06-19",
+    "query": {
+      "year": 2021,
+      "player1": "Lukas Klein",
+      "player2": "Jordan Thompson",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2021&player1=Lukas+Klein&player2=Jordan+Thompson&market_id=1"
+  },
+  {
+    "match_id": "2022-560:75",
+    "season": 2022,
+    "surface": "Hard",
+    "tourney_date": "2022-08-29",
+    "query": {
+      "year": 2022,
+      "player1": "Andy Murray",
+      "player2": "Emilio Nava",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2022&player1=Andy+Murray&player2=Emilio+Nava&market_id=1"
+  },
+  {
+    "match_id": "2022-807:28",
+    "season": 2022,
+    "surface": "Hard",
+    "tourney_date": "2022-02-21",
+    "query": {
+      "year": 2022,
+      "player1": "Daniil Medvedev",
+      "player2": "Yoshihito Nishioka",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2022&player1=Daniil+Medvedev&player2=Yoshihito+Nishioka&market_id=1"
+  },
+  {
+    "match_id": "2022-520:98",
+    "season": 2022,
+    "surface": "Clay",
+    "tourney_date": "2022-05-23",
+    "query": {
+      "year": 2022,
+      "player1": "Grigor Dimitrov",
+      "player2": "Diego Schwartzman",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2022&player1=Grigor+Dimitrov&player2=Diego+Schwartzman&market_id=1"
+  },
+  {
+    "match_id": "2022-416:4",
+    "season": 2022,
+    "surface": "Clay",
+    "tourney_date": "2022-05-09",
+    "query": {
+      "year": 2022,
+      "player1": "Luca Nardi",
+      "player2": "Cameron Norrie",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2022&player1=Luca+Nardi&player2=Cameron+Norrie&market_id=1"
+  },
+  {
+    "match_id": "2022-321:7",
+    "season": 2022,
+    "surface": "Grass",
+    "tourney_date": "2022-06-06",
+    "query": {
+      "year": 2022,
+      "player1": "Nikoloz Basilashvili",
+      "player2": "Lorenzo Musetti",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2022&player1=Nikoloz+Basilashvili&player2=Lorenzo+Musetti&market_id=1"
+  },
+  {
+    "match_id": "2022-500:24",
+    "season": 2022,
+    "surface": "Grass",
+    "tourney_date": "2022-06-13",
+    "query": {
+      "year": 2022,
+      "player1": "Ilya Ivashka",
+      "player2": "Daniil Medvedev",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2022&player1=Ilya+Ivashka&player2=Daniil+Medvedev&market_id=1"
+  },
+  {
+    "match_id": "2023-352:53",
+    "season": 2023,
+    "surface": "Hard",
+    "tourney_date": "2023-10-30",
+    "query": {
+      "year": 2023,
+      "player1": "Grigor Dimitrov",
+      "player2": "Stefanos Tsitsipas",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2023&player1=Grigor+Dimitrov&player2=Stefanos+Tsitsipas&market_id=1"
+  },
+  {
+    "match_id": "2023-5014:20",
+    "season": 2023,
+    "surface": "Hard",
+    "tourney_date": "2023-10-02",
+    "query": {
+      "year": 2023,
+      "player1": "Sebastian Ofner",
+      "player2": "Juan Pablo Varillas",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2023&player1=Sebastian+Ofner&player2=Juan+Pablo+Varillas&market_id=1"
+  },
+  {
+    "match_id": "2023-416:82",
+    "season": 2023,
+    "surface": "Clay",
+    "tourney_date": "2023-05-08",
+    "query": {
+      "year": 2023,
+      "player1": "Lorenzo Musetti",
+      "player2": "Stefanos Tsitsipas",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2023&player1=Lorenzo+Musetti&player2=Stefanos+Tsitsipas&market_id=1"
+  },
+  {
+    "match_id": "2023-425:5",
+    "season": 2023,
+    "surface": "Clay",
+    "tourney_date": "2023-04-17",
+    "query": {
+      "year": 2023,
+      "player1": "Diego Schwartzman",
+      "player2": "Yibing Wu",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2023&player1=Diego+Schwartzman&player2=Yibing+Wu&market_id=1"
+  },
+  {
+    "match_id": "2023-741:24",
+    "season": 2023,
+    "surface": "Grass",
+    "tourney_date": "2023-06-26",
+    "query": {
+      "year": 2023,
+      "player1": "Mackenzie McDonald",
+      "player2": "Mikael Ymer",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2023&player1=Mackenzie+McDonald&player2=Mikael+Ymer&market_id=1"
+  },
+  {
+    "match_id": "2023-500:6",
+    "season": 2023,
+    "surface": "Grass",
+    "tourney_date": "2023-06-19",
+    "query": {
+      "year": 2023,
+      "player1": "Aslan Karatsev",
+      "player2": "Lorenzo Sonego",
+      "market_id": 1
+    },
+    "path": "/tennis/v2/extend/api/historical-odds/history?year=2023&player1=Aslan+Karatsev&player2=Lorenzo+Sonego&market_id=1"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "request_rows": 15008,
+  "players": 452,
+  "exact_player_and_cutoff_alignment": true,
+  "requests_contain_no_outcomes": true,
+  "template_contains_no_ratings": true,
+  "local_links_checked": 185,
+  "unit_test_command": ".venv/bin/python -m unittest tests.test_utr_features tests.test_metrics -v",
+  "tests_run": 14,
+  "test_result": "passed",
+  "synthetic_fits_are_not_empirical_utr_results": true,
+  "real_utr_fit_calls": 0,
+  "final_test_evaluated": false,
+  "source_sha256": {
+    "scripts/utr_features.py": "d353fe83c6bb5b7de0f4b80845fb5caead162c150588fe4a470cecfeee9b7bff",
+    "scripts/check_utr.py": "982aeed6cf3a51f368da76ac0dd426f727bda8c4485183c21b3f901892b41071",
+    "tests/test_utr_features.py": "b8909df8750d77f5dd349de8a0a9e8610d75000853977c4f4792fe4627b2f333",
+    "docs/research/utr_integration_20261130.md": "d367962705500ea3a36694baa58ac866e30a91ac742ad6354c7d5b57ad4c6475"
+  }
+}
