@@ -1,5 +1,17 @@
 # Team handoff
 
+**PR conflict resolution (2026-11-30).** PR #7 is already merged into main
+at `b576e58`; the conflicting open change was PR #8. Merge main into the
+adoption branch, retaining its 21-cell notebook organization and complete
+upstream Related Work discussion, then append our bookmaker/source section
+and keep the adopted-model introduction. All upstream code cells and saved
+outputs remain unchanged; the HTML is regenerated without execution.
+Upstream's separately produced evaluation artifacts are preserved verbatim,
+not inspected for model selection or rerun here. This clarifies the earlier
+"sealed" statements as the state of our adoption/replay, not a claim that the
+new upstream tree contains no separate final-evaluation artifacts. The adopted
+weights, manifest and development predictions are unchanged.
+
 **Current project choice, explicitly adopted by user (2026-11-30).** Use original
 R8 opening `history_linear_C0.03_alpha1`, C=.03/alpha=1, 1,760/2,588 (68.01%)
 on reused 2023 development data. The user chose this observed-accuracy candidate

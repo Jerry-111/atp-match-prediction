@@ -1,0 +1,613 @@
+diff --git a/scripts/adjusted_point_features.py b/scripts/adjusted_point_features.py
+index 471b495..0632e1d 100644
+--- a/scripts/adjusted_point_features.py
++++ b/scripts/adjusted_point_features.py
+@@ -105,21 +105,21 @@ class BaselineHistory:
+         self.counts.append((past_won + won, past_total + total))
+ 
+ 
+-def _joined_history(inventory, cache_dir, raw_rows):
++def _joined_history(inventory, cache_dir, raw_rows, *, last_season=2023):
+     eligible = inventory.loc[inventory.source.eq("tour") &
+-                             pd.to_numeric(inventory.season).between(2006, 2023)]
++                             pd.to_numeric(inventory.season).between(2006, last_season)]
+     expected = {}
+     for record in eligible.to_dict("records"):
+         key = str(record["match_id"])
+         if key in expected:
+             raise ValueError(f"Duplicate inventory match: {key}")
+         expected[key] = record
+-    entries = development_entries() if raw_rows is None else []
++    entries = development_entries(last_season=last_season) if raw_rows is None else []
+     rows = _annual_rows(cache_dir, entries) if raw_rows is None else raw_rows
+     seen, records = set(), []
+     missing = 0
+     for season, raw in rows:
+-        if not 2006 <= int(season) <= 2023:
++        if not 2006 <= int(season) <= last_season:
+             continue
+         key = f"tour:{raw['tourney_id']}:{int(raw['match_num'])}"
+         if key not in expected:
+@@ -227,13 +227,13 @@ class AdjustedPointState:
+ 
+ 
+ def build_adjusted_point_features(targets, inventory, *, cache_dir=DEFAULT_CACHE, raw_rows=None,
+-                                  first_target_season=2016):
++                                  first_target_season=2016, last_season=2023):
+     """Return 34 numeric columns with identical index; *_diff odd, others even."""
+     if first_target_season not in range(2009, 2017):
+         raise ValueError("first_target_season must be an integer from 2009 through 2016")
+-    if not pd.to_numeric(targets.season).between(first_target_season, 2023).all():
++    if not pd.to_numeric(targets.season).between(first_target_season, last_season).all():
+         raise ValueError(f"Final holdout is locked: targets must be from {first_target_season}..2023")
+-    records, metadata = _joined_history(inventory, cache_dir, raw_rows)
++    records, metadata = _joined_history(inventory, cache_dir, raw_rows, last_season=last_season)
+     states = [AdjustedPointState(records, half_life) for half_life in HALF_LIVES]
+     output = []
+     for target in targets.to_dict("records"):
+diff --git a/scripts/advanced_features.py b/scripts/advanced_features.py
+index 331865e..f01efe1 100644
+--- a/scripts/advanced_features.py
++++ b/scripts/advanced_features.py
+@@ -94,11 +94,11 @@ class RatingHistory:
+ class HistoricalState:
+     """Build immutable, cutoff-queryable histories from eligible past seasons."""
+ 
+-    def __init__(self, inventory):
++    def __init__(self, inventory, *, last_season=2023):
+         # Filter seasons and sources BEFORE touching outcomes, IDs or dates.
+         # Held-out outcomes may be missing or deliberately invalid sentinels.
+         eligible = inventory.loc[
+-            inventory["source"].eq("tour") & pd.to_numeric(inventory["season"]).between(2006, 2023)
++            inventory["source"].eq("tour") & pd.to_numeric(inventory["season"]).between(2006, last_season)
+         ]
+         records = []
+         seen = set()
+@@ -219,7 +219,7 @@ class HistoricalState:
+         return result
+ 
+ 
+-def build_advanced_features(targets, inventory, *, first_target_season=2016):
++def build_advanced_features(targets, inventory, *, first_target_season=2016, last_season=2023):
+     """Return numeric features in exact target index/order, without labels.
+ 
+     By default only 2016–2023 targets are accepted. An explicit lower bound
+@@ -231,9 +231,9 @@ def build_advanced_features(targets, inventory, *, first_target_season=2016):
+     seasons = pd.to_numeric(targets["season"])
+     if first_target_season not in range(2009, 2017):
+         raise ValueError("first_target_season must be an integer from 2009 through 2016")
+-    if not seasons.between(first_target_season, 2023).all():
++    if not seasons.between(first_target_season, last_season).all():
+         raise ValueError(f"Development features accept only {first_target_season}–2023 targets; final holdout is locked")
+-    state = HistoricalState(inventory)
++    state = HistoricalState(inventory, last_season=last_season)
+     frame = pd.DataFrame([state.features(row) for row in targets.to_dict("records")], index=targets.index)
+     frame.attrs["feature_version"] = FEATURE_VERSION
+     frame.attrs["odd_columns"] = odd_feature_columns(frame.columns)
+diff --git a/scripts/dynamic_features.py b/scripts/dynamic_features.py
+index a1a71fa..8b64d0a 100644
+--- a/scripts/dynamic_features.py
++++ b/scripts/dynamic_features.py
+@@ -99,8 +99,8 @@ class DynamicHistory:
+ class DynamicRatings:
+     """Build immutable overall and independent same-surface Glicko histories."""
+ 
+-    def __init__(self, inventory):
+-        mask = inventory["source"].eq("tour") & pd.to_numeric(inventory["season"]).between(2006, 2023)
++    def __init__(self, inventory, *, last_season=2023):
++        mask = inventory["source"].eq("tour") & pd.to_numeric(inventory["season"]).between(2006, last_season)
+         # Held-out labels and non-Tour results are discarded before conversion.
+         records, seen = [], set()
+         for row in inventory.loc[mask].to_dict("records"):
+@@ -180,13 +180,13 @@ class DynamicRatings:
+         return result
+ 
+ 
+-def build_dynamic_features(targets, inventory, *, first_target_season=2016):
++def build_dynamic_features(targets, inventory, *, first_target_season=2016, last_season=2023):
+     """Return 17 numeric features in target index/order without using labels."""
+     if first_target_season not in range(2009, 2017):
+         raise ValueError("first_target_season must be an integer from 2009 through 2016")
+-    if not pd.to_numeric(targets["season"]).between(first_target_season, 2023).all():
++    if not pd.to_numeric(targets["season"]).between(first_target_season, last_season).all():
+         raise ValueError(f"Development targets must be {first_target_season}--2023; final holdout is locked")
+-    state = DynamicRatings(inventory)
++    state = DynamicRatings(inventory, last_season=last_season)
+     result = pd.DataFrame([state.features(row) for row in targets.to_dict("records")], index=targets.index)
+     if not all(isfinite(v) for v in result.to_numpy().flat):
+         raise ValueError("Non-finite dynamic features")
+diff --git a/scripts/expanded_training.py b/scripts/expanded_training.py
+index 168e497..cb74d7d 100644
+--- a/scripts/expanded_training.py
++++ b/scripts/expanded_training.py
+@@ -25,7 +25,6 @@ BASE = ["log_rank_diff", "overall_rate_diff", "surface_rate_diff", "h2h_rate_dif
+ def _target_row(match, state):
+     """Reconstruct the published target schema from one eligible inventory row."""
+     day = _date(match["tourney_date"])
+-    cutoff = day - timedelta(days=21)
+     a, b = str(match["player_a_id"]), str(match["player_b_id"])
+     rank_a, rank_b = int(match["rank_a"]), int(match["rank_b"])
+     name_a, name_b = match.get("player_a_name", a), match.get("player_b_name", b)
+@@ -44,6 +43,14 @@ def _target_row(match, state):
+         "rank_a": rank_a, "rank_b": rank_b, "a_won": int(won),
+         "log_rank_diff": log(rank_b) - log(rank_a),
+     }
++    row.update(historical_fields(state, day, surface, a, b))
++    return row
++
++
++def historical_fields(state, day, surface, a, b):
++    """Historical base features for a canonical pair, without a target outcome."""
++    cutoff = day - timedelta(days=21)
++    row = {}
+     surface_rates, overall_rates = [], []
+     for side, player in (("a", a), ("b", b)):
+         history = state.surface[player, surface]
+@@ -114,13 +121,13 @@ def build_expanded_targets(original, inventory):
+     return expanded
+ 
+ 
+-def _match_format(targets, cache_dir, raw_rows):
++def _match_format(targets, cache_dir, raw_rows, *, last_season=2023):
+     """Read actual pre-match best_of from the pinned raw metadata, not results."""
+     required = {str(r["match_id"]): int(r["season"]) for r in targets.to_dict("records")}
+-    rows = _annual_rows(cache_dir, development_entries()) if raw_rows is None else raw_rows
++    rows = _annual_rows(cache_dir, development_entries(last_season=last_season)) if raw_rows is None else raw_rows
+     formats = {}
+     for season, raw in rows:
+-        if not 2009 <= int(season) <= 2023:
++        if not 2009 <= int(season) <= last_season:
+             continue
+         key = f"{raw['tourney_id']}:{int(raw['match_num'])}"
+         if key not in required:
+@@ -139,13 +146,13 @@ def _match_format(targets, cache_dir, raw_rows):
+     return pd.Series([formats[str(identifier)] for identifier in targets.match_id], index=targets.index)
+ 
+ 
+-def build_expanded_features(targets, inventory, *, cache_dir=DEFAULT_CACHE, raw_rows=None):
++def build_expanded_features(targets, inventory, *, cache_dir=DEFAULT_CACHE, raw_rows=None, last_season=2023):
+     """Build 198 unchanged Round 2 features followed by four match-format columns."""
+-    if not pd.to_numeric(targets.season).between(FIRST_TARGET_SEASON, 2023).all():
++    if not pd.to_numeric(targets.season).between(FIRST_TARGET_SEASON, last_season).all():
+         raise ValueError("Expanded targets must be 2009..2023; final holdout is locked")
+     if raw_rows is not None:
+         raw_rows = list(raw_rows)  # Two feature builders consume the same fixture.
+-    options = {"first_target_season": FIRST_TARGET_SEASON}
++    options = {"first_target_season": FIRST_TARGET_SEASON, "last_season": last_season}
+     advanced = build_advanced_features(targets, inventory, **options)
+     serve = build_serve_features(targets, inventory, cache_dir=cache_dir, raw_rows=raw_rows, **options)
+     dynamic = build_dynamic_features(targets, inventory, **options)
+@@ -155,7 +162,7 @@ def build_expanded_features(targets, inventory, *, cache_dir=DEFAULT_CACHE, raw_
+         raise ValueError("Expanded feature schema differs from the 198-column Round 2 matrix")
+     if not np.isfinite(frame.to_numpy()).all():
+         raise ValueError("Non-finite expanded training features")
+-    flag = _match_format(targets, cache_dir, raw_rows)
++    flag = _match_format(targets, cache_dir, raw_rows, last_season=last_season)
+     frame["format_best_of_five"] = flag
+     frame["format_log_rank_diff"] = flag * frame["log_rank_diff"]
+     frame["format_elo_diff"] = flag * frame["elo_k32_diff"]
+diff --git a/scripts/paper_graph_features.py b/scripts/paper_graph_features.py
+index 9ddaf05..ee3ef88 100644
+--- a/scripts/paper_graph_features.py
++++ b/scripts/paper_graph_features.py
+@@ -115,8 +115,8 @@ class GraphSnapshot:
+ class TemporalGraph:
+     """Store eligible historical edges; query each target cutoff only once."""
+ 
+-    def __init__(self, inventory):
+-        mask = inventory.source.eq("tour") & pd.to_numeric(inventory.season).between(2006, 2023)
++    def __init__(self, inventory, *, last_season=2023):
++        mask = inventory.source.eq("tour") & pd.to_numeric(inventory.season).between(2006, last_season)
+         records, seen = [], set()
+         for row in inventory.loc[mask].to_dict("records"):
+             identifier = str(row["match_id"])
+@@ -156,19 +156,19 @@ class TemporalGraph:
+                              np.asarray(matrix.sum(axis=0)).ravel(), np.asarray(matrix.sum(axis=1)).ravel())
+ 
+ 
+-def build_paper_graph_features(targets, inventory):
++def build_paper_graph_features(targets, inventory, *, last_season=2023):
+     """Return twelve finite graph features, preserving exact target index/order.
+ 
+     Uses expanded 2009--2023 development targets. All *_diff columns reverse
+     sign under A/B exchange and all other columns remain unchanged.
+     """
+-    if targets.empty or not pd.to_numeric(targets.season).between(2009, 2023).all():
++    if targets.empty or not pd.to_numeric(targets.season).between(2009, last_season).all():
+         raise ValueError("Graph development targets must be nonempty 2009--2023; final holdout is locked")
+     if not targets.surface.isin(["Hard", "Clay", "Grass"]).all():
+         raise ValueError("Unknown target graph surface")
+     if targets.player_a_id.astype(str).eq(targets.player_b_id.astype(str)).any():
+         raise ValueError("Graph target players must differ")
+-    state = TemporalGraph(inventory)
++    state = TemporalGraph(inventory, last_season=last_season)
+     cutoffs = np.array([_date(d).toordinal()-LAG_DAYS for d in targets.tourney_date])
+     records = targets.to_dict("records")
+     output = [None] * len(records)
+diff --git a/scripts/paper_margin_features.py b/scripts/paper_margin_features.py
+index c08c534..c586b85 100644
+--- a/scripts/paper_margin_features.py
++++ b/scripts/paper_margin_features.py
+@@ -95,20 +95,20 @@ class SnapshotHistory:
+         return (self.ratings[end-1], self.counts[end-1]) if end else (INITIAL_RATING, 0)
+ 
+ 
+-def _source_records(inventory, cache_dir, raw_rows):
++def _source_records(inventory, cache_dir, raw_rows, *, last_season=2023):
+     eligible = inventory.loc[inventory.source.eq("tour") &
+-                             pd.to_numeric(inventory.season).between(2006, 2023)]
++                             pd.to_numeric(inventory.season).between(2006, last_season)]
+     expected = {}
+     for row in eligible.to_dict("records"):
+         key = str(row["match_id"])
+         if key in expected:
+             raise ValueError(f"Duplicate history match: {key}")
+         expected[key] = row
+-    entries = development_entries() if raw_rows is None else []
++    entries = development_entries(last_season=last_season) if raw_rows is None else []
+     raw_rows = _annual_rows(cache_dir, entries) if raw_rows is None else raw_rows
+     records, seen = [], set()
+     for season, raw in raw_rows:
+-        if not 2006 <= int(season) <= 2023:
++        if not 2006 <= int(season) <= last_season:
+             continue
+         key = f"tour:{raw['tourney_id']}:{int(raw['match_num'])}"
+         if key not in expected:
+@@ -189,11 +189,11 @@ class WeightedRatingState:
+         return output
+ 
+ 
+-def build_paper_margin_features(targets, inventory, *, cache_dir=DEFAULT_CACHE, raw_rows=None):
++def build_paper_margin_features(targets, inventory, *, cache_dir=DEFAULT_CACHE, raw_rows=None, last_season=2023):
+     """Return22 numeric columns, same index; *_diff odd and all others even."""
+-    if not pd.to_numeric(targets.season).between(2009, 2023).all():
++    if not pd.to_numeric(targets.season).between(2009, last_season).all():
+         raise ValueError("Paper development targets must be2009..2023; final holdout is locked")
+-    records, entries = _source_records(inventory, cache_dir, raw_rows)
++    records, entries = _source_records(inventory, cache_dir, raw_rows, last_season=last_season)
+     state = WeightedRatingState(records)
+     output = pd.DataFrame([state.features(row) for row in targets.to_dict("records")], index=targets.index)
+     if not np.isfinite(output.to_numpy()).all():
+diff --git a/scripts/paper_point_model.py b/scripts/paper_point_model.py
+index 0f7470c..3d2a727 100644
+--- a/scripts/paper_point_model.py
++++ b/scripts/paper_point_model.py
+@@ -151,7 +151,7 @@ def _logit(values):
+     return np.log(values) - np.log1p(-values)
+ 
+ 
+-def build_paper_point_features(targets, features):
++def build_paper_point_features(targets, features, *, last_season=2023):
+     """Return12 odd probability-logit columns from existing past-only estimates.
+ 
+     Reads target season only for the holdout guard, never labels, scores or stats.
+@@ -160,7 +160,7 @@ def build_paper_point_features(targets, features):
+     """
+     if len(targets) == 0 or not targets.index.equals(features.index):
+         raise ValueError("Target and feature indices must match and be nonempty")
+-    if not pd.to_numeric(targets.season).between(2009, 2023).all():
++    if not pd.to_numeric(targets.season).between(2009, last_season).all():
+         raise ValueError("Development targets must be2009--2023; final holdout is locked")
+     flag = features["format_best_of_five"].to_numpy(dtype=float)
+     if not np.isin(flag, [0, 1]).all():
+diff --git a/scripts/paper_profile_features.py b/scripts/paper_profile_features.py
+index d8e977a..b38c6d3 100644
+--- a/scripts/paper_profile_features.py
++++ b/scripts/paper_profile_features.py
+@@ -70,17 +70,17 @@ def profile_row(target, raw):
+     return out
+ 
+ 
+-def build_paper_profile_features(targets, inventory=None, *, cache_dir=DEFAULT_CACHE, raw_rows=None):
+-    if targets.empty or not pd.to_numeric(targets.season).between(2009,2023).all():
++def build_paper_profile_features(targets, inventory=None, *, cache_dir=DEFAULT_CACHE, raw_rows=None, last_season=2023):
++    if targets.empty or not pd.to_numeric(targets.season).between(2009,last_season).all():
+         raise ValueError('Paper development targets must be2009..2023; final holdout locked')
+     if targets.match_id.duplicated().any():
+         raise ValueError('Profile targets must have unique match IDs')
+     expected = {str(r['match_id']): r for r in targets.to_dict('records')}
+-    entries = development_entries() if raw_rows is None else []
++    entries = development_entries(last_season=last_season) if raw_rows is None else []
+     iterator = _annual_rows(cache_dir,entries) if raw_rows is None else raw_rows
+     found, suppressed_events, suppressed_appearances = {}, set(), 0
+     for season,raw in iterator:
+-        if not 2009 <= int(season) <= 2023:
++        if not 2009 <= int(season) <= last_season:
+             continue
+         key = f"{raw['tourney_id']}:{int(raw['match_num'])}"
+         if key not in expected:
+diff --git a/scripts/serve_features.py b/scripts/serve_features.py
+index fa2c57a..fc55183 100644
+--- a/scripts/serve_features.py
++++ b/scripts/serve_features.py
+@@ -33,14 +33,16 @@ SERVE_PRIOR = .65
+ RETURN_PRIOR = .35
+ 
+ 
+-def development_entries():
+-    """Filter manifests before calling fetch_csv; never return test seasons."""
++def development_entries(*, last_season=2023):
++    """Return pinned seasons through the requested horizon (development by default)."""
++    if last_season not in (2023, 2024, 2025):
++        raise ValueError("Expected a manifest ending in 2023, 2024, or 2025")
+     entries = []
+     for path in (HISTORY_MANIFEST, MANIFEST):
+         entries.extend(json.loads(path.read_text(encoding="utf-8"))["files"])
+-    entries = sorted((e for e in entries if 2006 <= int(e["season"]) <= 2023),
++    entries = sorted((e for e in entries if 2006 <= int(e["season"]) <= last_season),
+                      key=lambda e: int(e["season"]))
+-    if [int(e["season"]) for e in entries] != list(range(2006, 2024)):
++    if [int(e["season"]) for e in entries] != list(range(2006, last_season + 1)):
+         raise ValueError("Expected one pinned annual file per season 2006..2023")
+     return entries
+ 
+@@ -94,7 +96,7 @@ class PointHistory:
+ 
+ 
+ def build_serve_features(targets, inventory, *, cache_dir=DEFAULT_CACHE, raw_rows=None,
+-                         first_target_season=2016):
++                         first_target_season=2016, last_season=2023):
+     """Return a numeric frame with the same row index as ``targets``.
+ 
+     ``raw_rows`` is an optional iterable of (season, raw row) for offline unit
+@@ -103,21 +105,21 @@ def build_serve_features(targets, inventory, *, cache_dir=DEFAULT_CACHE, raw_row
+     """
+     if first_target_season not in range(2009, 2017):
+         raise ValueError("first_target_season must be an integer from 2009 through 2016")
+-    if not pd.to_numeric(targets["season"]).between(first_target_season, 2023).all():
++    if not pd.to_numeric(targets["season"]).between(first_target_season, last_season).all():
+         raise ValueError(f"Final holdout is locked: targets must be from {first_target_season}..2023")
+     eligible = inventory.loc[inventory["source"].eq("tour") &
+-                             pd.to_numeric(inventory["season"]).between(2006, 2023)]
++                             pd.to_numeric(inventory["season"]).between(2006, last_season)]
+     expected = {}
+     for row in eligible.to_dict("records"):
+         key = str(row["match_id"])
+         if key in expected:
+             raise ValueError(f"Duplicate inventory match: {key}")
+         expected[key] = row
+-    entries = development_entries() if raw_rows is None else []
++    entries = development_entries(last_season=last_season) if raw_rows is None else []
+     rows = _annual_rows(cache_dir, entries) if raw_rows is None else raw_rows
+     matched = {}
+     for season, raw in rows:
+-        if not 2006 <= int(season) <= 2023:
++        if not 2006 <= int(season) <= last_season:
+             continue  # Do not inspect any test-season fields, even in fixtures.
+         key = f"tour:{raw['tourney_id']}:{int(raw['match_num'])}"
+         if key not in expected:
+diff --git a/scripts/evaluate_final.py b/scripts/evaluate_final.py
+new file mode 100644
+index 0000000..6480967
+--- /dev/null
++++ b/scripts/evaluate_final.py
+@@ -0,0 +1,229 @@
++"""Rebuild frozen inputs with a physically truncated history for each tournament date."""
++import argparse
++import csv
++import hashlib
++import json
++from concurrent.futures import ProcessPoolExecutor
++from datetime import timedelta
++from math import log
++from pathlib import Path
++from multiprocessing import get_context
++
++import joblib
++import numpy as np
++import pandas as pd
++from threadpoolctl import threadpool_limits
++
++from scripts.advanced_features import HistoricalState, _date
++from scripts.baseline import DEFAULT_CACHE, ROOT, fetch_csv
++from scripts.expanded_training import build_expanded_features, historical_fields
++from scripts.metrics import score_probabilities
++from scripts.model_event_metadata import corrected_tour_row
++from scripts.paper_graph_features import build_paper_graph_features
++from scripts.paper_margin_features import build_paper_margin_features
++from scripts.paper_point_model import build_paper_point_features
++from scripts.paper_profile_features import build_paper_profile_features
++from scripts.predict_frozen import predict_bundle
++from scripts.serve_features import _annual_rows, development_entries
++from scripts.train_round4 import predict_round4
++
++FINAL = (2024, 2025)
++FIRST_MODEL = {'lr_000':'lr_000_C0.1','Elo_K32':'raw_elo_k32_diff',
++               'lr_101':'lr_101_C0.01','lr_111':'lr_111_C0.1'}
++INPUT = ROOT/'data/processed/mens_singles_2006_2025.csv'
++REGISTRY = json.loads((ROOT/'results/round4/search_registry.json').read_text())
++COLUMNS = sum(REGISTRY['feature_groups'].values(), [])
++KEYS = ['match_id','season','tourney_date','player_a_id','player_b_id']
++MODEL_FILES = [ROOT/'results'/group/'frozen_models.joblib' for group in ('modeling','round4')]
++STATIC_FIELDS = ('tourney_id', 'match_num', 'tourney_date', 'round', 'best_of')
++HISTORY_FIELDS = ('tourney_id','match_num','tourney_date','round','best_of','surface','score',
++                  'winner_id','loser_id','w_1stWon','l_1stWon','w_2ndWon','l_2ndWon','w_svpt','l_svpt')
++
++
++class Sources:
++    def __init__(self, through):
++        inventory = pd.read_csv(INPUT, dtype={'a_won':'string'})
++        self.tour = inventory[inventory.source.eq('tour') & inventory.season.between(2006, through)].copy()
++        self.tour['match_id'] = self.tour.match_id.str.removeprefix('tour:')
++        self.tour['day'] = self.tour.tourney_date.map(_date)
++        self.tour = self.tour.set_index('match_id', verify_integrity=True, drop=False)
++        if not self.tour.loc[self.tour.season.isin(FINAL), 'a_won'].isna().all():
++            raise ValueError('Final inventory must have masked outcomes')
++        self.static, self.raw_history = {}, {}
++        catalog = self.tour.to_dict('index')
++        for season, raw in _annual_rows(DEFAULT_CACHE, development_entries(last_season=through)):
++            key = f"{raw['tourney_id']}:{int(raw['match_num'])}"
++            if key not in catalog:
++                continue
++            row = catalog[key]
++            raw = corrected_tour_row(raw)
++            a, b = row['player_a_id'], row['player_b_id']
++            by_id = {raw['winner_id']:'winner', raw['loser_id']:'loser'}
++            if (key in self.raw_history or a >= b or set(by_id) != {a, b}
++                    or row['season'] != season or row['day'] != _date(raw['tourney_date'])
++                    or row['surface'] != raw['surface']):
++                raise ValueError(f'Source identity mismatch at {key}')
++            # These dictionaries keep target metadata and historical observations apart.
++            # The old profile API calls its two slots winner/loser. Always pass A first,
++            # B second, independently of the actual outcome. It joins by player ID.
++            static = {k:raw[k] for k in STATIC_FIELDS}
++            for player, neutral_slot in ((a,'winner'), (b,'loser')):
++                prefix = by_id[player]
++                static[neutral_slot+'_id'] = player
++                for field in ('age','rank_points'):
++                    static[neutral_slot+'_'+field] = raw[prefix+'_'+field]
++                if int(raw[prefix+'_rank']) != int(row['rank_a' if player==a else 'rank_b']):
++                    raise ValueError(f'Published rank mismatch at {key}')
++            self.static[key] = (season,static)
++            self.raw_history[key] = (season,{k:raw[k] for k in HISTORY_FIELDS})
++        if self.static.keys() != catalog.keys():
++            raise ValueError('Missing eligible annual records')
++
++
++def features_for_date(sources, day, targets):
++    cutoff = day - timedelta(days=21)
++    history = sources.tour.loc[sources.tour.day.le(cutoff)].copy()
++    if not targets.day.eq(day).all() or not set(history.index).isdisjoint(targets.index):
++        raise ValueError('Target/history overlap')
++    raw_history = [sources.raw_history[k] for k in history.index]
++    observed = [int(raw['winner_id']==a) for (_, raw), a in zip(raw_history,history.player_a_id,strict=True)]
++    known = history.a_won.notna()
++    if not np.array_equal(history.loc[known,'a_won'].astype(int),np.asarray(observed)[known]):
++        raise ValueError('Raw winner disagrees with development inventory')
++    history['a_won'] = observed
++    history['match_id'] = 'tour:'+history.match_id
++    last = int(targets.season.max())
++    options = dict(last_season=last)
++    # Exclude target outcomes before constructing target rows. The feature API sees
++    # only model-facing static inputs and explicitly truncated historical data.
++    current = targets[['match_id','season','tourney_date','surface','player_a_id','player_b_id','rank_a','rank_b']].reset_index(drop=True).copy()
++    state = HistoricalState(history, **options)
++    basics = [historical_fields(state,day,row.surface,row.player_a_id,row.player_b_id)
++              for row in current.itertuples()]
++    current['log_rank_diff'] = [log(b)-log(a) for a,b in zip(current.rank_a,current.rank_b)]
++    current = pd.concat([current,pd.DataFrame(basics)],axis=1)
++    del state
++    target_static = [sources.static[k] for k in targets.index]
++    base = build_expanded_features(current,history,raw_rows=raw_history+target_static,**options)
++    blocks = [base,build_paper_margin_features(current,history,raw_rows=raw_history,**options),
++              build_paper_graph_features(current,history,**options),
++              build_paper_point_features(current,base,**options),
++              build_paper_profile_features(current,raw_rows=target_static,**options)]
++    x = pd.concat(blocks,axis=1)
++    if list(x)!=COLUMNS or len(COLUMNS)!=259 or not np.isfinite(x.to_numpy()).all():
++        raise ValueError('Frozen R4 feature schema or values differ')
++    x.index = targets.index
++    latest = history.day.max()
++    assert latest <= cutoff
++    audit = dict(tourney_date=day.isoformat(),cutoff=cutoff.isoformat(),latest_included=latest.isoformat(),
++                 targets=len(targets),eligible_history_rows=len(history),
++                 history_2024=int(history.season.eq(2024).sum()),history_2025=int(history.season.eq(2025).sum()))
++    return x,audit
++
++
++def verify_2023_sample():
++    sources = Sources(2023)
++    target = sources.tour.loc[['2023-422:55']]
++    x, _ = features_for_date(sources,target.day.iloc[0],target)
++    rows = pd.read_csv('results/round3/development_targets.csv',usecols=['match_id'])
++    index = rows.index[rows.match_id.eq(target.index[0])].item()
++    archive = pd.read_csv('results/round4/development_features.csv').iloc[index]
++    delta = np.abs(x.iloc[0] - archive)
++    if not np.allclose(x.iloc[0], archive, atol=1e-10, rtol=1e-13):
++        raise ValueError(f'Frozen feature mismatch: {delta.nlargest(5)}')
++    print(f'2023 Cincinnati reference: all {len(delta)} features agree; max abs error {delta.max():.3g}',flush=True)
++
++
++sources_for_worker = None
++
++def initialize_worker():
++    global sources_for_worker
++    sources_for_worker = Sources(2025)
++
++def evaluate_day(day):
++    s = sources_for_worker
++    targets = s.tour[s.tour.day.eq(day) & s.tour.season.isin(FINAL)]
++    with threadpool_limits(limits=1):
++        return features_for_date(s,day,targets)
++
++
++def read_outcomes(metadata):
++    # Called only after all probability files have been written.
++    goals = metadata.set_index('match_id').to_dict('index')
++    labels = {}
++    for season, raw in _annual_rows(DEFAULT_CACHE,[e for e in development_entries(last_season=2025) if e['season'] in FINAL]):
++        key = f"{raw['tourney_id']}:{int(raw['match_num'])}"
++        if key not in goals:
++            continue
++        target = goals[key]
++        if (season != target['season'] or key in labels or
++            {raw['winner_id'],raw['loser_id']} != {target['player_a_id'],target['player_b_id']}):
++            raise ValueError(f'Invalid scoring key {key}')
++        labels[key] = int(raw['winner_id']==target['player_a_id'])
++    if labels.keys()!=goals.keys():
++        raise ValueError('Scoring labels incomplete')
++    return labels
++
++
++def main():
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument('--out',type=Path,required=True)
++    parser.add_argument('--workers',type=int,default=2)
++    args=parser.parse_args()
++    out=args.out.resolve()
++    out.mkdir(parents=True,exist_ok=True)
++    with threadpool_limits(limits=1):
++        verify_2023_sample()
++    inventory = pd.read_csv(INPUT)
++    targets = inventory.loc[inventory.source.eq('tour') & inventory.season.isin(FINAL)].copy()
++    if not targets.a_won.isna().all() or len(targets)!=5088:
++        raise ValueError('Final cohort mismatch')
++    targets['match_id'] = targets.match_id.str.removeprefix('tour:')
++    targets['tourney_date'] = targets.tourney_date.map(_date)
++    targets = targets.sort_values(['tourney_date','tourney_id','match_num']).reset_index(drop=True)
++    assert targets.match_id.is_unique
++    days=targets.tourney_date.drop_duplicates().tolist()
++    matrices,audits=[],[]
++    with ProcessPoolExecutor(max_workers=args.workers,mp_context=get_context('spawn'),initializer=initialize_worker) as pool:
++        for i,(x,audit) in enumerate(pool.map(evaluate_day,days),1):
++            matrices.append(x)
++            audits.append(audit)
++            print(f"{i}/{len(days)} dates: {audit['tourney_date']}, {len(x)} rows, history through {audit['latest_included']}",flush=True)
++    x = pd.concat(matrices,verify_integrity=True)
++    assert len(x)==len(targets) and set(x.index)==set(targets.match_id)
++    x=x.loc[targets.match_id]
++    x.to_csv(out/'final_features.csv',index=True,index_label='match_id')
++    pd.DataFrame(audits).to_csv(out/'history_cutoffs.csv',index=False)
++    model1,model4 = [joblib.load(path) for path in MODEL_FILES]
++    assert list(x)==model4['feature_names'] and set(model1['feature_names']).issubset(x.columns)
++    chosen=model4['frozen']['recommendation']
++    assert chosen=='add_age_spline_C0.01'
++    with threadpool_limits(limits=2):
++        first=predict_bundle(model1,x)
++        fourth=predict_round4(model4,x)
++    probabilities=targets[KEYS].copy()
++    for short,name in FIRST_MODEL.items():
++        probabilities[short]=first[name].to_numpy()
++    probabilities['R4']=fourth[chosen].to_numpy()
++    models=list(FIRST_MODEL)+['R4']
++    probabilities.to_csv(out/'predictions.csv',index=False,float_format='%.17g')
++    # Score the exact shared deliverable at round-trip precision.
++    published=pd.read_csv(out/'predictions.csv',float_precision='round_trip')
++    assert np.array_equal(published[models],probabilities[models])
++    labels=read_outcomes(published[KEYS])
++    scores=[]
++    for period, frame in [('2024',published[published.season.eq(2024)]),
++                          ('2025',published[published.season.eq(2025)]),('2024-2025',published)]:
++        for name in models:
++            ids=frame.match_id
++            result=score_probabilities(zip(ids,ids.map(labels)),zip(ids,frame[name]))
++            if name=='lr_000': baseline=result.copy()
++            scores.append(dict(period=period,model=name,**result,accuracy_pct=100*result['accuracy'],
++                        delta_accuracy_pp=100*(result['accuracy']-baseline['accuracy']),
++                        delta_mean_log_loss=result['mean_log_loss']-baseline['mean_log_loss']))
++    pd.DataFrame(scores).to_csv(out/'test_results.csv',index=False)
++    print(pd.DataFrame(scores).to_string(index=False),flush=True)
++
++
++if __name__=='__main__':
++    main()

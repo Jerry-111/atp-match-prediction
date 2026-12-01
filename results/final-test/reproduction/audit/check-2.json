@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "source_commit": "e376852cfad872c6ed6a907ba2d5e44f895ac4a0",
+  "rounds": [
+    2
+  ],
+  "files_verified": 12,
+  "bytes_verified": 69432613,
+  "asset_parts_verified": 1,
+  "manifest_sha256": "5d868a9bf3c842c78f588f16076d63f3a01b091130fc4265383115cfcf2361b4",
+  "files_csv_sha256": "b0b650e6c9b57f9f9cdf44e429b1d3fb4d1ba1a9d3c109a5dddb6e1a3218ab0e",
+  "restore_root": "/Users/everknot/Documents/Codex/2026-11-29/files-mentioned-by-the-user-cse158/work/atp-match-prediction",
+  "verified": 0,
+  "restored": 3,
+  "existing_identical": 9,
+  "models_loaded_or_fitted": false
+}

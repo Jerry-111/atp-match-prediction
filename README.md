@@ -7,7 +7,9 @@ The [model weights, manifest, predictions and loading instructions](models/adopt
 are committed directly to Git. This is an explicit post-hoc project choice, not
 an independent test result or a change to the historical selection records.
 Raw opening odds and R4 remain comparators; R4 supplies missing-price fallback.
-2024–2025 remain sealed. Pinnacle, Marathonbet and their data sources are now
+The adoption replay uses only 2023; separately produced upstream evaluation
+material is preserved without rerunning it or retuning this model. Pinnacle,
+Marathonbet and their data sources are now
 documented in the notebook's [Related Work](analysis.ipynb) and [HTML report](workbook.html).
 The dated experiment entries below preserve their original decisions.
 

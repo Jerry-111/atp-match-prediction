@@ -1,0 +1,7 @@
+Raw matches: 30,716
+After eligibility filters: 26,372; removed 2 duplicate and 1 spurious records.
+Warmup eligible: 2,507
+Train eligible: 16,186
+Validation eligible: 2,588
+Test eligible: 5,088
+2023 higher-ranked player: 1,640/2,588 correct (63.37%); equal ranks excluded: 0.
