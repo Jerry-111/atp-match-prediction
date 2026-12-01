@@ -1,0 +1,22 @@
+{
+  "tests": {
+    "command": ".venv/bin/python -m pytest -q tests/test_marathon_archive.py tests/test_multibook_features.py tests/test_market_residual_round8.py",
+    "passed": 33,
+    "subtests_passed": 3
+  },
+  "script_hashes": {
+    "scripts/tennis_api_history.py": "1e09aa8bab7ef12cde314fccf5992768f78ed18e31ffb3027170e18be23f0d4c",
+    "scripts/link_marathon_archive.py": "a706f55cc1a2faa2bc6802224fafae469efb6450e0e1d52c16ff0b4b44e4a1aa",
+    "scripts/evaluate_marathon_archive.py": "2d46f705e6d6e69a43fa303eeb855feb22abfe95570e49926cb2ceff2f05c3b9",
+    "tests/test_marathon_archive.py": "a1bf6cf94701b7f7fca97c00e7cf54ddf3fd9b5bc159c94a19701b8300b8b5a2"
+  },
+  "quota": {
+    "previous_requests": 20,
+    "continuation_requests": 28,
+    "total": 48,
+    "last_free_remaining": 2
+  },
+  "new_fits": 2,
+  "final_holdout_opened": false,
+  "notebook_executed": true
+}

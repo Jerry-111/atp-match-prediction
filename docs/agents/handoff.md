@@ -1,5 +1,25 @@
 # Team handoff
 
+**Multi-book fixed comparison completed (2026-11-30).** Branch
+`codex/multibook-identity-audit` acquires 11,845 development-only source rows
+using 25 filtered annual pages, plus one pagination probe and two identity-based
+odds checks. Cumulative free requests: 48; last reported remaining: 2. Canonical
+Marathon prices cover 2,302/2,388 (2021), 2,423/2,528 (2022), 2,456/2,588 (2023).
+Use source player IDs, never result-row positions, to orient prices. Snapshot
+times remain unknown: this is an **asynchronous archived-prematch diagnostic**,
+not an opening-time or synchronized-book comparison. The frozen equal-weight
+raw consensus scores 1,719/2,588 (66.42%) versus Pinnacle opening 1,728 (66.77%).
+One fixed-C coefficient on the Marathon-minus-opening logit difference, trained
+on prior-year saved out-of-fold base predictions, changes the old history
+candidate 1,760→1,752 (68.01→67.70%), while log loss improves .596723→.595752.
+Both additions also reduce 2022 accuracy. Preserve the old candidate, no further
+weight search or automatic adoption. Two new fits only; 33 focused tests and
+3 subtests pass; notebook executed; exact missing fallback and disk reload
+verified. Raw responses and third-party price table remain local; no credential
+stored in Git. Final 2024–2025 test remains sealed. If continuing this route,
+obtain verified common-cutoff quotes before claiming a multi-book timing gain.
+[Full results and reproducibility](../../reviews/multibook_archive_20261130/README.md)
+
 **Multi-book access verified (2026-11-30).** User supplied a RapidAPI credential;
 it was used only in local process memory and is not stored in code, reports or
 Git. All 18 planned history requests succeeded: 16 nonempty, 15 with both
