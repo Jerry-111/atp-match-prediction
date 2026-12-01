@@ -1,5 +1,28 @@
 # Team handoff
 
+**Independent-review numerical replay (2026-11-30).** User supplied Claude's
+review of the earlier `56c0d62` snapshot. Replayed saved development probabilities:
+38/39 stated numerical acceptance checks agree; the 2013 rank percentage should
+round to 66.1%, not 66.2%. The 68.01% history candidate changes correct counts by
+−11/−39/+32 across 2021H2/2022/2023 (total −18), with worse log loss in all three.
+The R8 branch still retains raw opening odds; its pooled exploratory choice adds
+5 correct in 2023, whereas +32 is the post-hoc highest observation. Report
+same-year accuracy gains over ranking and loss gaps to opening odds alongside
+absolute scores. The open-ended 70% search remains stopped as decided on
+November 29; annual difficulty and selection uncertainty make a fixed percentage
+an unsuitable trigger for further tuning, not a proven performance ceiling.
+
+Six focused tests pass. No predictive model was fitted or changed; eight scalar
+retrospective diagnostic GLMs were fitted and are not adopted predictors.
+The review's favourite-bin rates and simulation tail did not fully reproduce;
+preserve those differences. Non-significance does not establish zero incremental
+information; expected market accuracy is not an upper bound; inferred tournament
+duration does not certify completion. Do not silently change the archived .5
+tie rule. No freshness experiment or final-year evaluation was executed in this
+replay. Preserve the later Marathon and sensitivity results below, which postdate
+Claude's snapshot. [Full response and reproduction](../../reviews/independent_review_20261130/README.md)
+· [Checks and hashes](../../reviews/independent_review_20261130/artifacts/verification.json)
+
 **Opening residual sensitivity (2026-11-30).** User asks about cherry-picking
 the 68.01% candidate. A bounded post-hoc scan of 21 residual strengths
 (.50–1.50, step .05), using saved forward predictions and every target, finds

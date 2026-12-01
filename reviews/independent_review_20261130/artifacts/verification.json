@@ -1,0 +1,94 @@
+{
+  "status": "differences_found",
+  "checks": 39,
+  "failed_checks": [
+    {
+      "check": "rank_2013_percent",
+      "actual": 66.14583333333334,
+      "expected": 66.2,
+      "tolerance": 0.05,
+      "passed": false
+    }
+  ],
+  "input_sha256": {
+    "data/processed/mens_singles_2006_2025.csv": "6bbd220cdc1a7bc90427f31fb897fd1a4314c2aa4b352f80385b91401fb20613",
+    "reviews/market_baseline_20261130/predictions.csv": "8cbeea73f2d21fc15ebd6c91eae8c10f6843c4cd8805d2dd3f649b0ea37e223a",
+    "results/round8/market_residual/opening/oof_predictions.csv": "6383e44775a81545bc5eafe4171b4c3bf7959e72a77b926c17d25b2dfd27a013",
+    "results/round8/market_residual/opening/validation_predictions.csv": "c6822cef144c20f0fe3f67940a7b627333e3900f8f4672d4f7f13f3788e7a65c",
+    "results/round4/oof_predictions.csv": "d8d6b70c777bd52f9d15ebdf39cbae1b9c4b10786702cab232eadff7f400d3b6"
+  },
+  "runner_sha256": "b603d2ce7f2014e012db94ec440cdf8e6a7e72d9545231ed6a52c62b6ee340f0",
+  "predictive_model_fit_calls": 0,
+  "retrospective_diagnostic_fit_calls": 8,
+  "final_test_evaluated": false,
+  "development_max_year": 2023,
+  "archive_probabilities_unchanged": true,
+  "decision_threshold": 0.5,
+  "bootstrap_unit": "year-specific tournament ID",
+  "bootstrap_draws": 4000,
+  "variant_correlations": {
+    "pearson": -0.8105256883821408,
+    "spearman": -0.47410548474717623
+  },
+  "conditional_simulations": {
+    "2022": {
+      "draws": 20000,
+      "seed": 20263152,
+      "bin_upset_rates": [
+        0.48044692737430167,
+        0.44471744471744473,
+        0.3360544217687075,
+        0.2356115107913669,
+        0.1026252983293556
+      ],
+      "observed_target_net": -39,
+      "maximum_mean": 7.6651,
+      "maximum_sd": 6.27872136585149,
+      "maximum_q95": 20.0,
+      "maximum_tail_fraction": 1.0,
+      "monte_carlo_se": 0.0,
+      "target_null_mean": -23.0242,
+      "target_null_sd": 15.723263476772244,
+      "limit": "Conditions on fitted predictions and outcome-estimated bin rates; ignores event/player dependence and earlier adaptive search."
+    },
+    "2023": {
+      "draws": 20000,
+      "seed": 20263153,
+      "bin_upset_rates": [
+        0.5132275132275133,
+        0.4508816120906801,
+        0.3565459610027855,
+        0.25354609929078015,
+        0.11666666666666667
+      ],
+      "observed_target_net": 32,
+      "maximum_mean": 11.6794,
+      "maximum_sd": 7.440384105676265,
+      "maximum_q95": 25.0,
+      "maximum_tail_fraction": 0.0121,
+      "monte_carlo_se": 0.0007730973418658223,
+      "target_null_mean": -7.2951,
+      "target_null_sd": 14.573692599681113,
+      "limit": "Conditions on fitted predictions and outcome-estimated bin rates; ignores event/player dependence and earlier adaptive search."
+    }
+  },
+  "limits": [
+    "No source identity/quote-time re-adjudication, feature rebuilding, optimizer replay or final test.",
+    "Diagnostic regressions fit already-observed outcomes; coefficients/curves are not new validated predictors.",
+    "IID and event-cluster SEs do not account for all cross-event player dependence or adaptive search.",
+    "Conditional simulation is descriptive, not a full-procedure multiplicity correction.",
+    "Only numerical acceptance claims are checked; causal/generalization claims require separate appraisal."
+  ],
+  "output_sha256": {
+    "all_variant_diagnostics.csv": "46cf5b48dc36f8c899624cc88474e690454f4393f2bff5bc6138c6b05a0305fb",
+    "claim_checks.csv": "7058831eae8856389b9514051d520beadd2b13c53b360dc65e18e38330dbfb1a",
+    "comparison.csv": "a13beb9dad9e641b60a52f27100a7d42355fea539a9940c5177ec3b5ff39fb82",
+    "diagnostic_coefficients.csv": "f20ecbf4520016761ffe1c97caa4e129474695080abd4dc2b022b07067518fb0",
+    "flips.csv": "fcdd940b6acdeed2ec52cc0e3c6caa8d704659b07c44acbf486220cb1d3857f1",
+    "market_expectation.csv": "7924e31c2baa6ff9b07d2245a75faa0b119b07c7b343d1aae5e01b82cf030d90",
+    "paired_loss_intervals.csv": "33b51b94ad4e17300c3c901200c8c90c538f26cea35db7428b4a11c7d8705f97",
+    "ranking_by_year.csv": "b55b0090123af3f941808fd1f681d620a56f251c1f3000e7adf382a1327e8148",
+    "shrinkage_diagnostic.csv": "c0642ccee8cb4976e11fa87c2c8cd5707d4ef929c84e15ada105fafbbe00a0e5",
+    "tie_sensitivity.csv": "a3b33b68f23636f31351a8cc9f07fd8a2de8ac8a26591680e70ad8d90b40c274"
+  }
+}
