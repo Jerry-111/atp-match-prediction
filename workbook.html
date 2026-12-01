@@ -7804,6 +7804,7 @@ a.anchor-link {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h1 id="Predicting-ATP-match-win-probabilities-beyond-rankings">Predicting ATP match win probabilities beyond rankings<a class="anchor-link" href="#Predicting-ATP-match-win-probabilities-beyond-rankings">¶</a></h1><p><strong>Data foundations · 2015–2025 ATP men's singles</strong></p>
 <p>The executed cells establish the ranking benchmark, inspect training data and verify a surface-history example from the Cincinnati final. The <a href="docs/project-plan.zh.md">research plan</a> describes the upcoming four-group experiment and final evaluation. Reproduction instructions are in the <a href="README.md">README</a>.</p>
+<p><strong>Current project choice (2026-11-30).</strong> We adopt the original <strong>Pinnacle opening odds + historical correction</strong> model, <code>history_linear_C0.03_alpha1</code> (C=.03, alpha=1): <strong>1,760/2,588 = 68.01%</strong> on the repeatedly inspected 2023 development cohort. This is a post-hoc project choice, not an independent test result. Model weights, input schema, all predictions and reload verification are available in the <a href="models/adopted_opening_history/README.md">adopted model package</a>. Raw opening odds and the R4 no-odds model remain comparators; R4 provides the exact fallback when opening odds are unavailable. 2024–2025 remain sealed. The dated experiments below retain their original selection history.</p>
 </div>
 </div>
 </div>
@@ -8301,7 +8302,41 @@ Equal-ranking matches without a pick: 0
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h2 id="5.-Discussion-of-related-work">5. Discussion of related work<a class="anchor-link" href="#5.-Discussion-of-related-work">¶</a></h2><p>Kovalchik compares ranking-based and other methods for predicting professional tennis matches. This motivates measuring how much a ranking rule already explains. <a href="https://doi.org/10.1515/jqas-2015-0059">Kovalchik (2016)</a></p>
 <p>Vaughan Williams and coauthors study Elo ratings and tennis forecasts. Their treatment of court surfaces gives a comparison for our simpler historical win-rate feature, which does not adjust wins for opponent strength. <a href="https://doi.org/10.1515/jqas-2019-0110">Vaughan Williams et al. (2021)</a></p>
-<p><strong>Pending after evaluation.</strong> Compare the direction and scale of our observed effect with the papers' findings. Identify differences in seasons, player populations and predictors that affect the interpretation.</p>
+<h3 id="Bookmaker-forecasts-and-odds-data-sources">Bookmaker forecasts and odds data sources<a class="anchor-link" href="#Bookmaker-forecasts-and-odds-data-sources">¶</a></h3><p>Bookmaker-implied probabilities provide an additional comparison to ranking and historical-rating models. Our adopted model uses the market probability as an offset and learns a historical correction. For decimal match-winner odds, each bookmaker is normalized separately: <code>p(A) = (1/odds_A) / (1/odds_A + 1/odds_B)</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Website or service</th>
+<th>Role in this project</th>
+<th>Data and attribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.pinnacle.com/en/">Pinnacle</a></td>
+<td>Bookmaker underlying the adopted opening-price baseline and historical correction.</td>
+<td>Prices were obtained through Valuebetennis, not a direct Pinnacle API.</td>
+</tr>
+<tr>
+<td><a href="https://www.valuebetennis.com/en/donnees.htm">Valuebetennis</a></td>
+<td>Dataset provider and an applied tennis forecasting system.</td>
+<td>Its CC BY 4.0 annual files describe opening and last-prematch Pinnacle prices. We pin the 2021–2023 files in <a href="data/market-manifest.json">our source manifest</a>.</td>
+</tr>
+<tr>
+<td><a href="https://www.marathonbet.com/en/">Marathonbet</a></td>
+<td>Second bookmaker examined in the multi-book comparison; its prices are not used by the adopted model.</td>
+<td>We retain the historical archive's Marathonbet label. Prices were obtained through Tennis API.</td>
+</tr>
+<tr>
+<td><a href="https://docs.tennis-api.com/results">Tennis API — results documentation</a></td>
+<td>API data provider accessed through RapidAPI, distinct from the bookmakers.</td>
+<td>Its results fields <code>odd1/odd2</code> are Marathonbet prematch prices aligned with the corresponding player IDs. <a href="https://docs.tennis-api.com/historical-odds-group">Historical quote documentation</a> describes bookmaker-grouped histories.</td>
+</tr>
+</tbody>
+</table>
+<p>Valuebetennis also describes a system that combines match information with market prices; it is an applied comparator, not a peer-reviewed paper. Its reported scores concern a different population and period, so we do not compare its headline accuracy directly with ours. <a href="https://www.valuebetennis.com/en/methodologie.htm">Provider methodology</a>.</p>
+<p><strong>Our comparison and its limits.</strong> On the same 2,588 matches in 2023, raw Pinnacle opening probabilities achieve 66.77% accuracy / .591583 log loss, while the adopted correction achieves 68.01% / .596723. Thus its higher observed accuracy comes with worse probability loss. In 2022, the correction achieves 67.29%, below raw opening odds' 68.83%. These reused-development observations do not establish general market outperformance or betting profitability. The <a href="reviews/independent_review_20261130/README.md">independent replay</a> preserves the earlier-year counterevidence.</p>
+<p>The <a href="reviews/multibook_archive_20261130/README.md">Marathonbet follow-up</a> covers 2,456/2,588 2023 targets; equal-weight consensus scores 66.42% on the full cohort with declared fallback. We did not adopt that addition. Valuebetennis's fields have no per-quote timestamps, and Marathonbet's batch snapshots have no quote time, so the two-source experiment is an asynchronous archived-prematch comparison, not a verified common-opening-time test. These market inputs also differ from a history-only T−21 information condition. Website documentation was checked on 2026-11-30; source provenance and limits are retained separately from the scholarly findings.</p>
 </div>
 </div>
 </div>

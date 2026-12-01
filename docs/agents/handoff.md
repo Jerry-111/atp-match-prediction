@@ -1,5 +1,19 @@
 # Team handoff
 
+**Current project choice, explicitly adopted by user (2026-11-30).** Use original
+R8 opening `history_linear_C0.03_alpha1`, C=.03/alpha=1, 1,760/2,588 (68.01%)
+on reused 2023 development data. The user chose this observed-accuracy candidate
+after the sensitivity discussion; alpha=.95 remains only a tied diagnostic.
+This supersedes "unselected" as its current project-use status, but does not
+rewrite its failure to pass the old development gate, worse earlier-year
+performance, or log-loss comparison. R4 stays the no-odds comparator/fallback.
+The [Git model package](../../models/adopted_opening_history/README.md) contains
+weights, schema, hashes and all saved predictions; replay checks all 2,588
+probabilities to 1e-12 and exact missing-price fallback without fitting.
+`analysis.ipynb` Related Work and `workbook.html` now distinguish Pinnacle and
+Marathonbet from Valuebetennis and Tennis API. Final years remain sealed.
+Publication branch: `codex/adopt-opening-history`; historical review below is retained.
+
 **Independent-review numerical replay (2026-11-30).** User supplied Claude's
 review of the earlier `56c0d62` snapshot. Replayed saved development probabilities:
 38/39 stated numerical acceptance checks agree; the 2013 rank percentage should
