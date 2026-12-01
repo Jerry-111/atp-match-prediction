@@ -10,7 +10,15 @@ not a claim of independent test performance or a retroactive pass of the
 original training-period selection gate. On the same 2022 cohort, this candidate
 scored 1,701/2,528 (67.29%), versus raw opening odds' 1,740 (68.83%). In 2023,
 its log loss is .596723 versus raw opening odds' .591583. Final 2024–2025
-evaluation remains sealed. R4 remains the no-current-odds comparator/fallback.
+evaluation has not been completed for this adopted market model. Main contains
+separate historical-model evaluation artifacts; these are not this model's test results. The manifest preserves the earlier packaging-time access status. R4 remains the no-current-odds comparator/fallback.
+
+Correction fitting uses **4,854 eligible matches in 2021–2022**, not the
+starter history-only model's 16,186 training rows. Market forward comparisons
+use 2021H2 and 2022. Earlier records supply historical features and reference
+models. The 2023 cohort retains 101 rows without opening prices through exact
+R4 fallback. See the [current setup](../../docs/modeling.md#current-adopted-setup--use-this-for-the-presentation)
+for date semantics and the distinct source-population counts.
 
 ## Files and use
 

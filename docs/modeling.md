@@ -6,6 +6,79 @@ opening/history candidate `history_linear_C0.03_alpha1`, C=.03/alpha=1.
 This is a post-hoc choice after viewing 2023, not a retroactive change to the
 old selection gates documented below. No new fit or final-test evaluation.
 
+## Current adopted setup — use this for the presentation
+
+The current predictor combines **Pinnacle opening odds with a learned historical
+correction**. The original history-only experiments are comparators, not the
+training/evaluation specification of this market model.
+
+| Item | Adopted opening/history model | Original history-only baseline |
+| --- | --- | --- |
+| Inputs | Provider-labelled opening odds, historical differences and historical reference prediction | Historical/player information without the current match's odds |
+| Fitting population | **4,854 eligible 2021–2022 rows** for the correction; quote/time eligibility applied | Starter experiment: **16,186 rows in 2016–2022**; later historical models use their separately documented expanded populations |
+| Earlier data | Used to construct histories and fit historical reference models; not all are correction-fitting targets | The starter has a 2015 warm-up; expanded histories reach further back |
+| Forward comparisons | **2021H2 and 2022**, using the market-specific chronological masks | Original advanced-model folds include 2020, 2021 and 2022 |
+| Development | **2023: all 2,588 matches; 1,760 correct (68.01%)** | Same 2023 target cohort for matched comparisons |
+| Missing opening odds in 2023 | **101 rows** retain exact R4 probabilities; 2,487 rows have opening quotes | No current-price requirement |
+| Selection | Explicit user choice after inspecting reused 2023 development results | Preserve each experiment's original selection procedure |
+| Final evaluation | **Not completed for this adopted market model**; the pinned market source covers 2021–2023 | Main contains separately produced historical-model evaluation artifacts; those are not tests of this market model |
+
+**Information timing.** Let T denote the target tournament's recorded start.
+Historical result features filter source tournament starts at or before T−21;
+the precise lower bound depends on the feature. This is not a check that each
+source match actually finished or was published by T−21. The buffer reduces
+date-overlap risk but omits recent source tournaments. Tournament-level player
+attributes and provider-labelled opening quotes have their own information
+conditions: the buffer is not a common timestamp for every predictor. Opening
+quotes are not asserted to be known at T, and the source lacks per-quote timestamps.
+
+**Data counts are different populations, not one filtering funnel.** The
+161,989-match inventory covers 2006–2025 and includes Challenger and qualifying
+draws. The 30,716 rows are the separate original 2015–2025 ATP annual-file
+population; 26,369 pass the starter target filters across all splits, and
+16,186 are its training split. Neither 30,716 nor 161,989 is the adopted
+correction's fitting count. Source rows contribute only where a feature's
+date/scope rules permit; the whole 2006–2025 inventory is not fed to training.
+
+**Verified use of the 161,989-match inventory.** The adopted model includes 27
+cross-level history features, all with nonzero fitted coefficients; their
+saved values exactly match the upstream history-feature table. The rating
+module processes the following distinct inventory records into historical states:
+
+| Source | Through the latest correction-training history cutoff (2022-10-10) | Through the latest 2023 development history cutoff (2023-10-16) |
+| --- | ---: | ---: |
+| Tour / major main draws | 41,380 | 43,998 |
+| Challenger main draws | 68,239 | 73,861 |
+| Qualifying | 22,619 | 23,903 |
+| **Total historical records** | **132,238** | **141,762 (87.51% of the inventory)** |
+
+The remainder is 19,280 records in 2024–2025 and 947 development-season records
+later than the final history cutoff. The latter two sets do not enter these
+historical states. Each target queries its own earlier cutoff: 141,762 is the
+full development-period history-state count, not the training count or the
+history available for every target. Earlier 2023 outcomes can update history
+for later eligible 2023 matches without refitting the correction coefficients.
+These counts measure records processed into rating states, not a claim that
+each record has a nonzero marginal effect on a final prediction. They must not
+be added to the 4,854 supervised correction-fitting rows as independent samples.
+[Metadata/feature audit and hashes](../reviews/adopted_history_usage_20261130/audit.json)
+can be reproduced with `python -m scripts.audit_adopted_history_usage` after
+restoring the existing development caches; no fitting or final-outcome reading.
+
+The authoritative model identity and replay evidence are in the
+[adopted manifest](../models/adopted_opening_history/manifest.json).
+The model's point prediction is `p(A) >= .5`, with C=.03 and alpha=1. Its 2023
+log loss is .596723, versus raw opening odds' .591583. Its 2022 accuracy is
+67.29%, versus raw opening odds' 68.83%. Adoption does not establish stable
+outperformance or an independent test result. Existing upstream evaluation
+artifacts are preserved; this documentation correction reads no final outcomes,
+fits no model and changes no predictions.
+
+## Historical experiment protocols
+
+The sections below retain decisions and test-access status at the time of each
+experiment. They do not override the current setup above. In particular,
+historical "sealed" or "unselected" statements are not global current statuses.
 
 **Archive status (2026-11-29):** optimization stopped at the user's request after Round 15. Existing saved models, matrices and predictions can now be obtained from the [complete archive](archive/README.md); see the [all-round index](experiments-index.md) for results. The commands below document reproduction of historical experiments, not an active training job or permission to open the sealed final test.
 

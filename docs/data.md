@@ -1,5 +1,15 @@
 # Men's singles data and evaluation
 
+**Scope of the counts below:** these tables document the shared inventory and
+original history-only experiments. For the adopted 68.01% opening/history
+model, use the [current setup](modeling.md#current-adopted-setup--use-this-for-the-presentation):
+4,854 eligible 2021–2022 correction-fitting rows and all 2,588 development
+targets in 2023. The 161,989-match inventory and the 30,716-row original annual
+files have different years and event coverage; they are not successive stages
+of one filtering funnel. Statements about reserved tests below describe the
+original split; upstream historical-model evaluation artifacts are now present,
+but the adopted market model has no corresponding completed final evaluation.
+
 The [four-feature modeling table](../data/processed/model_features.csv) includes ranking, recent overall form, same-surface form and prior head-to-head for 18,774 training and validation matches. Run `python3 -m scripts.prepare_features` to rebuild it offline from the published inventory and starter table. [Starter table](../data/processed/model_input.csv) · [Data processing guide (中文)](data-processing.md)
 
 ## Combined men's singles inventory
@@ -134,7 +144,7 @@ The longer historical Tour-only exports are archived alternatives. The combined 
 | `surface_rate_a/b`, `surface_rate_diff` | Each estimate is `(wins + 1) / (matches + 2)`. Zero prior matches gives 0.5 and an empty latest-history date. Subtract B's estimate from A's. |
 | `a_won` | Outcome label, 1 if A won and 0 if B won. |
 
-If the current tournament starts at T, previous events qualify from T − 364 days **through** T − 21 days, inclusive. Use only events on the same surface that meet the primary completion rule. This conservative cutoff avoids using outcomes from the same or overlapping tournaments and sacrifices the latest three weeks of form. The [notebook](../analysis.ipynb) checks a real match against the underlying records.
+If the current tournament starts at T, previous events qualify when their recorded tournament start dates fall from T − 364 days **through** T − 21 days, inclusive. Use only events on the same surface that meet the primary completion rule. This excludes the target tournament and reduces overlap risk by omitting recent source tournaments; it does not verify each match's actual completion or publication timestamp, nor imply that all observations stop exactly 21 days before T. The [notebook](../analysis.ipynb) checks a real match against the underlying records.
 
 ## What goes into each comparison
 

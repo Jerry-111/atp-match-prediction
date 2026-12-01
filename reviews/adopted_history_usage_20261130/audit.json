@@ -1,0 +1,83 @@
+{
+  "definition": "Unique inventory records in cross-level rating states up to the maximum relevant query cutoff; not the number of supervised fitting rows or a per-record marginal-effect attribution.",
+  "inventory_rows": 161989,
+  "training_history": {
+    "rows": 132238,
+    "latest_source_tournament_start": "2022-10-10",
+    "by_source": {
+      "challenger": 68239,
+      "qualifying": 22619,
+      "tour": 41380
+    }
+  },
+  "through_development_history": {
+    "rows": 141762,
+    "latest_source_tournament_start": "2023-10-16",
+    "by_source": {
+      "challenger": 73861,
+      "qualifying": 23903,
+      "tour": 43998
+    },
+    "inventory_fraction": 0.875133496718913
+  },
+  "excluded": {
+    "final_seasons_2024_2025": 19280,
+    "development_after_last_cutoff": 947
+  },
+  "correction_fit": {
+    "rows": 4854,
+    "by_season": {
+      "2021": 2374,
+      "2022": 2480
+    }
+  },
+  "cross_level_features": {
+    "count": 27,
+    "nonzero_coefficients": 27,
+    "exact_saved_feature_match": true,
+    "columns": [
+      "ml_tour_overall_diff",
+      "ml_tour_surface_diff",
+      "ml_tour_blend_diff",
+      "ml_common_overall_diff",
+      "ml_common_surface_diff",
+      "ml_common_blend_diff",
+      "ml_level_overall_diff",
+      "ml_level_surface_diff",
+      "ml_level_blend_diff",
+      "ml_common_overall_minus_tour_diff",
+      "ml_common_blend_minus_tour_diff",
+      "ml_common_trend90_diff",
+      "ml_common_trend364_diff",
+      "ml_level_overall_minus_tour_diff",
+      "ml_level_blend_minus_tour_diff",
+      "ml_level_trend90_diff",
+      "ml_level_trend364_diff",
+      "ml_tour_recent364_log_count_diff",
+      "ml_tour_recent364_share_diff",
+      "ml_challenger_recent364_log_count_diff",
+      "ml_challenger_recent364_share_diff",
+      "ml_qualifying_recent364_log_count_diff",
+      "ml_qualifying_recent364_share_diff",
+      "ml_career_log_count_diff",
+      "ml_lower_career_log_count_diff",
+      "ml_surface_weight_diff",
+      "ml_lower_recent364_share_diff"
+    ]
+  },
+  "limitations": [
+    "Each target queries its own past-only state; maximum-cutoff totals are not available to every earlier target.",
+    "Earlier 2023 outcomes can update later eligible 2023 history; correction coefficients are not refitted on 2023.",
+    "Processing a record into the rating bank does not prove a nonzero marginal effect on an evaluated prediction."
+  ],
+  "source_sha256": {
+    "data/processed/mens_singles_2006_2025.csv": "6bbd220cdc1a7bc90427f31fb897fd1a4314c2aa4b352f80385b91401fb20613",
+    "results/round5/search_registry.json": "e6da4d50f1c289b9417881d204fee5fc0e3ad930b67a3314452b4baba1b1a5a0",
+    "results/round3/development_targets.csv": "9bcb3ad4b0fbe745b23b776a750256f92ab9acc9fd1cb57aed0a16cef86435d2",
+    "results/round5/development_features.csv": "22f43ab601229c71bfd23fe3732801b510f8d1a198c69c090ab93e8ae991087e",
+    "results/round8/market_residual/opening/development_features.csv": "b5d02e3f0cd6b5a203e0aa89639d237fc765cf1a2a8ccd346ad930a54338fff0",
+    "results/round5/market/linked_matches.csv": "e4885dc5df1071537f1fb9a06b10cbb173e6d36d2c4c44f75a5439606ee0dd13"
+  },
+  "new_fits": 0,
+  "final_outcomes_read": false
+}
