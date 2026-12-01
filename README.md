@@ -15,6 +15,7 @@ For slides and teammate handoff, use the [current setup](docs/modeling.md#curren
 
 | Current market model | Population / status |
 | --- | --- |
+| Cross-level historical states | **132,238** records through the latest training cutoff; **141,762** through the latest development cutoff; each target uses its own past-only cutoff |
 | Correction fitting | **2021–2022: 4,854 eligible matches** |
 | Forward comparison stages | **2021H2 and 2022** |
 | Development and post-hoc choice | **2023: 2,588 matches, 1,760 correct (68.01%)** |

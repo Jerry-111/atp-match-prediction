@@ -7890,6 +7890,19 @@ a.anchor-link {
 </tr>
 </tbody>
 </table>
+<p><strong>How much history enters the adopted pipeline?</strong> The cross-level rating bank
+processes <strong>141,762 distinct historical records (87.51% of the inventory)</strong> up
+to its last development cutoff, 2023-10-16: 43,998 Tour/major, 73,861 Challenger,
+and 23,903 qualifying matches. The latest correction-training feature cutoff
+is 2022-10-10, with <strong>132,238</strong> records in the corresponding history states.
+All 27 cross-level columns in the adopted model match their saved source
+features and have nonzero coefficients. See the <a href="reviews/adopted_history_usage_20261130/audit.json">reproducible audit</a>.</p>
+<p>Each match queries its own earlier cutoff. These are records processed into
+historical rating states, not 141,762 supervised fitting examples or proof that
+each record changes a final prediction. Earlier eligible 2023 results can update
+later 2023 history without refitting the correction coefficients. The inventory
+remainder is 19,280 final-season records plus 947 records after the last
+history cutoff; neither enters these states.</p>
 <p>These are different populations, not a “161,989 → 30,716 → training” funnel. Details and exclusions are in the <a href="docs/data.md">data guide</a>.</p>
 <h3 id="Original-history-only-EDA-and-worked-example">Original history-only EDA and worked example<a class="anchor-link" href="#Original-history-only-EDA-and-worked-example">¶</a></h3><p>The saved figures and code below describe the original historical baseline: 2015 warm-up, 2016–2022 training and 2023 development. They are retained as reproducible data foundations; their sample counts do not describe the adopted market correction. Only the original training seasons contribute outcomes to the first figure.</p>
 </div>

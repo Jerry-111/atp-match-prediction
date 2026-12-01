@@ -40,6 +40,31 @@ population; 26,369 pass the starter target filters across all splits, and
 correction's fitting count. Source rows contribute only where a feature's
 date/scope rules permit; the whole 2006–2025 inventory is not fed to training.
 
+**Verified use of the 161,989-match inventory.** The adopted model includes 27
+cross-level history features, all with nonzero fitted coefficients; their
+saved values exactly match the upstream history-feature table. The rating
+module processes the following distinct inventory records into historical states:
+
+| Source | Through the latest correction-training history cutoff (2022-10-10) | Through the latest 2023 development history cutoff (2023-10-16) |
+| --- | ---: | ---: |
+| Tour / major main draws | 41,380 | 43,998 |
+| Challenger main draws | 68,239 | 73,861 |
+| Qualifying | 22,619 | 23,903 |
+| **Total historical records** | **132,238** | **141,762 (87.51% of the inventory)** |
+
+The remainder is 19,280 records in 2024–2025 and 947 development-season records
+later than the final history cutoff. The latter two sets do not enter these
+historical states. Each target queries its own earlier cutoff: 141,762 is the
+full development-period history-state count, not the training count or the
+history available for every target. Earlier 2023 outcomes can update history
+for later eligible 2023 matches without refitting the correction coefficients.
+These counts measure records processed into rating states, not a claim that
+each record has a nonzero marginal effect on a final prediction. They must not
+be added to the 4,854 supervised correction-fitting rows as independent samples.
+[Metadata/feature audit and hashes](../reviews/adopted_history_usage_20261130/audit.json)
+can be reproduced with `python -m scripts.audit_adopted_history_usage` after
+restoring the existing development caches; no fitting or final-outcome reading.
+
 The authoritative model identity and replay evidence are in the
 [adopted manifest](../models/adopted_opening_history/manifest.json).
 The model's point prediction is `p(A) >= .5`, with C=.03 and alpha=1. Its 2023
