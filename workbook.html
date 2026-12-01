@@ -7802,9 +7802,8 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Predicting-ATP-match-win-probabilities-beyond-rankings">Predicting ATP match win probabilities beyond rankings<a class="anchor-link" href="#Predicting-ATP-match-win-probabilities-beyond-rankings">¶</a></h1><p><strong>Data foundations · 2015–2025 ATP men's singles</strong></p>
-<p>The executed cells establish the ranking benchmark, inspect training data and verify a surface-history example from the Cincinnati final. The <a href="docs/project-plan.zh.md">research plan</a> describes the upcoming four-group experiment and final evaluation. Reproduction instructions are in the <a href="README.md">README</a>.</p>
-<p><strong>Current project choice (2026-11-30).</strong> We adopt the original <strong>Pinnacle opening odds + historical correction</strong> model, <code>history_linear_C0.03_alpha1</code> (C=.03, alpha=1): <strong>1,760/2,588 = 68.01%</strong> on the repeatedly inspected 2023 development cohort. This is a post-hoc project choice, not an independent test result. Model weights, input schema, all predictions and reload verification are available in the <a href="models/adopted_opening_history/README.md">adopted model package</a>. Raw opening odds and the R4 no-odds model remain comparators; R4 provides the exact fallback when opening odds are unavailable. The adoption replay uses only 2023 development data. Separately produced upstream evaluation material is retained without rerunning it or using it to retune this model. The dated experiments retain their original selection history.</p>
+<h1 id="ATP-match-prediction:-opening-odds-+-historical-correction">ATP match prediction: opening odds + historical correction<a class="anchor-link" href="#ATP-match-prediction:-opening-odds-+-historical-correction">¶</a></h1><p><strong>Current project model (adopted 2026-11-30):</strong> <code>history_linear_C0.03_alpha1</code>, C=.03, alpha=1. It predicts <strong>1,760 / 2,588 = 68.01%</strong> correctly on the reused <strong>2023 development cohort</strong>. This is an explicit post-hoc project choice, not independent test performance.</p>
+<p>The <a href="models/adopted_opening_history/README.md">committed model package</a> contains weights, inputs, predictions and exact reload evidence. Use the <a href="docs/modeling.md#current-adopted-setup--use-this-for-the-presentation">current setup</a> for slides. The historical baseline and separately produced historical-model evaluation below retain their own populations and model identities; they are not the adopted market model's setup or final result. This documentation update fits no model and changes no saved predictions.</p>
 </div>
 </div>
 </div>
@@ -7815,8 +7814,10 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="1.-Predictive-task">1. Predictive task<a class="anchor-link" href="#1.-Predictive-task">¶</a></h2><p>At the start of a tournament, predict which of two players would win a given singles match, conditional on both playing and completing it. The inputs must already be observable at that time. The prediction target is whether player A wins. The data preparation code assigns the lexicographically smaller player ID to A before constructing features. Each match has one A/B orientation.</p>
-<p>How well can we estimate A's pre-match win probability, and what do recent overall form, same-surface performance and prior head-to-head meetings add beyond rankings? A simple reference rule predicts the better-ranked player. Rank-only logistic regression will provide the probability baseline.</p>
+<h2 id="1.-Predictive-task">1. Predictive task<a class="anchor-link" href="#1.-Predictive-task">¶</a></h2><p>For an eligible ATP men's singles match played to completion, estimate the probability that player A wins. A/B positions are assigned by player ID independently of the outcome. Predict A when p(A) &gt;= .5.</p>
+<p><strong>Current adopted condition: history + opening odds.</strong> Start from the normalized implied probability in the current match's Pinnacle opening odds, then apply a regularized historical correction. C=.03 and alpha=1 are fixed in the adopted package. When opening odds are absent, use the supplied historical R4 probability exactly. The data provider labels these quotes as opening prices; they have no per-quote timestamps, and we do not claim that every quote was known at tournament start.</p>
+<p><strong>Historical comparator: no current-match odds.</strong> The original task uses tournament-level player information and historical results to compare ranking, form, surface and head-to-head models. This is a different information condition, not the current-price model's training specification.</p>
+<p><strong>Historical date rule.</strong> T is the target tournament's recorded start date. Historical result features filter source tournament starts at or before T−21, with feature-specific lower bounds. This conservative rule is not a verification that each source match ended or was published by T−21. Tournament-level player attributes and opening prices have separate timing assumptions. Thus “all information is known three weeks before the tournament” is not a valid description of this model.</p>
 </div>
 </div>
 </div>
@@ -7827,7 +7828,70 @@ a.anchor-link {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="2.-Exploratory-analysis,-data-collection-and-preprocessing">2. Exploratory analysis, data collection and preprocessing<a class="anchor-link" href="#2.-Exploratory-analysis,-data-collection-and-preprocessing">¶</a></h2><p>TennisMyLife distributes annual ATP match files with tournament start weeks, surfaces, player identities, rankings and results. The project covers main-draw singles at Grand Slams, Masters and tour-level events on hard, clay or grass courts. The shared loader in <code>scripts/baseline.py</code> checks identity, rankings and score eligibility and reports the first reason for each exclusion. Season counts below describe coverage. Only the training seasons contribute outcomes to the first figure. <a href="https://stats.tennismylife.org/tennis-match-database">Dataset and field descriptions</a></p>
+<h2 id="2.-Exploratory-analysis,-data-collection-and-preprocessing">2. Exploratory analysis, data collection and preprocessing<a class="anchor-link" href="#2.-Exploratory-analysis,-data-collection-and-preprocessing">¶</a></h2><p>The target population is eligible men's main-draw singles at Grand Slams, Masters and the selected ATP Tour tiers on hard, clay or grass. The shared loader checks player identity, rankings and completed-score eligibility. <a href="https://stats.tennismylife.org/tennis-match-database">Source and field descriptions</a></p>
+<h3 id="Current-model:-fitting-and-development">Current model: fitting and development<a class="anchor-link" href="#Current-model:-fitting-and-development">¶</a></h3><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Historical input construction / reference models</td>
+<td>Earlier eligible records under their documented feature and fitting rules; not all of these are correction-fitting targets</td>
+</tr>
+<tr>
+<td>Fit the opening/history correction</td>
+<td><strong>2021–2022: 4,854 eligible rows</strong> after opening-price and time eligibility checks</td>
+</tr>
+<tr>
+<td>Market forward comparisons</td>
+<td><strong>2021H2 and 2022</strong>; do not substitute the older historical-model 2020–2022 folds</td>
+</tr>
+<tr>
+<td>Development and post-hoc model choice</td>
+<td><strong>2023: all 2,588 targets</strong>, 1,760 correct (68.01%)</td>
+</tr>
+<tr>
+<td>Opening-quote coverage in 2023</td>
+<td><strong>2,487 with quotes; 101 exact R4 fallbacks</strong>; no target removed</td>
+</tr>
+<tr>
+<td>Final evaluation of this market model</td>
+<td><strong>Not completed</strong>; the pinned market data cover 2021–2023</td>
+</tr>
+</tbody>
+</table>
+<p>The <a href="models/adopted_opening_history/manifest.json">manifest</a> pins the model and replay. Other historical-model evaluation material is already present in main; its results must not be attributed to this model. No final outcomes are used by this documentation update.</p>
+<h3 id="Source-inventory-versus-training-samples">Source inventory versus training samples<a class="anchor-link" href="#Source-inventory-versus-training-samples">¶</a></h3><table>
+<thead>
+<tr>
+<th>Count</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>161,989 matches</strong></td>
+<td>Combined 2006–2025 inventory, including Tour, majors, Challenger and qualifying draws; only feature-eligible earlier rows can contribute</td>
+</tr>
+<tr>
+<td><strong>30,716 rows</strong></td>
+<td>Original 2015–2025 ATP annual-file population, with a different date/event scope</td>
+</tr>
+<tr>
+<td><strong>26,369 matches</strong></td>
+<td>Eligible starter targets across warm-up, training, development and final-evaluation splits</td>
+</tr>
+<tr>
+<td><strong>16,186 matches</strong></td>
+<td>Original history-only 2016–2022 training split, not the current correction's fitting size</td>
+</tr>
+</tbody>
+</table>
+<p>These are different populations, not a “161,989 → 30,716 → training” funnel. Details and exclusions are in the <a href="docs/data.md">data guide</a>.</p>
+<h3 id="Original-history-only-EDA-and-worked-example">Original history-only EDA and worked example<a class="anchor-link" href="#Original-history-only-EDA-and-worked-example">¶</a></h3><p>The saved figures and code below describe the original historical baseline: 2015 warm-up, 2016–2022 training and 2023 development. They are retained as reproducible data foundations; their sample counts do not describe the adopted market correction. Only the original training seasons contribute outcomes to the first figure.</p>
 </div>
 </div>
 </div>
@@ -8233,7 +8297,8 @@ Inputs: log-rank difference +0.693, surface-rate difference -8.2 percentage poin
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="3.-Modeling">3. Modeling<a class="anchor-link" href="#3.-Modeling">¶</a></h2><p><strong>Implemented reference.</strong> The ranking rule picks the player with the better ranking whenever ranks differ. It supplies a winner pick.</p>
+<h2 id="3.-Modeling">3. Modeling<a class="anchor-link" href="#3.-Modeling">¶</a></h2><p><strong>Scope:</strong> the existing comparison below documents historical-model experiments. The adopted market correction is separately specified in §§1–2 and the <a href="models/adopted_opening_history/README.md">model package</a>: 4,854 eligible 2021–2022 fitting rows, C=.03, alpha=1. Earlier training populations and selection gates here retain their original meaning.</p>
+<p><strong>Implemented reference.</strong> The ranking rule picks the player with the better ranking whenever ranks differ. It supplies a winner pick.</p>
 <p><strong>Planned probability models.</strong> Keep the same matches and regularized logistic regression. Always include the ranking difference and compare the eight combinations of three additional feature groups: recent form across surfaces, same-surface performance and head-to-head advantage. Compare the full model with each group removed to measure its contribution given the other inputs. Keep pairs with zero recorded meetings. A neutral head-to-head value still allows both players to receive different probabilities.</p>
 <p>The <a href="data/processed/model_features.csv">four-feature modeling CSV</a> contains all four predictors. Fit the eight combinations and score a separate overall Elo benchmark on the same validation matches using the <a href="scripts/metrics.py">shared scoring function</a>. Model fitting and probability comparisons are pending.</p>
 </div>
@@ -8246,7 +8311,8 @@ Inputs: log-rank difference +0.693, surface-rate difference -8.2 percentage poin
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="4.-Evaluation">4. Evaluation<a class="anchor-link" href="#4.-Evaluation">¶</a></h2><p>The ranking rule's 2023 validation accuracy is measured below. Equal ranks yield no pick for this rule. All probability models will use the same eligible rows. Select feature groups on 2023 mean log loss, report accuracy as a second metric, and lock the model before scoring 2024–2025.</p>
+<h2 id="4.-Evaluation">4. Evaluation<a class="anchor-link" href="#4.-Evaluation">¶</a></h2><p><strong>Model-specific status:</strong> this section retains upstream's separately produced historical-model evaluation material. It is not a final evaluation of <code>history_linear_C0.03_alpha1</code>. The adopted market model's 68.01% belongs to the repeatedly used 2023 development cohort; its corresponding final evaluation has not been completed. Existing evaluation code, outputs and artifacts are preserved without execution or retuning.</p>
+<p>The ranking rule's 2023 validation accuracy is measured below. Equal ranks yield no pick for this rule. All probability models will use the same eligible rows. Select feature groups on 2023 mean log loss, report accuracy as a second metric, and lock the model before scoring 2024–2025.</p>
 </div>
 </div>
 </div>

@@ -1,5 +1,10 @@
 # 全部实验索引：第1–15轮
 
+**展示时使用[当前 setup](modeling.md#current-adopted-setup--use-this-for-the-presentation)：**
+赔率修正层拟合 2021–2022 的 4,854 场，2023 的 2,588 场是反复使用的开发集。
+当前赔率模型尚未完成最终评估；main 中已有其他历史模型的评估产物。
+下面各轮“封存”“未采用”的记录按当时状态保留，不能代替当前模型说明。
+
 **当前项目采用版本（2026-11-30 用户决定）：** 原始开盘＋历史修正
 `history_linear_C0.03_alpha1`（C=.03、alpha=1），2023 为 68.01%。
 [模型权重、预测及重放说明](../models/adopted_opening_history/README.md) 已直接保存到 Git。

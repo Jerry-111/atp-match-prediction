@@ -1,5 +1,7 @@
 # Team handoff
 
+**Current setup documentation audit (2026-11-30).** Main had a correct adoption banner but retained a tournament-start/history-only task definition in the notebook and a globally sealed-test instruction in the teammate message. These are now scoped explicitly. Use [the current setup](../modeling.md#current-adopted-setup--use-this-for-the-presentation): 4,854 eligible 2021–2022 correction-fitting rows; 2021H2/2022 forward stages; all 2,588 reused 2023 development targets, 1,760 correct, 101 exact R4 fallbacks. Source-tournament-start T−21 is not per-match completion-time verification. The 30,716 raw rows, 161,989 inventory and 16,186 starter training rows are distinct populations. Separate upstream historical-model evaluation exists; this adopted market model has no completed final evaluation. README, notebook §§1–4, HTML, data guides, project plan and teammate handoff agree. Model weights, manifest, prediction files, notebook code/outputs and upstream evaluation artifacts are unchanged; no fits or final-outcome inspection. Historical entries below retain their experiment-time status.
+
 **PR conflict resolution (2026-11-30).** PR #7 is already merged into main
 at `b576e58`; the conflicting open change was PR #8. Merge main into the
 adoption branch, retaining its 21-cell notebook organization and complete
@@ -23,7 +25,8 @@ The [Git model package](../../models/adopted_opening_history/README.md) contains
 weights, schema, hashes and all saved predictions; replay checks all 2,588
 probabilities to 1e-12 and exact missing-price fallback without fitting.
 `analysis.ipynb` Related Work and `workbook.html` now distinguish Pinnacle and
-Marathonbet from Valuebetennis and Tennis API. Final years remain sealed.
+Marathonbet from Valuebetennis and Tennis API. This adoption did not evaluate
+final years; use the model-specific evaluation status at the top of this file.
 Publication branch: `codex/adopt-opening-history`; historical review below is retained.
 
 **Independent-review numerical replay (2026-11-30).** User supplied Claude's

@@ -11,7 +11,27 @@ The adoption replay uses only 2023; separately produced upstream evaluation
 material is preserved without rerunning it or retuning this model. Pinnacle,
 Marathonbet and their data sources are now
 documented in the notebook's [Related Work](analysis.ipynb) and [HTML report](workbook.html).
-The dated experiment entries below preserve their original decisions.
+For slides and teammate handoff, use the [current setup](docs/modeling.md#current-adopted-setup--use-this-for-the-presentation):
+
+| Current market model | Population / status |
+| --- | --- |
+| Correction fitting | **2021–2022: 4,854 eligible matches** |
+| Forward comparison stages | **2021H2 and 2022** |
+| Development and post-hoc choice | **2023: 2,588 matches, 1,760 correct (68.01%)** |
+| Missing opening price in 2023 | **101 matches**, exact R4 fallback |
+| Final evaluation | **Not completed for this market model**; upstream historical-model evaluation is a separate result |
+
+The 16,186 training matches below belong to the starter history-only experiment.
+The 30,716 raw annual records and 161,989-match inventory describe different
+source populations, not this correction's fitting size. The T−21 rule filters
+historical **tournament starts**, not verified per-match completion timestamps.
+Current-match opening odds are a separately timed input.
+
+<details>
+<summary>Historical experiment log — decisions and test-access status at the time</summary>
+
+The dated entries below preserve their original decisions; they are not the
+current specification of the adopted market model.
 
 **Experiment archive — closed at the user's request on 2026-11-29.** All fifteen completed rounds are indexed in [the experiment catalog](docs/experiments-index.md), including negative results and saved failures. The formal history recommendation remains R4; the best development-frozen pure-history accuracy exploration is **1,715/2,588 (66.27%)**. The 70% objective was not reached. No further experiment is running, and 2024–2025 remain sealed. [All results and model downloads](docs/archive/README.md) · [GitHub Release](https://github.com/Will7480/atp-match-prediction/releases/tag/experiments-r1-r15-2026-11-29) · [PR #5](https://github.com/Jerry-111/atp-match-prediction/pull/5)
 
@@ -38,6 +58,10 @@ The chronological entries below retain their original experiment-time status; re
 **Earlier follow-ups.** Rounds 2 and 3 tested **69 new configurations** and expanded fitting to **33,833** matches. Round 3 selected an expanded-history spline at **0.61082 / 65.53%**; expanded linear remains an accuracy comparator at **65.88%**. All earlier results are preserved. [Round 2](results/round2/report_summary.md) · [Round 3](results/round3/report_summary.md)
 
 **Modeling results (2026-11-24).** The training-period-selected ensemble reduces 2023 validation log loss from **0.62980** (ranking logistic) to **0.61153**, with accuracy increasing from **63.37%** to **65.07%** on the same 2,588 matches. The richer linear comparator has the lowest observed validation loss, **0.61056**. Final 2024–2025 testing remains unopened; these results do not establish SOTA. [Results and reproduction](docs/modeling.md) · [Complete comparison](results/modeling/validation_comparison.csv) · [Executed modeling notebook](modeling.ipynb)
+
+</details>
+
+## Historical baseline and data foundations
 
 How much do recent overall form, results on the current surface and prior meetings between the two players add to ATP rankings when predicting a completed men's singles match? We compare a rank-only logistic regression with all four feature groups, then extend the experiment with strength ratings, historical point statistics and nonlinear models.
 
@@ -69,7 +93,7 @@ python3 scripts/baseline.py
 
 The output includes the season split counts and the 2023 validation accuracy. If a source file changes, the script reports the year and stops. Review the revised data and its effect on the benchmark before updating the manifest.
 
-The [analysis notebook](analysis.ipynb) includes the training-set figures, validation benchmark and executed model comparisons. GitHub can display its saved outputs. Install `requirements-modeling.txt` plus `jupyterlab` to run interactively, then run `jupyter lab analysis.ipynb` from the repository root. The standalone [workbook.html](workbook.html) displays the saved results without a Python environment; final-test results and the video remain pending.
+The [analysis notebook](analysis.ipynb) includes the training-set figures, validation benchmark and executed model comparisons. GitHub can display its saved outputs. Install `requirements-modeling.txt` plus `jupyterlab` to run interactively, then run `jupyter lab analysis.ipynb` from the repository root. The standalone [workbook.html](workbook.html) displays the saved results without a Python environment. It includes separately produced historical-model evaluation material; the adopted market model still has no completed final evaluation.
 
 ## Starter notebook data and evaluation
 
@@ -79,9 +103,9 @@ We use the 2015–2025 ATP annual files, restricted to ATP 250, ATP 500, Masters
 | --- | --- | ---: |
 | 2015 | Initialize player history | 2,507 |
 | 2016–2022 | Train and explore | 16,186 |
-| 2023 | Validate | 2,588 |
-| 2024–2025 | Final evaluation after model selection | 5,088 |
+| 2023 | Development (reused for model comparisons) | 2,588 |
+| 2024–2025 | Historical-model evaluation population; not a completed test of the adopted market model | 5,088 |
 
 ## Research plan and presentation
 
-All eight fitted logistic subsets include ranking and use the same matches, including new matchups with no prior recorded meeting. A standalone Elo benchmark and richer models are reported on the same validation set. The original logistic subset is selected by 2023 mean log loss; the advanced recommendation is selected using training-period folds before 2023 scoring. Next, evaluate the frozen choices on 2024–2025. The final course submission pairs `workbook.html` with a roughly 20-minute video linked in `video_url.txt`. [Full project plan (中文)](docs/project-plan.zh.md) · [Course assignment](https://docs.google.com/document/d/1w_g-yEtn9lvmXIXQWjQoS51FugM_Mx-ACh0-EZcHWR8/edit)
+All eight fitted logistic subsets include ranking and use the same matches, including new matchups with no prior recorded meeting. A standalone Elo benchmark and richer models are reported on the same validation set. The original logistic subset is selected by 2023 mean log loss; the advanced recommendation is selected using training-period folds before 2023 scoring. These are historical baseline procedures. Main now contains separately produced historical-model evaluation artifacts; their results cannot be assigned to the adopted opening/history model. Describe the adopted model using the current setup above. The final course submission pairs `workbook.html` with a roughly 20-minute video linked in `video_url.txt`. [Full project plan (中文)](docs/project-plan.zh.md) · [Course assignment](https://docs.google.com/document/d/1w_g-yEtn9lvmXIXQWjQoS51FugM_Mx-ACh0-EZcHWR8/edit)
