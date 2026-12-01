@@ -1,0 +1,21 @@
+{
+  "status": "Post-hoc exploratory sensitivity; not independent validation",
+  "candidate_count": 21,
+  "new_fits": 0,
+  "final_holdout_opened": false,
+  "cohorts": {
+    "2022": 2528,
+    "2023": 2588
+  },
+  "formula": "logit(p)=logit(raw opening)+alpha*(logit(existing corrected prediction)-logit(raw opening))",
+  "source_sha256": {
+    "results/round8/market_residual/opening/oof_predictions.csv": "6383e44775a81545bc5eafe4171b4c3bf7959e72a77b926c17d25b2dfd27a013",
+    "results/round8/market_residual/opening/validation_predictions.csv": "c6822cef144c20f0fe3f67940a7b627333e3900f8f4672d4f7f13f3788e7a65c"
+  },
+  "decision": "No accuracy improvement in this bounded scan; do not automatically replace candidate",
+  "reproduction_checks": [
+    "alpha=.5 matches saved prediction to 1e-12",
+    "alpha=1 preserves saved prediction exactly",
+    "all fixed rows retained"
+  ]
+}

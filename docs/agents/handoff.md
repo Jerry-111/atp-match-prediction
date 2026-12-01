@@ -1,5 +1,15 @@
 # Team handoff
 
+**Opening residual sensitivity (2026-11-30).** User asks about cherry-picking
+the 68.01% candidate. A bounded post-hoc scan of 21 residual strengths
+(.50–1.50, step .05), using saved forward predictions and every target, finds
+no higher 2023 accuracy: alpha .95 and 1.00 both yield 1,760/2,588. At .95,
+2023 log loss is .596011 versus .596723; 2022 correct is 1,704 versus 1,701.
+No new fits, subgroup selection, model replacement or final-test access.
+Both years, all settings, hashes and replay checks are saved in the
+[executed sensitivity notebook](../../reviews/opening_residual_sensitivity_20261130/analysis.ipynb).
+This is explicitly after inspecting 2023, not fresh validation evidence.
+
 **Multi-book fixed comparison completed (2026-11-30).** Branch
 `codex/multibook-identity-audit` acquires 11,845 development-only source rows
 using 25 filtered annual pages, plus one pagination probe and two identity-based
